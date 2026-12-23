@@ -1,0 +1,10 @@
+[Unit]
+Description=Run ShopKart backup daily at 02:00 UTC (replacement for the cron job - not enabled yet)
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

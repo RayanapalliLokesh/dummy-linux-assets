@@ -1,0 +1,45 @@
+name: build-and-deploy
+on:
+  push:
+    branches: [main]
+    paths: ["apps/**"]
+  workflow_dispatch:
+permissions:
+  id-token: write      # required for OIDC -> AWS
+  contents: write      # to commit the GitOps tag bump
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    environment: prod
+    strategy:
+      matrix: { service: [order-service, catalog-service, payment-service, recommender, frontend] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::123456789012:role/GitHubActionsDeployRole
+          aws-region: us-east-1
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: apps/${{ matrix.service }}
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.ecr.outputs.registry }}/${{ matrix.service }}:${{ github.sha }}
+          cache-from: type=gha,scope=${{ matrix.service }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.service }}
+          provenance: mode=max
+          sbom: true
+  gitops:
+    needs: image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd k8s/overlays/prod
+          kustomize edit set image 123456789012.dkr.ecr.us-east-1.amazonaws.com/order-service:${GITHUB_SHA}
+          git config user.name shopkart-ci && git config user.email ci@shopkart.example
+          git commit -am "deploy(prod): ${GITHUB_SHA::8} [skip ci]" && git push

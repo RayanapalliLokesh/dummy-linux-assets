@@ -1,0 +1,41 @@
+global:
+  scrape_interval: 30s
+  evaluation_interval: 30s
+  external_labels: { cluster: shopkart-prod }
+
+rule_files: [rules/*.yml]
+
+alerting:
+  alertmanagers: [{ static_configs: [{ targets: ["alertmanager:9093"] }] }]
+
+scrape_configs:
+  - job_name: node
+    static_configs: [{ targets: ["10.0.1.23:9100", "10.0.1.47:9100"] }]
+  - job_name: order-service-vm
+    metrics_path: /actuator/prometheus
+    static_configs: [{ targets: ["10.0.2.15:8080", "10.0.2.16:8080", "10.0.2.17:8080"] }]
+  - job_name: kubernetes-pods
+    kubernetes_sd_configs: [{ role: pod }]
+    relabel_configs:
+      - { source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_scrape], action: keep, regex: "true" }
+      - { source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_path], target_label: __metrics_path__, regex: (.+) }
+      - source_labels: [__address__, __meta_kubernetes_pod_annotation_prometheus_io_port]
+        regex: ([^:]+)(?::\d+)?;(\d+)
+        replacement: $1:$2
+        target_label: __address__
+      - { source_labels: [__meta_kubernetes_namespace], target_label: namespace }
+      - { source_labels: [__meta_kubernetes_pod_label_app_kubernetes_io_name], target_label: service }
+  - job_name: blackbox-https
+    metrics_path: /probe
+    params: { module: [http_2xx] }
+    static_configs: [{ targets: ["https://api.shop.example.com/health", "https://api.carrier-sim.example", "https://api.stripe-sim.example"] }]
+    relabel_configs:
+      - { source_labels: [__address__], target_label: __param_target }
+      - { source_labels: [__param_target], target_label: instance }
+      - { target_label: __address__, replacement: "blackbox-exporter:9115" }
+
+# Amazon Managed Service for Prometheus (AMP): remote_write with SigV4
+remote_write:
+  - url: https://aps-workspaces.us-east-1.amazonaws.com/workspaces/ws-1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d/api/v1/remote_write
+    sigv4: { region: us-east-1 }
+    queue_config: { max_samples_per_send: 1000, capacity: 2500 }

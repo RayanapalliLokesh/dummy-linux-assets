@@ -1,0 +1,76 @@
+NAMESPACE      NAME                                          READY   STATUS             RESTARTS        AGE     IP            NODE
+shopkart       order-service-be870f4d8-3462c                 1/1     Running            0               9d      10.0.18.191   ip-10-0-35-143.ec2.internal
+shopkart       order-service-be870f4d8-80e9d                 1/1     Running            2 (4d ago)      5d      10.0.38.240   ip-10-0-29-180.ec2.internal
+shopkart       order-service-be870f4d8-a6794                 1/1     Running            0               18d     10.0.24.149   ip-10-0-14-119.ec2.internal
+shopkart       catalog-service-20aa78cb6-5db0b               1/1     Running            0               31d     10.0.56.208   ip-10-0-46-6.ec2.internal
+shopkart       catalog-service-20aa78cb6-41e9b               1/1     Running            0               24d     10.0.57.242   ip-10-0-46-6.ec2.internal
+shopkart       catalog-service-20aa78cb6-52df0               1/1     Running            0               40d     10.0.23.54    ip-10-0-35-143.ec2.internal
+shopkart       cart-service-74369a64a-965ea                  0/1     CrashLoopBackOff   47 (2m13s ago)  30d     10.0.23.243   ip-10-0-35-143.ec2.internal
+shopkart       cart-service-74369a64a-c02cc                  1/1     Running            0               36d     10.0.37.54    ip-10-0-46-6.ec2.internal
+shopkart       cart-service-74369a64a-cbaa3                  1/1     Running            0               6d      10.0.32.114   ip-10-0-15-105.ec2.internal
+shopkart       payment-service-7e101d192-72078               0/1     ImagePullBackOff   0               15d     10.0.42.117   ip-10-0-35-143.ec2.internal
+shopkart       payment-service-7e101d192-17d27               1/1     Running            0               14d     10.0.42.87    ip-10-0-35-143.ec2.internal
+shopkart       payment-service-7e101d192-0caae               1/1     Running            1 (5d ago)      24d     10.0.39.25    ip-10-0-46-6.ec2.internal
+shopkart       frontend-336de5c35-fe5e1                      1/1     Running            0               38d     10.0.49.150   ip-10-0-29-180.ec2.internal
+shopkart       frontend-336de5c35-d0810                      1/1     Running            0               39d     10.0.44.129   ip-10-0-46-6.ec2.internal
+shopkart       frontend-336de5c35-eadcb                      1/1     Running            0               16d     10.0.11.91    ip-10-0-14-119.ec2.internal
+shopkart       recommender-fb69bf315-1bd45                   0/1     OOMKilled          12 (5m ago)     5d      10.0.45.187   ip-10-0-46-6.ec2.internal
+shopkart       recommender-fb69bf315-d8f15                   1/1     Running            0               21d     10.0.32.94    ip-10-0-39-137.ec2.internal
+shopkart       recommender-fb69bf315-c2a30                   1/1     Running            0               8d      10.0.10.158   ip-10-0-29-96.ec2.internal
+monitoring     prometheus-server-2fac5c204-85a1f             1/1     Running            4 (2d ago)      1d      10.0.32.226   ip-10-0-39-137.ec2.internal
+monitoring     grafana-edfcee063-a34e4                       0/1     Pending            0               14m     <none>        <none>
+monitoring     grafana-edfcee063-5cd5c                       1/1     Running            0               35d     10.0.40.155   ip-10-0-35-143.ec2.internal
+monitoring     alertmanager-3ceb7b02c-d576d                  1/1     Running            0               28d     10.0.27.59    ip-10-0-12-94.ec2.internal
+monitoring     node-exporter-7535a                           1/1     Running            0               30d     10.0.58.51    ip-10-0-29-180.ec2.internal
+monitoring     node-exporter-af46c                           1/1     Running            0               16d     10.0.17.85    ip-10-0-29-180.ec2.internal
+monitoring     node-exporter-f07d1                           1/1     Running            0               8d      10.0.31.36    ip-10-0-29-96.ec2.internal
+monitoring     node-exporter-33205                           1/1     Running            0               13d     10.0.52.69    ip-10-0-39-137.ec2.internal
+monitoring     node-exporter-b11fe                           1/1     Running            0               38d     10.0.38.240   ip-10-0-15-105.ec2.internal
+monitoring     node-exporter-b4a1b                           1/1     Running            0               10d     10.0.30.60    ip-10-0-15-105.ec2.internal
+monitoring     node-exporter-fce6a                           1/1     Running            0               3d      10.0.58.213   ip-10-0-39-137.ec2.internal
+monitoring     node-exporter-ed360                           1/1     Running            0               29d     10.0.19.154   ip-10-0-39-137.ec2.internal
+monitoring     node-exporter-bd685                           1/1     Running            0               10d     10.0.32.184   ip-10-0-46-6.ec2.internal
+monitoring     kube-state-metrics-161572687-b9929            1/1     Running            0               37d     10.0.29.122   ip-10-0-14-119.ec2.internal
+monitoring     kube-state-metrics-161572687-ed237            1/1     Running            0               8d      10.0.58.141   ip-10-0-12-94.ec2.internal
+kube-system    coredns-38d30902e-8dc61                       1/1     Running            0               25d     10.0.51.125   ip-10-0-39-137.ec2.internal
+kube-system    coredns-38d30902e-3d364                       1/1     Running            0               38d     10.0.51.214   ip-10-0-14-119.ec2.internal
+kube-system    aws-node-dd1bd                                1/1     Running            0               7d      10.0.43.65    ip-10-0-12-94.ec2.internal
+kube-system    aws-node-fd93a                                1/1     Running            0               14d     10.0.37.95    ip-10-0-12-94.ec2.internal
+kube-system    aws-node-bffa1                                1/1     Running            0               16d     10.0.19.19    ip-10-0-15-105.ec2.internal
+kube-system    aws-node-a6b4c                                1/1     Running            0               10d     10.0.48.77    ip-10-0-29-180.ec2.internal
+kube-system    aws-node-6c0ef                                1/1     Running            0               5d      10.0.49.54    ip-10-0-14-119.ec2.internal
+kube-system    aws-node-1c2b2                                1/1     Running            0               26d     10.0.56.215   ip-10-0-51-175.ec2.internal
+kube-system    aws-node-ba486                                1/1     Running            0               38d     10.0.34.10    ip-10-0-29-180.ec2.internal
+kube-system    aws-node-4f795                                1/1     Running            0               11d     10.0.36.73    ip-10-0-29-96.ec2.internal
+kube-system    aws-node-4420e                                1/1     Running            0               23d     10.0.12.60    ip-10-0-15-105.ec2.internal
+kube-system    kube-proxy-f3ddc                              1/1     Running            0               40d     10.0.38.224   ip-10-0-39-137.ec2.internal
+kube-system    kube-proxy-9cfb2                              1/1     Running            0               6d      10.0.42.103   ip-10-0-35-143.ec2.internal
+kube-system    kube-proxy-99aba                              1/1     Running            0               3d      10.0.10.20    ip-10-0-35-143.ec2.internal
+kube-system    kube-proxy-a199c                              1/1     Running            0               17d     10.0.20.82    ip-10-0-51-175.ec2.internal
+kube-system    kube-proxy-a122b                              1/1     Running            0               33d     10.0.47.214   ip-10-0-29-96.ec2.internal
+kube-system    kube-proxy-16325                              1/1     Running            0               13d     10.0.12.44    ip-10-0-35-143.ec2.internal
+kube-system    kube-proxy-8edca                              1/1     Running            0               10d     10.0.48.58    ip-10-0-12-94.ec2.internal
+kube-system    kube-proxy-739af                              1/1     Running            0               28d     10.0.42.45    ip-10-0-29-96.ec2.internal
+kube-system    kube-proxy-fd9f5                              1/1     Running            0               22d     10.0.58.244   ip-10-0-39-137.ec2.internal
+kube-system    ebs-csi-controller-bf624fb36-11f9c            1/1     Running            0               21d     10.0.43.32    ip-10-0-46-6.ec2.internal
+kube-system    aws-load-balancer-controller-31d287555-60aa8  1/1     Running            0               16d     10.0.42.214   ip-10-0-29-96.ec2.internal
+kube-system    metrics-server-42c4bbf03-ed64b                1/1     Running            1 (5d ago)      34d     10.0.54.172   ip-10-0-29-180.ec2.internal
+kube-system    eks-pod-identity-agent-c0139                  1/1     Running            0               18d     10.0.42.229   ip-10-0-29-96.ec2.internal
+kube-system    eks-pod-identity-agent-93a65                  1/1     Running            0               31d     10.0.48.87    ip-10-0-46-6.ec2.internal
+kube-system    eks-pod-identity-agent-c2a6b                  1/1     Running            0               32d     10.0.44.58    ip-10-0-35-143.ec2.internal
+kube-system    eks-pod-identity-agent-07635                  1/1     Running            0               14d     10.0.23.150   ip-10-0-39-137.ec2.internal
+kube-system    eks-pod-identity-agent-79678                  1/1     Running            0               10d     10.0.55.41    ip-10-0-12-94.ec2.internal
+kube-system    eks-pod-identity-agent-9b364                  1/1     Running            0               2d      10.0.60.159   ip-10-0-14-119.ec2.internal
+kube-system    eks-pod-identity-agent-9a498                  1/1     Running            0               20d     10.0.10.34    ip-10-0-12-94.ec2.internal
+kube-system    eks-pod-identity-agent-c802c                  1/1     Running            0               15d     10.0.23.82    ip-10-0-39-137.ec2.internal
+kube-system    eks-pod-identity-agent-2d6ce                  1/1     Running            0               27d     10.0.54.228   ip-10-0-51-175.ec2.internal
+argocd         argocd-server-6ca2ad57a-13a66                 1/1     Running            0               17d     10.0.28.102   ip-10-0-39-137.ec2.internal
+argocd         argocd-repo-server-da1e3dbfa-2b43a            1/1     Running            0               11d     10.0.26.219   ip-10-0-12-94.ec2.internal
+argocd         argocd-repo-server-da1e3dbfa-cc6fd            1/1     Running            0               39d     10.0.38.72    ip-10-0-29-180.ec2.internal
+argocd         argocd-application-controller-a73440075-6de4b 1/1     Running            2 (8d ago)      6d      10.0.55.104   ip-10-0-35-143.ec2.internal
+argocd         argocd-application-controller-a73440075-8487c 1/1     Running            0               20d     10.0.25.200   ip-10-0-29-96.ec2.internal
+karpenter      karpenter-dceda7865-8bdf2                     1/1     Running            0               28d     10.0.23.243   ip-10-0-12-94.ec2.internal
+external-dns   external-dns-1c7f9efe0-acb06                  1/1     Running            0               19d     10.0.18.85    ip-10-0-51-175.ec2.internal
+shopkart       db-migrate-ab8e3                              0/1     Completed          0               3d      10.0.22.9     ip-10-0-51-175.ec2.internal
+shopkart       old-cronjob-29012345-009e5                    0/1     Error              0               9d      10.0.31.4     ip-10-0-15-105.ec2.internal
+default        debug-pod                                     1/1     Running            0               61d     10.0.40.7     ip-10-0-12-94.ec2.internal

@@ -1,0 +1,48 @@
+Name:             cart-service-6f8c9d7b5-k2x9p
+Namespace:        shopkart
+Priority:         0
+Service Account:  cart-service
+Node:             ip-10-0-14-119.ec2.internal/10.0.31.77
+Start Time:       Sat, 19 Dec 2026 10:02:11 +0000
+Labels:           app.kubernetes.io/name=cart-service
+                  pod-template-hash=6f8c9d7b5
+Status:           Running
+IP:               10.0.31.120
+Controlled By:    ReplicaSet/cart-service-6f8c9d7b5
+Containers:
+  cart-service:
+    Container ID:   containerd://4f7ce8d40a4ac375dbbd4d8601bcbd18fffee68d1469e6f39fb059a9c923bd22
+    Image:          123456789012.dkr.ecr.us-east-1.amazonaws.com/cart-service:2.4.0
+    Port:           8080/TCP
+    State:          Waiting
+      Reason:       CrashLoopBackOff
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    1
+      Started:      Tue, 22 Dec 2026 09:58:01 +0000
+      Finished:     Tue, 22 Dec 2026 09:58:09 +0000
+    Ready:          False
+    Restart Count:  47
+    Limits:
+      memory:  512Mi
+    Requests:
+      cpu:      250m
+      memory:   256Mi
+    Liveness:   http-get http://:8080/actuator/health/liveness delay=5s timeout=1s period=10s #success=1 #failure=3
+    Readiness:  http-get http://:8080/actuator/health/readiness delay=5s timeout=1s period=10s #success=1 #failure=3
+    Environment:
+      SPRING_PROFILES_ACTIVE:  prod
+      SPRING_DATA_REDIS_HOST:  <set to the key 'redis_host' of config map 'cart-config'>  Optional: false
+      DB_PASSWORD:             <set to the key 'password' in secret 'cart-db'>  Optional: false
+Conditions:
+  Type              Status
+  Initialized       True
+  Ready             False
+  ContainersReady   False
+  PodScheduled      True
+Events:
+  Type     Reason     Age                    From     Message
+  ----     ------     ----                   ----     -------
+  Warning  Unhealthy  31m (x140 over 3d)     kubelet  Liveness probe failed: Get "http://10.0.31.120:8080/actuator/health/liveness": dial tcp 10.0.31.120:8080: connect: connection refused
+  Normal   Pulled     6m (x47 over 3d)       kubelet  Container image "123456789012.dkr.ecr.us-east-1.amazonaws.com/cart-service:2.4.0" already present on machine
+  Warning  BackOff    2m13s (x1210 over 3d)  kubelet  Back-off restarting failed container cart-service in pod cart-service-6f8c9d7b5-k2x9p_shopkart

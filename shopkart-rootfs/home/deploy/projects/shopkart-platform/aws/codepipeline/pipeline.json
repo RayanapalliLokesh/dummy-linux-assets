@@ -1,0 +1,18 @@
+{
+  "pipeline": {
+    "name": "shopkart-order-service",
+    "pipelineType": "V2",
+    "roleArn": "arn:aws:iam::123456789012:role/codepipeline-shopkart",
+    "artifactStore": { "type": "S3", "location": "shopkart-pipeline-artifacts-123456789012" },
+    "stages": [
+      { "name": "Source", "actions": [{ "name": "GitHub", "actionTypeId": { "category": "Source", "owner": "AWS", "provider": "CodeStarSourceConnection", "version": "1" },
+          "configuration": { "ConnectionArn": "arn:aws:codeconnections:us-east-1:123456789012:connection/abcd-1234", "FullRepositoryId": "shopkart/shopkart-platform", "BranchName": "main" },
+          "outputArtifacts": [{ "name": "src" }] }] },
+      { "name": "Build", "actions": [{ "name": "CodeBuild", "actionTypeId": { "category": "Build", "owner": "AWS", "provider": "CodeBuild", "version": "1" },
+          "configuration": { "ProjectName": "shopkart-order-service" }, "inputArtifacts": [{ "name": "src" }], "outputArtifacts": [{ "name": "img" }] }] },
+      { "name": "Approve", "actions": [{ "name": "ManualApproval", "actionTypeId": { "category": "Approval", "owner": "AWS", "provider": "Manual", "version": "1" } }] },
+      { "name": "Deploy", "actions": [{ "name": "ECS", "actionTypeId": { "category": "Deploy", "owner": "AWS", "provider": "ECS", "version": "1" },
+          "configuration": { "ClusterName": "shopkart-ecs", "ServiceName": "order-service", "FileName": "imagedefinitions.json" }, "inputArtifacts": [{ "name": "img" }] }] }
+    ]
+  }
+}

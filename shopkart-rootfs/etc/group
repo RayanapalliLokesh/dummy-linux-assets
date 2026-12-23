@@ -1,0 +1,10 @@
+root:x:0:
+wheel:x:10:ec2-user,deploy,test
+docker:x:991:ec2-user,jenkins,deploy
+nginx:x:992:
+jenkins:x:993:
+app:x:1001:
+deploy:x:1002:
+ansible:x:1003:
+devops:x:2000:deploy,ansible,ec2-user
+test:x:1050:

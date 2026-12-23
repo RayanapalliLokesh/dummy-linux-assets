@@ -1,0 +1,11 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: payment-service-ingress
+  namespace: shopkart
+spec:
+  podSelector: { matchLabels: { app.kubernetes.io/name: payment-service } }
+  policyTypes: [Ingress]
+  ingress:
+    - from: [{ podSelector: { matchLabels: { app.kubernetes.io/name: order-service } } }]
+      ports: [{ port: 8080 }]

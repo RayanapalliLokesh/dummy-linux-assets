@@ -1,0 +1,812 @@
+Dec  1 00:31:40 ip-10-0-1-23 kernel: [265347.633847] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 758.
+Dec  1 00:51:15 ip-10-0-1-23 kernel: [630676.416475] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  1 01:14:19 ip-10-0-1-23 kernel: [352011.193536] audit: type=1400 audit(1796087659.516:7994): avc:  denied  { read } for  pid=7079 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  1 02:40:33 ip-10-0-1-23 kernel: [469732.694444] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 03:20:28 ip-10-0-1-23 kernel: [952483.452903] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 05:07:49 ip-10-0-1-23 kernel: [781034.829983] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 604.
+Dec  1 06:07:16 ip-10-0-1-23 kernel: [609778.989218] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  1 06:55:21 ip-10-0-1-23 kernel: [1772943.395737] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 06:59:30 ip-10-0-1-23 kernel: [240996.815432] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  1 08:08:09 ip-10-0-1-23 kernel: [255644.809511] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 254.
+Dec  1 08:26:12 ip-10-0-1-23 kernel: [207301.780967] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 10:07:27 ip-10-0-1-23 kernel: [1286086.551983] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 238.
+Dec  1 10:16:10 ip-10-0-1-23 kernel: [1850108.839566] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 724.
+Dec  1 10:45:33 ip-10-0-1-23 kernel: [494147.851370] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 403.
+Dec  1 11:31:36 ip-10-0-1-23 kernel: [779669.324754] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 13:49:40 ip-10-0-1-23 kernel: [708789.570060] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 997.
+Dec  1 14:03:30 ip-10-0-1-23 kernel: [1596292.430579] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 15:15:25 ip-10-0-1-23 kernel: [472430.425309] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 747.
+Dec  1 15:40:47 ip-10-0-1-23 kernel: [1634722.838291] audit: type=1400 audit(1796139647.366:9407): avc:  denied  { read } for  pid=9262 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  1 15:54:39 ip-10-0-1-23 kernel: [1344661.636695] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 894.
+Dec  1 16:05:31 ip-10-0-1-23 kernel: [523884.616372] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 851.
+Dec  1 16:45:39 ip-10-0-1-23 kernel: [124831.318216] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 221.
+Dec  1 17:07:27 ip-10-0-1-23 kernel: [419801.244591] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 17:12:54 ip-10-0-1-23 kernel: [1075881.275285] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 17:44:30 ip-10-0-1-23 kernel: [1315974.493933] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 19:07:38 ip-10-0-1-23 kernel: [779517.682045] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 19:18:24 ip-10-0-1-23 kernel: [499249.984913] audit: type=1400 audit(1796152704.926:2654): avc:  denied  { read } for  pid=3034 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  1 20:42:02 ip-10-0-1-23 kernel: [1284667.661978] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  1 21:14:08 ip-10-0-1-23 kernel: [1754344.683024] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 63.
+Dec  1 22:37:27 ip-10-0-1-23 kernel: [329858.214090] audit: type=1400 audit(1796164647.693:1490): avc:  denied  { read } for  pid=8612 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  1 23:39:34 ip-10-0-1-23 kernel: [588235.123579] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  1 23:46:07 ip-10-0-1-23 kernel: [700900.784834] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 617.
+Dec  2 00:26:03 ip-10-0-1-23 kernel: [870083.465821] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 87.
+Dec  2 00:52:29 ip-10-0-1-23 kernel: [596971.104640] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 69.
+Dec  2 01:13:56 ip-10-0-1-23 kernel: [369475.444409] audit: type=1400 audit(1796174036.290:8661): avc:  denied  { read } for  pid=4304 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  2 03:39:28 ip-10-0-1-23 kernel: [1019943.724586] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 03:43:00 ip-10-0-1-23 kernel: [1875990.125594] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 03:46:26 ip-10-0-1-23 kernel: [502861.353610] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 03:49:26 ip-10-0-1-23 kernel: [1708922.820161] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 03:53:43 ip-10-0-1-23 kernel: [606619.930502] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  2 04:42:33 ip-10-0-1-23 kernel: [1057336.587407] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 05:09:41 ip-10-0-1-23 kernel: [103846.277022] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  2 06:05:53 ip-10-0-1-23 kernel: [1372071.604958] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  2 07:26:58 ip-10-0-1-23 kernel: [273465.142411] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 07:28:23 ip-10-0-1-23 kernel: [1100758.962497] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 07:48:54 ip-10-0-1-23 kernel: [922794.567993] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 08:13:24 ip-10-0-1-23 kernel: [791626.172165] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 08:33:45 ip-10-0-1-23 kernel: [208900.495391] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 08:38:41 ip-10-0-1-23 kernel: [620782.913070] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  2 11:45:15 ip-10-0-1-23 kernel: [1641360.160649] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 12:51:52 ip-10-0-1-23 kernel: [899692.848475] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 14:27:30 ip-10-0-1-23 kernel: [938342.385103] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 628.
+Dec  2 14:34:30 ip-10-0-1-23 kernel: [1766747.412847] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 14:42:24 ip-10-0-1-23 kernel: [733336.383412] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 14:46:21 ip-10-0-1-23 kernel: [127391.264302] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 14:49:42 ip-10-0-1-23 kernel: [1254640.403626] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  2 14:56:45 ip-10-0-1-23 kernel: [519088.295259] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 290.
+Dec  2 15:24:47 ip-10-0-1-23 kernel: [1852601.350677] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 15:32:58 ip-10-0-1-23 kernel: [633783.363778] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 214.
+Dec  2 16:28:05 ip-10-0-1-23 kernel: [207646.840951] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 662.
+Dec  2 16:29:52 ip-10-0-1-23 kernel: [329500.539849] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 18:29:19 ip-10-0-1-23 kernel: [1725649.680702] audit: type=1400 audit(1796236159.982:6475): avc:  denied  { read } for  pid=8817 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  2 18:36:21 ip-10-0-1-23 kernel: [1251664.137049] audit: type=1400 audit(1796236581.918:1122): avc:  denied  { read } for  pid=8021 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  2 20:18:27 ip-10-0-1-23 kernel: [1550317.402366] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  2 21:04:07 ip-10-0-1-23 kernel: [1672998.521011] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 88.
+Dec  2 21:24:58 ip-10-0-1-23 kernel: [1728083.416041] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 477.
+Dec  2 21:55:53 ip-10-0-1-23 kernel: [1151914.781327] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 22:25:02 ip-10-0-1-23 kernel: [1729448.790835] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  2 23:01:29 ip-10-0-1-23 kernel: [680672.781955] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 114.
+Dec  3 03:39:00 ip-10-0-1-23 kernel: [1045353.460637] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 04:09:02 ip-10-0-1-23 kernel: [1767593.564141] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 04:29:10 ip-10-0-1-23 kernel: [808384.234242] audit: type=1400 audit(1796272150.820:1101): avc:  denied  { read } for  pid=5339 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  3 04:52:35 ip-10-0-1-23 kernel: [1292979.804803] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 929.
+Dec  3 05:15:04 ip-10-0-1-23 kernel: [1652077.542623] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 05:37:35 ip-10-0-1-23 kernel: [168625.350019] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 1020.
+Dec  3 05:39:57 ip-10-0-1-23 kernel: [751702.329632] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 466.
+Dec  3 07:04:16 ip-10-0-1-23 kernel: [583746.202352] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 07:04:37 ip-10-0-1-23 kernel: [210232.960504] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 07:29:36 ip-10-0-1-23 kernel: [1638038.947420] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 922.
+Dec  3 07:45:30 ip-10-0-1-23 kernel: [993833.443920] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 08:19:53 ip-10-0-1-23 kernel: [742635.661161] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 691.
+Dec  3 08:36:34 ip-10-0-1-23 kernel: [200802.137198] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 08:54:45 ip-10-0-1-23 kernel: [1194997.436179] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 09:19:34 ip-10-0-1-23 kernel: [1298606.495733] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 26.
+Dec  3 10:29:28 ip-10-0-1-23 kernel: [1238194.159913] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 531.
+Dec  3 11:15:20 ip-10-0-1-23 kernel: [826049.969334] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 12:37:58 ip-10-0-1-23 kernel: [1899161.430666] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 85.
+Dec  3 13:56:23 ip-10-0-1-23 kernel: [1752436.941058] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 13:57:36 ip-10-0-1-23 kernel: [679786.139976] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 14:31:53 ip-10-0-1-23 kernel: [592184.609300] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 973.
+Dec  3 16:07:57 ip-10-0-1-23 kernel: [528154.170657] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 16:20:10 ip-10-0-1-23 kernel: [1013563.634655] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 32.
+Dec  3 16:20:52 ip-10-0-1-23 kernel: [1785817.286588] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 656.
+Dec  3 17:10:57 ip-10-0-1-23 kernel: [1607577.202247] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 574.
+Dec  3 17:52:46 ip-10-0-1-23 kernel: [1397384.462256] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 18:09:57 ip-10-0-1-23 kernel: [1120314.818713] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 18:44:19 ip-10-0-1-23 kernel: [1384535.231649] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 183.
+Dec  3 19:07:05 ip-10-0-1-23 kernel: [1090357.337797] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 19:34:31 ip-10-0-1-23 kernel: [1606219.278269] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  3 19:57:19 ip-10-0-1-23 kernel: [400376.760318] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 718.
+Dec  3 21:09:52 ip-10-0-1-23 kernel: [313508.476937] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 941.
+Dec  3 22:02:57 ip-10-0-1-23 kernel: [842946.396836] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  3 23:35:27 ip-10-0-1-23 kernel: [1493440.150026] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 686.
+Dec  3 23:41:15 ip-10-0-1-23 kernel: [408721.826943] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 587.
+Dec  4 00:03:32 ip-10-0-1-23 kernel: [398920.320657] audit: type=1400 audit(1796342612.939:7582): avc:  denied  { read } for  pid=3400 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  4 00:58:09 ip-10-0-1-23 kernel: [1859247.116621] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 01:43:43 ip-10-0-1-23 kernel: [1209992.219987] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 355.
+Dec  4 02:31:58 ip-10-0-1-23 kernel: [1252775.306454] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 743.
+Dec  4 02:57:07 ip-10-0-1-23 kernel: [651979.155931] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  4 05:03:28 ip-10-0-1-23 kernel: [446847.510677] audit: type=1400 audit(1796360608.132:281): avc:  denied  { read } for  pid=1034 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  4 05:09:47 ip-10-0-1-23 kernel: [299764.964021] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 787.
+Dec  4 05:16:54 ip-10-0-1-23 kernel: [1223099.424611] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  4 05:17:11 ip-10-0-1-23 kernel: [1372872.820013] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 170.
+Dec  4 05:50:34 ip-10-0-1-23 kernel: [447994.997249] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  4 06:15:01 ip-10-0-1-23 kernel: [911942.857646] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 965.
+Dec  4 06:40:15 ip-10-0-1-23 kernel: [238525.374595] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 06:41:30 ip-10-0-1-23 kernel: [1342550.925924] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  4 08:36:48 ip-10-0-1-23 kernel: [659313.725157] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 08:42:09 ip-10-0-1-23 kernel: [216306.469020] audit: type=1400 audit(1796373729.300:4897): avc:  denied  { read } for  pid=6060 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  4 09:27:40 ip-10-0-1-23 kernel: [403589.160307] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  4 09:31:35 ip-10-0-1-23 kernel: [1282196.310257] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 09:36:02 ip-10-0-1-23 kernel: [1061523.976993] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 10:49:04 ip-10-0-1-23 kernel: [1374377.742838] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 758.
+Dec  4 10:49:09 ip-10-0-1-23 kernel: [1693661.773344] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 473.
+Dec  4 11:18:37 ip-10-0-1-23 kernel: [1623170.266236] audit: type=1400 audit(1796383117.514:6679): avc:  denied  { read } for  pid=3607 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  4 11:34:23 ip-10-0-1-23 kernel: [744199.408387] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 12:22:49 ip-10-0-1-23 kernel: [1773016.220898] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 146.
+Dec  4 13:37:42 ip-10-0-1-23 kernel: [1191756.261334] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 45.
+Dec  4 13:51:05 ip-10-0-1-23 kernel: [234355.964429] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 14:48:44 ip-10-0-1-23 kernel: [1776730.659604] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 15:48:22 ip-10-0-1-23 kernel: [559056.346145] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 116.
+Dec  4 16:15:45 ip-10-0-1-23 kernel: [1800982.424631] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 236.
+Dec  4 16:57:16 ip-10-0-1-23 kernel: [757870.395570] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 17:28:08 ip-10-0-1-23 kernel: [1203527.329492] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 18:04:24 ip-10-0-1-23 kernel: [809805.802469] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  4 18:29:04 ip-10-0-1-23 kernel: [123308.960673] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 19:19:57 ip-10-0-1-23 kernel: [1337706.445443] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 294.
+Dec  4 21:21:28 ip-10-0-1-23 kernel: [313281.411179] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  4 22:17:52 ip-10-0-1-23 kernel: [1636490.259837] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 122.
+Dec  4 22:28:31 ip-10-0-1-23 kernel: [517237.303588] audit: type=1400 audit(1796423311.231:8694): avc:  denied  { read } for  pid=6695 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  4 22:53:09 ip-10-0-1-23 kernel: [1024571.636212] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 808.
+Dec  4 23:24:46 ip-10-0-1-23 kernel: [921645.154835] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 00:45:55 ip-10-0-1-23 kernel: [610081.325955] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 01:11:55 ip-10-0-1-23 kernel: [356126.865412] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 02:03:00 ip-10-0-1-23 kernel: [146266.294629] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 03:04:31 ip-10-0-1-23 kernel: [371204.145095] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 03:05:46 ip-10-0-1-23 kernel: [548811.721817] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 03:24:54 ip-10-0-1-23 kernel: [326908.989530] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 04:05:52 ip-10-0-1-23 kernel: [694363.160989] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 164.
+Dec  5 04:06:39 ip-10-0-1-23 kernel: [995040.130966] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 634.
+Dec  5 05:15:30 ip-10-0-1-23 kernel: [1711590.985868] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 449.
+Dec  5 05:38:19 ip-10-0-1-23 kernel: [1044900.878970] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 05:42:00 ip-10-0-1-23 kernel: [108275.224769] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 907.
+Dec  5 06:10:57 ip-10-0-1-23 kernel: [507166.820946] audit: type=1400 audit(1796451057.760:6972): avc:  denied  { read } for  pid=8668 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  5 06:13:15 ip-10-0-1-23 kernel: [1763147.950858] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 06:18:26 ip-10-0-1-23 kernel: [1140863.270057] audit: type=1400 audit(1796451506.237:4927): avc:  denied  { read } for  pid=7389 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  5 06:24:41 ip-10-0-1-23 kernel: [647836.102756] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 07:38:05 ip-10-0-1-23 kernel: [956653.301185] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 09:45:14 ip-10-0-1-23 kernel: [1000731.588951] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 349.
+Dec  5 10:13:05 ip-10-0-1-23 kernel: [935179.136410] audit: type=1400 audit(1796465585.199:6785): avc:  denied  { read } for  pid=3804 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  5 10:33:28 ip-10-0-1-23 kernel: [113731.995070] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 992.
+Dec  5 10:40:04 ip-10-0-1-23 kernel: [1175039.212164] audit: type=1400 audit(1796467204.292:4330): avc:  denied  { read } for  pid=7658 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  5 11:33:00 ip-10-0-1-23 kernel: [349583.973002] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 11:56:27 ip-10-0-1-23 kernel: [1018347.392207] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 12:02:18 ip-10-0-1-23 kernel: [1160861.660147] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 229.
+Dec  5 13:32:08 ip-10-0-1-23 kernel: [607483.366003] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 370.
+Dec  5 13:51:54 ip-10-0-1-23 kernel: [1196352.886198] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 222.
+Dec  5 14:37:47 ip-10-0-1-23 kernel: [1882505.123248] audit: type=1400 audit(1796481467.508:2068): avc:  denied  { read } for  pid=7594 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  5 14:45:07 ip-10-0-1-23 kernel: [1195982.946929] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 14:59:02 ip-10-0-1-23 kernel: [347244.796735] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 15:09:29 ip-10-0-1-23 kernel: [1212275.550289] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 15:34:18 ip-10-0-1-23 kernel: [126113.839562] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 15:43:14 ip-10-0-1-23 kernel: [611240.975773] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 16:09:39 ip-10-0-1-23 kernel: [124496.508092] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 16:11:48 ip-10-0-1-23 kernel: [458910.931978] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 16:56:18 ip-10-0-1-23 kernel: [1106991.443736] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 60.
+Dec  5 17:57:51 ip-10-0-1-23 kernel: [240211.596878] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 775.
+Dec  5 18:16:25 ip-10-0-1-23 kernel: [1630870.972659] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 871.
+Dec  5 18:17:35 ip-10-0-1-23 kernel: [1029283.713958] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 19:32:04 ip-10-0-1-23 kernel: [286334.123768] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  5 20:34:27 ip-10-0-1-23 kernel: [1450575.315340] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 20:42:19 ip-10-0-1-23 kernel: [1131633.591545] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 22:06:20 ip-10-0-1-23 kernel: [762998.130989] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 351.
+Dec  5 22:51:13 ip-10-0-1-23 kernel: [1316189.449403] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 22:54:06 ip-10-0-1-23 kernel: [1849901.403637] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 29.
+Dec  5 23:27:33 ip-10-0-1-23 kernel: [1457069.106566] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  5 23:57:47 ip-10-0-1-23 kernel: [900443.480953] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 1015.
+Dec  6 01:20:03 ip-10-0-1-23 kernel: [392061.967257] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 264.
+Dec  6 01:27:04 ip-10-0-1-23 kernel: [1366032.938726] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 03:23:56 ip-10-0-1-23 kernel: [772703.413830] audit: type=1400 audit(1796527436.763:5485): avc:  denied  { read } for  pid=5721 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  6 04:46:21 ip-10-0-1-23 kernel: [1061359.149802] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 07:13:22 ip-10-0-1-23 kernel: [1632204.473553] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 07:34:51 ip-10-0-1-23 kernel: [981650.522838] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  6 07:47:10 ip-10-0-1-23 kernel: [1199870.369669] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 08:10:52 ip-10-0-1-23 kernel: [1795748.740126] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 979.
+Dec  6 08:11:35 ip-10-0-1-23 kernel: [1841609.670138] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 778.
+Dec  6 09:34:07 ip-10-0-1-23 kernel: [251631.931784] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  6 09:51:48 ip-10-0-1-23 kernel: [1679251.699933] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 10:02:51 ip-10-0-1-23 kernel: [1762902.983121] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 10:08:08 ip-10-0-1-23 kernel: [1445658.167965] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 10:19:28 ip-10-0-1-23 kernel: [120272.764081] audit: type=1400 audit(1796552368.927:1036): avc:  denied  { read } for  pid=7485 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  6 12:43:16 ip-10-0-1-23 kernel: [661772.289620] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 13:25:27 ip-10-0-1-23 kernel: [1386990.210197] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 269.
+Dec  6 13:40:36 ip-10-0-1-23 kernel: [1267075.315238] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 665.
+Dec  6 14:16:28 ip-10-0-1-23 kernel: [719022.546649] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 16:46:20 ip-10-0-1-23 kernel: [1580948.825514] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 17:50:24 ip-10-0-1-23 kernel: [1745433.678396] audit: type=1400 audit(1796579424.692:4840): avc:  denied  { read } for  pid=1625 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  6 18:11:45 ip-10-0-1-23 kernel: [1079223.161350] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 18:50:56 ip-10-0-1-23 kernel: [924961.861045] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 20:43:50 ip-10-0-1-23 kernel: [1399025.602604] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 21:00:09 ip-10-0-1-23 kernel: [704857.964336] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 304.
+Dec  6 21:30:38 ip-10-0-1-23 kernel: [639114.968637] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  6 22:49:58 ip-10-0-1-23 kernel: [1331596.249691] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 00:08:06 ip-10-0-1-23 kernel: [155878.692274] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 131.
+Dec  7 02:28:58 ip-10-0-1-23 kernel: [1129477.370831] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 295.
+Dec  7 02:33:22 ip-10-0-1-23 kernel: [708662.440939] audit: type=1400 audit(1796610802.987:8922): avc:  denied  { read } for  pid=7183 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  7 03:04:36 ip-10-0-1-23 kernel: [1224441.582148] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 689.
+Dec  7 03:35:08 ip-10-0-1-23 kernel: [164580.475337] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 04:06:24 ip-10-0-1-23 kernel: [1146694.465828] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 05:24:07 ip-10-0-1-23 kernel: [1801482.437303] audit: type=1400 audit(1796621047.831:1944): avc:  denied  { read } for  pid=3243 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  7 06:49:20 ip-10-0-1-23 kernel: [1470455.781264] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  7 07:25:38 ip-10-0-1-23 kernel: [830337.135413] audit: type=1400 audit(1796628338.375:9911): avc:  denied  { read } for  pid=2030 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  7 07:52:41 ip-10-0-1-23 kernel: [120990.857776] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 08:10:26 ip-10-0-1-23 kernel: [1125730.840683] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  7 10:41:57 ip-10-0-1-23 kernel: [783895.416889] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  7 10:51:26 ip-10-0-1-23 kernel: [987997.556970] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 11:45:24 ip-10-0-1-23 kernel: [451519.937376] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 12:12:37 ip-10-0-1-23 kernel: [1387823.362113] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 230.
+Dec  7 13:36:34 ip-10-0-1-23 kernel: [805294.462209] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 14:56:43 ip-10-0-1-23 kernel: [1065482.279398] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 15:05:52 ip-10-0-1-23 kernel: [497837.815709] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 85.
+Dec  7 15:38:38 ip-10-0-1-23 kernel: [141977.580188] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 15:56:01 ip-10-0-1-23 kernel: [1323585.912666] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  7 16:29:22 ip-10-0-1-23 kernel: [1407696.427647] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 739.
+Dec  7 16:58:07 ip-10-0-1-23 kernel: [1493079.565162] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 18:04:16 ip-10-0-1-23 kernel: [208559.921411] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 961.
+Dec  7 18:12:11 ip-10-0-1-23 kernel: [1503093.346102] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  7 21:10:41 ip-10-0-1-23 kernel: [644697.246888] audit: type=1400 audit(1796677841.719:9274): avc:  denied  { read } for  pid=6817 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  7 21:17:47 ip-10-0-1-23 kernel: [1467539.305277] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 21:24:07 ip-10-0-1-23 kernel: [866447.388915] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 488.
+Dec  7 21:49:37 ip-10-0-1-23 kernel: [839928.143199] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  7 21:57:54 ip-10-0-1-23 kernel: [1121675.507288] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 524.
+Dec  7 22:05:55 ip-10-0-1-23 kernel: [975514.958544] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 8.
+Dec  7 22:39:19 ip-10-0-1-23 kernel: [103005.260745] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 400.
+Dec  7 23:10:34 ip-10-0-1-23 kernel: [1323761.690893] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 8.
+Dec  8 00:00:07 ip-10-0-1-23 kernel: [195058.414224] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 00:31:07 ip-10-0-1-23 kernel: [1375363.483412] audit: type=1400 audit(1796689867.181:8111): avc:  denied  { read } for  pid=8465 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 01:04:09 ip-10-0-1-23 kernel: [286447.486555] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 01:16:52 ip-10-0-1-23 kernel: [427409.277120] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 02:06:38 ip-10-0-1-23 kernel: [1082408.987747] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 02:19:09 ip-10-0-1-23 kernel: [1696834.439762] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 02:57:01 ip-10-0-1-23 kernel: [461240.549568] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 539.
+Dec  8 02:58:35 ip-10-0-1-23 kernel: [860728.174420] audit: type=1400 audit(1796698715.563:5202): avc:  denied  { read } for  pid=3483 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 03:36:30 ip-10-0-1-23 kernel: [1203337.910580] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 663.
+Dec  8 06:00:58 ip-10-0-1-23 kernel: [1892070.489163] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 431.
+Dec  8 06:27:25 ip-10-0-1-23 kernel: [1533193.779720] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 07:14:18 ip-10-0-1-23 kernel: [428982.723888] audit: type=1400 audit(1796714058.721:4853): avc:  denied  { read } for  pid=9775 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 07:45:54 ip-10-0-1-23 kernel: [792065.429132] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 07:47:39 ip-10-0-1-23 kernel: [1479833.739917] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 07:52:21 ip-10-0-1-23 kernel: [1711311.362992] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 09:14:18 ip-10-0-1-23 kernel: [1739111.469092] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 09:28:28 ip-10-0-1-23 kernel: [1817573.524785] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 12:02:02 ip-10-0-1-23 kernel: [196437.438198] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 587.
+Dec  8 12:03:32 ip-10-0-1-23 kernel: [806859.154242] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 13:05:04 ip-10-0-1-23 kernel: [1005169.479118] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 335.
+Dec  8 13:22:42 ip-10-0-1-23 kernel: [118325.696207] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 232.
+Dec  8 14:24:58 ip-10-0-1-23 kernel: [275883.714782] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 14:27:58 ip-10-0-1-23 kernel: [1808146.279256] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 14:38:01 ip-10-0-1-23 kernel: [1401626.299778] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 1003.
+Dec  8 15:14:13 ip-10-0-1-23 kernel: [1229930.250702] audit: type=1400 audit(1796742853.943:5836): avc:  denied  { read } for  pid=8079 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 15:19:16 ip-10-0-1-23 kernel: [1540281.340582] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 15:48:33 ip-10-0-1-23 kernel: [917422.786782] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 17:10:45 ip-10-0-1-23 kernel: [1241816.881101] audit: type=1400 audit(1796749845.345:9343): avc:  denied  { read } for  pid=4905 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 17:27:02 ip-10-0-1-23 kernel: [924176.329649] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 213.
+Dec  8 18:10:59 ip-10-0-1-23 kernel: [105900.623233] audit: type=1400 audit(1796753459.801:1817): avc:  denied  { read } for  pid=9386 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 19:15:26 ip-10-0-1-23 kernel: [1573681.731414] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 19:50:09 ip-10-0-1-23 kernel: [1505632.322831] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 20:01:13 ip-10-0-1-23 kernel: [1340816.578448] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 20:29:23 ip-10-0-1-23 kernel: [869112.430849] audit: type=1400 audit(1796761763.823:7857): avc:  denied  { read } for  pid=7654 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  8 20:59:40 ip-10-0-1-23 kernel: [265706.292884] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 191.
+Dec  8 22:00:58 ip-10-0-1-23 kernel: [1560218.844021] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 928.
+Dec  8 22:17:38 ip-10-0-1-23 kernel: [1125048.953688] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 22:30:30 ip-10-0-1-23 kernel: [153975.529534] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  8 23:05:17 ip-10-0-1-23 kernel: [561256.933011] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  8 23:28:15 ip-10-0-1-23 kernel: [698271.778263] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 984.
+Dec  8 23:54:32 ip-10-0-1-23 kernel: [646112.302809] audit: type=1400 audit(1796774072.368:1419): avc:  denied  { read } for  pid=6057 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  9 00:48:08 ip-10-0-1-23 kernel: [174755.536773] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 443.
+Dec  9 01:43:55 ip-10-0-1-23 kernel: [1720164.269641] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec  9 03:13:38 ip-10-0-1-23 kernel: [1356634.200060] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 03:23:01 ip-10-0-1-23 kernel: [830513.495521] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 05:32:24 ip-10-0-1-23 kernel: [567348.633987] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 05:43:54 ip-10-0-1-23 kernel: [748683.833935] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 06:12:02 ip-10-0-1-23 kernel: [1042325.729702] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 06:55:06 ip-10-0-1-23 kernel: [142028.945078] audit: type=1400 audit(1796799306.387:4657): avc:  denied  { read } for  pid=5266 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  9 08:49:45 ip-10-0-1-23 kernel: [1077811.433976] audit: type=1400 audit(1796806185.717:8611): avc:  denied  { read } for  pid=3728 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec  9 08:57:39 ip-10-0-1-23 kernel: [422157.744460] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 09:52:10 ip-10-0-1-23 kernel: [1571454.271647] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 590.
+Dec  9 11:47:02 ip-10-0-1-23 kernel: [1839723.926135] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 12:16:50 ip-10-0-1-23 kernel: [972000.865878] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 12:29:56 ip-10-0-1-23 kernel: [542423.435199] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 12:50:19 ip-10-0-1-23 kernel: [1286446.914951] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 355.
+Dec  9 13:53:17 ip-10-0-1-23 kernel: [1287086.602120] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 16:29:12 ip-10-0-1-23 kernel: [1287913.525459] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 885.
+Dec  9 18:02:22 ip-10-0-1-23 kernel: [1757072.241149] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 705.
+Dec  9 18:48:23 ip-10-0-1-23 kernel: [1673094.862145] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec  9 19:01:24 ip-10-0-1-23 kernel: [242062.881233] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 930.
+Dec  9 19:53:43 ip-10-0-1-23 kernel: [949027.802160] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 428.
+Dec  9 22:06:23 ip-10-0-1-23 kernel: [917157.626277] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 560.
+Dec  9 23:13:43 ip-10-0-1-23 kernel: [1629058.216295] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 10 00:13:30 ip-10-0-1-23 kernel: [946055.904820] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 00:17:10 ip-10-0-1-23 kernel: [939924.480973] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 854.
+Dec 10 00:32:47 ip-10-0-1-23 kernel: [712071.525082] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 259.
+Dec 10 01:45:56 ip-10-0-1-23 kernel: [1766218.654376] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 10 02:21:29 ip-10-0-1-23 kernel: [977964.165474] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 704.
+Dec 10 02:51:09 ip-10-0-1-23 kernel: [1321298.102041] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 03:06:09 ip-10-0-1-23 kernel: [1030926.904392] audit: type=1400 audit(1796871969.176:2479): avc:  denied  { read } for  pid=6924 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 03:15:06 ip-10-0-1-23 kernel: [1288940.108272] audit: type=1400 audit(1796872506.779:6438): avc:  denied  { read } for  pid=1088 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 03:17:23 ip-10-0-1-23 kernel: [473380.282335] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 924.
+Dec 10 03:27:01 ip-10-0-1-23 kernel: [1080657.890641] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 03:45:41 ip-10-0-1-23 kernel: [1490621.779422] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 637.
+Dec 10 04:10:00 ip-10-0-1-23 kernel: [650477.482007] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 171.
+Dec 10 05:02:04 ip-10-0-1-23 kernel: [472697.738647] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 06:22:25 ip-10-0-1-23 kernel: [972036.199366] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 07:17:20 ip-10-0-1-23 kernel: [203335.944505] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 07:45:02 ip-10-0-1-23 kernel: [1181056.893531] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 308.
+Dec 10 08:43:44 ip-10-0-1-23 kernel: [343467.972525] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 782.
+Dec 10 09:00:15 ip-10-0-1-23 kernel: [1005491.193695] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 592.
+Dec 10 09:16:02 ip-10-0-1-23 kernel: [1682764.450812] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 09:44:24 ip-10-0-1-23 kernel: [643593.769309] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 10 11:26:31 ip-10-0-1-23 kernel: [992403.936242] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 330.
+Dec 10 11:43:09 ip-10-0-1-23 kernel: [1509904.664707] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 12:18:50 ip-10-0-1-23 kernel: [1603747.800719] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 960.
+Dec 10 12:58:21 ip-10-0-1-23 kernel: [1491393.776824] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 13:37:09 ip-10-0-1-23 kernel: [996615.451140] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 13:47:58 ip-10-0-1-23 kernel: [1113781.669829] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 60.
+Dec 10 14:08:48 ip-10-0-1-23 kernel: [1528517.611878] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 811.
+Dec 10 14:32:14 ip-10-0-1-23 kernel: [1672712.146715] audit: type=1400 audit(1796913134.179:4584): avc:  denied  { read } for  pid=6751 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 14:42:08 ip-10-0-1-23 kernel: [298450.858559] audit: type=1400 audit(1796913728.992:4522): avc:  denied  { read } for  pid=8495 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 15:26:03 ip-10-0-1-23 kernel: [119483.569749] audit: type=1400 audit(1796916363.405:1646): avc:  denied  { read } for  pid=6154 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 15:26:52 ip-10-0-1-23 kernel: [389002.575062] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 500.
+Dec 10 15:27:22 ip-10-0-1-23 kernel: [1095317.650203] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 15:51:25 ip-10-0-1-23 kernel: [1197347.639417] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 16:59:20 ip-10-0-1-23 kernel: [1085188.589312] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 17:30:41 ip-10-0-1-23 kernel: [218107.286424] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 482.
+Dec 10 17:36:57 ip-10-0-1-23 kernel: [1044574.896582] audit: type=1400 audit(1796924217.734:7242): avc:  denied  { read } for  pid=1323 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 17:38:00 ip-10-0-1-23 kernel: [1070260.896695] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 3.
+Dec 10 21:28:39 ip-10-0-1-23 kernel: [639623.796465] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 10 21:43:14 ip-10-0-1-23 kernel: [418864.616310] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 10 22:00:27 ip-10-0-1-23 kernel: [308740.728843] audit: type=1400 audit(1796940027.921:4092): avc:  denied  { read } for  pid=1432 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 10 23:55:28 ip-10-0-1-23 kernel: [983473.493996] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 725.
+Dec 11 01:20:02 ip-10-0-1-23 kernel: [207056.916517] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 01:46:02 ip-10-0-1-23 kernel: [1063585.264821] audit: type=1400 audit(1796953562.663:5353): avc:  denied  { read } for  pid=6551 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 02:17:53 ip-10-0-1-23 kernel: [640936.128093] audit: type=1400 audit(1796955473.671:1952): avc:  denied  { read } for  pid=4114 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 02:27:13 ip-10-0-1-23 kernel: [1416333.535005] audit: type=1400 audit(1796956033.532:5297): avc:  denied  { read } for  pid=4274 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 02:28:01 ip-10-0-1-23 kernel: [1872452.966807] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 42.
+Dec 11 02:57:11 ip-10-0-1-23 kernel: [1333616.383166] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 03:43:20 ip-10-0-1-23 kernel: [1287674.393539] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 74.
+Dec 11 04:27:54 ip-10-0-1-23 kernel: [1622762.977400] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 262.
+Dec 11 05:21:45 ip-10-0-1-23 kernel: [1283259.294468] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 05:22:45 ip-10-0-1-23 kernel: [1156702.989831] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 05:49:01 ip-10-0-1-23 kernel: [756726.948560] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 710.
+Dec 11 06:12:21 ip-10-0-1-23 kernel: [661465.240019] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 577.
+Dec 11 06:39:36 ip-10-0-1-23 kernel: [800973.640040] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 06:43:35 ip-10-0-1-23 kernel: [1826690.220160] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 08:02:50 ip-10-0-1-23 kernel: [1661053.770784] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 870.
+Dec 11 09:21:38 ip-10-0-1-23 kernel: [1418290.135115] audit: type=1400 audit(1796980898.290:1201): avc:  denied  { read } for  pid=2156 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 09:28:49 ip-10-0-1-23 kernel: [737795.480127] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 11 11:02:50 ip-10-0-1-23 kernel: [1305750.680523] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 11:27:19 ip-10-0-1-23 kernel: [1126941.113542] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 12:02:29 ip-10-0-1-23 kernel: [870831.817248] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 13:04:52 ip-10-0-1-23 kernel: [1331809.125775] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 572.
+Dec 11 13:06:50 ip-10-0-1-23 kernel: [564323.604838] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 13:10:30 ip-10-0-1-23 kernel: [561679.589926] audit: type=1400 audit(1796994630.461:8732): avc:  denied  { read } for  pid=6506 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 14:21:43 ip-10-0-1-23 kernel: [1875587.339878] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 14:32:31 ip-10-0-1-23 kernel: [579857.463343] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 15:05:57 ip-10-0-1-23 kernel: [185446.606197] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 688.
+Dec 11 15:35:27 ip-10-0-1-23 kernel: [1817218.585401] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 15:35:45 ip-10-0-1-23 kernel: [507977.746854] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 15:41:19 ip-10-0-1-23 kernel: [1011146.638488] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 11 16:03:41 ip-10-0-1-23 kernel: [522953.207978] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 17:53:41 ip-10-0-1-23 kernel: [1254848.634798] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 739.
+Dec 11 18:33:13 ip-10-0-1-23 kernel: [354813.645346] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 19:55:01 ip-10-0-1-23 kernel: [1300953.695255] audit: type=1400 audit(1797018901.455:8477): avc:  denied  { read } for  pid=2309 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 20:04:05 ip-10-0-1-23 kernel: [1227389.320446] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 20:17:02 ip-10-0-1-23 kernel: [153090.456292] audit: type=1400 audit(1797020222.483:2297): avc:  denied  { read } for  pid=1609 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 11 21:55:23 ip-10-0-1-23 kernel: [1066524.618933] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 11 23:48:22 ip-10-0-1-23 kernel: [1396537.848903] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 71.
+Dec 12 00:40:02 ip-10-0-1-23 kernel: [505998.718916] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 02:13:24 ip-10-0-1-23 kernel: [580550.910236] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 02:14:52 ip-10-0-1-23 kernel: [1722358.950106] audit: type=1400 audit(1797041692.577:4232): avc:  denied  { read } for  pid=5722 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 12 03:20:09 ip-10-0-1-23 kernel: [906310.152586] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 440.
+Dec 12 03:24:54 ip-10-0-1-23 kernel: [1419103.460185] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 04:24:45 ip-10-0-1-23 kernel: [1149091.467716] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 450.
+Dec 12 05:37:10 ip-10-0-1-23 kernel: [196805.137378] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 05:43:20 ip-10-0-1-23 kernel: [1571203.677175] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 06:01:13 ip-10-0-1-23 kernel: [527927.270347] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 67.
+Dec 12 07:09:31 ip-10-0-1-23 kernel: [774650.185044] audit: type=1400 audit(1797059371.973:6286): avc:  denied  { read } for  pid=5713 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 12 07:23:15 ip-10-0-1-23 kernel: [861654.846313] audit: type=1400 audit(1797060195.743:1646): avc:  denied  { read } for  pid=9844 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 12 08:02:01 ip-10-0-1-23 kernel: [284346.189318] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 08:03:15 ip-10-0-1-23 kernel: [1751532.211856] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 09:03:54 ip-10-0-1-23 kernel: [1535675.112144] audit: type=1400 audit(1797066234.120:4511): avc:  denied  { read } for  pid=4666 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 12 09:16:08 ip-10-0-1-23 kernel: [927264.639327] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 09:16:14 ip-10-0-1-23 kernel: [141354.364392] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 09:24:22 ip-10-0-1-23 kernel: [1529225.614516] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 09:28:37 ip-10-0-1-23 kernel: [613318.977713] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 464.
+Dec 12 10:29:01 ip-10-0-1-23 kernel: [1589454.464008] audit: type=1400 audit(1797071341.123:2117): avc:  denied  { read } for  pid=6512 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 12 11:29:13 ip-10-0-1-23 kernel: [1127982.473306] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 11:42:21 ip-10-0-1-23 kernel: [1858285.745854] audit: type=1400 audit(1797075741.543:8855): avc:  denied  { read } for  pid=7521 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 12 11:51:03 ip-10-0-1-23 kernel: [1628767.784282] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 11:57:20 ip-10-0-1-23 kernel: [698357.846363] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 13:20:30 ip-10-0-1-23 kernel: [1146385.907757] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 835.
+Dec 12 14:16:39 ip-10-0-1-23 kernel: [1439626.378411] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 14:47:11 ip-10-0-1-23 kernel: [1457887.664663] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 15:47:33 ip-10-0-1-23 kernel: [195402.981188] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 978.
+Dec 12 16:09:08 ip-10-0-1-23 kernel: [455886.273690] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 17:13:03 ip-10-0-1-23 kernel: [517074.394384] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 18:37:11 ip-10-0-1-23 kernel: [1377576.416794] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 19:09:36 ip-10-0-1-23 kernel: [138262.907104] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 19:16:50 ip-10-0-1-23 kernel: [1841394.893765] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 267.
+Dec 12 19:18:28 ip-10-0-1-23 kernel: [413912.970920] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 19:31:14 ip-10-0-1-23 kernel: [1527499.217307] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 19:38:45 ip-10-0-1-23 kernel: [1084922.687211] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 14.
+Dec 12 19:39:52 ip-10-0-1-23 kernel: [727051.514952] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 151.
+Dec 12 20:39:20 ip-10-0-1-23 kernel: [331298.346521] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 12 21:22:04 ip-10-0-1-23 kernel: [1145251.951628] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 21:50:08 ip-10-0-1-23 kernel: [572094.610749] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 22:11:23 ip-10-0-1-23 kernel: [921126.884886] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 12 23:02:13 ip-10-0-1-23 kernel: [269513.149952] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 771.
+Dec 12 23:10:35 ip-10-0-1-23 kernel: [1417263.885920] audit: type=1400 audit(1797117035.675:6404): avc:  denied  { read } for  pid=2846 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 00:10:30 ip-10-0-1-23 kernel: [952723.796955] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 13 00:23:52 ip-10-0-1-23 kernel: [605901.613338] audit: type=1400 audit(1797121432.806:3344): avc:  denied  { read } for  pid=4911 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 01:17:33 ip-10-0-1-23 kernel: [1855461.768466] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 357.
+Dec 13 01:41:06 ip-10-0-1-23 kernel: [1495196.776261] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 01:54:15 ip-10-0-1-23 kernel: [1363790.458864] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 13 02:03:59 ip-10-0-1-23 kernel: [1369718.853954] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 79.
+Dec 13 02:52:42 ip-10-0-1-23 kernel: [1621338.229408] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 03:50:20 ip-10-0-1-23 kernel: [1129672.794060] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 03:51:21 ip-10-0-1-23 kernel: [1707983.308841] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 03:55:07 ip-10-0-1-23 kernel: [1146217.238706] audit: type=1400 audit(1797134107.337:1115): avc:  denied  { read } for  pid=7407 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 03:55:27 ip-10-0-1-23 kernel: [1517689.217912] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 04:42:34 ip-10-0-1-23 kernel: [1520468.414297] audit: type=1400 audit(1797136954.247:6180): avc:  denied  { read } for  pid=5565 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 05:02:50 ip-10-0-1-23 kernel: [1148680.914210] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 836.
+Dec 13 05:36:17 ip-10-0-1-23 kernel: [1745868.440242] audit: type=1400 audit(1797140177.629:9316): avc:  denied  { read } for  pid=9622 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 06:57:54 ip-10-0-1-23 kernel: [592715.443542] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 13 07:00:05 ip-10-0-1-23 kernel: [1348412.421324] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 13 07:04:36 ip-10-0-1-23 kernel: [1852998.257138] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 07:09:59 ip-10-0-1-23 kernel: [636295.499540] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 08:49:35 ip-10-0-1-23 kernel: [1899074.836068] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 679.
+Dec 13 09:14:09 ip-10-0-1-23 kernel: [753912.301710] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 09:36:23 ip-10-0-1-23 kernel: [926619.747966] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 13 10:27:10 ip-10-0-1-23 kernel: [903956.621620] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 24.
+Dec 13 11:23:20 ip-10-0-1-23 kernel: [880695.747055] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 13 11:56:27 ip-10-0-1-23 kernel: [280463.544030] audit: type=1400 audit(1797162987.528:9662): avc:  denied  { read } for  pid=2400 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 12:17:34 ip-10-0-1-23 kernel: [1093586.515023] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 532.
+Dec 13 13:30:51 ip-10-0-1-23 kernel: [1067789.960467] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 404.
+Dec 13 14:01:17 ip-10-0-1-23 kernel: [1731357.476415] audit: type=1400 audit(1797170477.975:4694): avc:  denied  { read } for  pid=3049 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 14:06:22 ip-10-0-1-23 kernel: [1073255.836691] audit: type=1400 audit(1797170782.479:4224): avc:  denied  { read } for  pid=6654 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 17:38:45 ip-10-0-1-23 kernel: [1736798.787696] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 407.
+Dec 13 18:24:17 ip-10-0-1-23 kernel: [1364766.556351] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 661.
+Dec 13 19:43:57 ip-10-0-1-23 kernel: [1201928.936190] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 20:47:00 ip-10-0-1-23 kernel: [1347296.307300] audit: type=1400 audit(1797194820.184:6878): avc:  denied  { read } for  pid=8598 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 21:44:20 ip-10-0-1-23 kernel: [1691697.974612] audit: type=1400 audit(1797198260.659:5528): avc:  denied  { read } for  pid=8306 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 13 21:56:00 ip-10-0-1-23 kernel: [1410754.663771] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 22:00:14 ip-10-0-1-23 kernel: [1638409.176128] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 13 22:46:49 ip-10-0-1-23 kernel: [1674397.414795] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 772.
+Dec 13 23:51:24 ip-10-0-1-23 kernel: [608708.289408] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 198.
+Dec 14 01:07:00 ip-10-0-1-23 kernel: [606746.126010] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 01:15:06 ip-10-0-1-23 kernel: [1355022.719200] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 02:40:35 ip-10-0-1-23 kernel: [1747206.907081] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 03:06:52 ip-10-0-1-23 kernel: [870692.773176] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 533.
+Dec 14 03:24:24 ip-10-0-1-23 kernel: [1707815.961658] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 26.
+Dec 14 03:32:54 ip-10-0-1-23 kernel: [436955.481751] audit: type=1400 audit(1797219174.321:5661): avc:  denied  { read } for  pid=7892 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 14 04:55:22 ip-10-0-1-23 kernel: [250365.608731] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 05:42:17 ip-10-0-1-23 kernel: [1575612.211715] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 14 07:33:12 ip-10-0-1-23 kernel: [854968.900218] audit: type=1400 audit(1797233592.897:931): avc:  denied  { read } for  pid=6528 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 14 08:58:05 ip-10-0-1-23 kernel: [673036.888908] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 14 09:06:21 ip-10-0-1-23 kernel: [112371.639755] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 09:18:09 ip-10-0-1-23 kernel: [148192.565510] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 10:13:33 ip-10-0-1-23 kernel: [620553.623207] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 27.
+Dec 14 10:49:45 ip-10-0-1-23 kernel: [987656.685403] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 14 10:49:45 ip-10-0-1-23 kernel: [742243.742203] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 11:07:23 ip-10-0-1-23 kernel: [340934.386286] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 70.
+Dec 14 13:04:58 ip-10-0-1-23 kernel: [1726133.922465] audit: type=1400 audit(1797253498.448:4939): avc:  denied  { read } for  pid=2224 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 14 13:22:16 ip-10-0-1-23 kernel: [1094131.429164] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 16:39:21 ip-10-0-1-23 kernel: [1805014.262714] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 16:49:17 ip-10-0-1-23 kernel: [988389.421829] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 14 16:50:21 ip-10-0-1-23 kernel: [369065.595045] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 17:01:07 ip-10-0-1-23 kernel: [962049.256004] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 18:07:29 ip-10-0-1-23 kernel: [1134095.248518] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 741.
+Dec 14 18:15:21 ip-10-0-1-23 kernel: [383680.713858] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 19:58:49 ip-10-0-1-23 kernel: [1416807.817042] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 14 21:08:29 ip-10-0-1-23 kernel: [667708.602262] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 14 22:17:08 ip-10-0-1-23 kernel: [554218.386415] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 207.
+Dec 15 00:11:07 ip-10-0-1-23 kernel: [1062368.983426] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 97.
+Dec 15 00:28:49 ip-10-0-1-23 kernel: [563808.264785] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 15 00:47:21 ip-10-0-1-23 kernel: [1479817.614501] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 867.
+Dec 15 00:53:05 ip-10-0-1-23 kernel: [1389190.342968] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 721.
+Dec 15 01:26:35 ip-10-0-1-23 kernel: [1166123.562660] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 862.
+Dec 15 01:48:09 ip-10-0-1-23 kernel: [1789925.918120] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 933.
+Dec 15 01:51:36 ip-10-0-1-23 kernel: [1510365.100357] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 15 02:01:03 ip-10-0-1-23 kernel: [1856343.331104] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 757.
+Dec 15 02:02:02 ip-10-0-1-23 kernel: [1356057.419101] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 15 02:18:29 ip-10-0-1-23 kernel: [1036924.268174] audit: type=1400 audit(1797301109.729:781): avc:  denied  { read } for  pid=8066 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 15 04:02:53 ip-10-0-1-23 kernel: [1043410.472855] audit: type=1400 audit(1797307373.261:7317): avc:  denied  { read } for  pid=6976 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 15 04:07:48 ip-10-0-1-23 kernel: [1763374.421758] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 19.
+Dec 15 04:32:55 ip-10-0-1-23 kernel: [546714.504384] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 987.
+Dec 15 05:32:27 ip-10-0-1-23 kernel: [995217.953199] audit: type=1400 audit(1797312747.140:3803): avc:  denied  { read } for  pid=4082 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 15 07:54:53 ip-10-0-1-23 kernel: [839616.959074] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 08:33:32 ip-10-0-1-23 kernel: [377547.455423] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 348.
+Dec 15 09:31:57 ip-10-0-1-23 kernel: [1369433.113088] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 09:46:30 ip-10-0-1-23 kernel: [963203.338418] audit: type=1400 audit(1797327990.224:7164): avc:  denied  { read } for  pid=6205 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 15 09:56:38 ip-10-0-1-23 kernel: [1022517.912455] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 11:33:31 ip-10-0-1-23 kernel: [1290816.410843] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 12:56:42 ip-10-0-1-23 kernel: [326408.907173] audit: type=1400 audit(1797339402.631:6767): avc:  denied  { read } for  pid=3441 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 15 13:30:02 ip-10-0-1-23 kernel: [117812.421628] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 13:46:15 ip-10-0-1-23 kernel: [625568.170900] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 268.
+Dec 15 15:33:55 ip-10-0-1-23 kernel: [1502184.974147] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 15:45:43 ip-10-0-1-23 kernel: [627645.164545] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 313.
+Dec 15 16:01:29 ip-10-0-1-23 kernel: [1810849.615378] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 15 16:06:57 ip-10-0-1-23 kernel: [241291.382708] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 15 17:31:27 ip-10-0-1-23 kernel: [1848635.798843] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 18:06:09 ip-10-0-1-23 kernel: [167170.440346] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 812.
+Dec 15 19:53:04 ip-10-0-1-23 kernel: [1519376.233511] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 22:04:09 ip-10-0-1-23 kernel: [1152882.620203] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 22:27:48 ip-10-0-1-23 kernel: [371790.326341] audit: type=1400 audit(1797373668.200:3523): avc:  denied  { read } for  pid=2872 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 15 22:35:21 ip-10-0-1-23 kernel: [1404062.990114] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 15 23:16:30 ip-10-0-1-23 kernel: [903319.742985] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 15 23:55:07 ip-10-0-1-23 kernel: [1621954.264198] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 00:33:52 ip-10-0-1-23 kernel: [234591.784091] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 00:51:13 ip-10-0-1-23 kernel: [634431.413533] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 01:20:51 ip-10-0-1-23 kernel: [1322058.461395] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 150.
+Dec 16 02:10:59 ip-10-0-1-23 kernel: [521893.869365] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 04:26:13 ip-10-0-1-23 kernel: [1669835.822264] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 16 05:26:10 ip-10-0-1-23 kernel: [216965.927939] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 06:01:37 ip-10-0-1-23 kernel: [473348.172320] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 16 07:26:55 ip-10-0-1-23 kernel: [1601144.124277] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 07:32:53 ip-10-0-1-23 kernel: [1771662.159205] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 07:50:23 ip-10-0-1-23 kernel: [1428956.980882] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 08:06:07 ip-10-0-1-23 kernel: [1524293.805269] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 620.
+Dec 16 09:44:32 ip-10-0-1-23 kernel: [373321.919291] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 118.
+Dec 16 10:12:36 ip-10-0-1-23 kernel: [1423902.568448] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 12:24:57 ip-10-0-1-23 kernel: [871247.307777] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 157.
+Dec 16 12:30:21 ip-10-0-1-23 kernel: [1552687.617183] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 343.
+Dec 16 12:37:44 ip-10-0-1-23 kernel: [1405423.552183] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 16 12:53:53 ip-10-0-1-23 kernel: [177716.571642] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 14:55:07 ip-10-0-1-23 kernel: [964393.151020] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 15:20:35 ip-10-0-1-23 kernel: [882520.898860] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 16 15:50:54 ip-10-0-1-23 kernel: [461551.786897] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 16:16:08 ip-10-0-1-23 kernel: [769387.560267] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 225.
+Dec 16 16:36:49 ip-10-0-1-23 kernel: [301010.471690] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 16 16:53:42 ip-10-0-1-23 kernel: [355735.273051] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 671.
+Dec 16 17:19:39 ip-10-0-1-23 kernel: [1281266.504492] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 947.
+Dec 16 17:26:43 ip-10-0-1-23 kernel: [1245481.421605] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 18:14:52 ip-10-0-1-23 kernel: [1828610.138032] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 926.
+Dec 16 18:19:07 ip-10-0-1-23 kernel: [265782.457546] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 18:51:06 ip-10-0-1-23 kernel: [1421005.616426] audit: type=1400 audit(1797447066.153:5573): avc:  denied  { read } for  pid=5295 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 16 20:06:26 ip-10-0-1-23 kernel: [122768.738443] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 60.
+Dec 16 20:35:19 ip-10-0-1-23 kernel: [323704.711895] audit: type=1400 audit(1797453319.213:3271): avc:  denied  { read } for  pid=8729 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 16 21:01:10 ip-10-0-1-23 kernel: [1165032.340451] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 21:03:26 ip-10-0-1-23 kernel: [507355.269198] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 21:23:18 ip-10-0-1-23 kernel: [757903.942506] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 685.
+Dec 16 22:45:06 ip-10-0-1-23 kernel: [654719.969550] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 16 23:08:51 ip-10-0-1-23 kernel: [1108040.866043] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 17 00:34:41 ip-10-0-1-23 kernel: [833672.210017] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 969.
+Dec 17 00:38:23 ip-10-0-1-23 kernel: [698079.562669] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 17 00:41:07 ip-10-0-1-23 kernel: [1517245.829330] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 17 00:46:41 ip-10-0-1-23 kernel: [704791.271467] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 01:09:42 ip-10-0-1-23 kernel: [1743767.361966] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 01:10:24 ip-10-0-1-23 kernel: [646482.472109] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 253.
+Dec 17 01:49:34 ip-10-0-1-23 kernel: [1373964.322071] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 786.
+Dec 17 02:15:47 ip-10-0-1-23 kernel: [1627992.999008] audit: type=1400 audit(1797473747.657:1720): avc:  denied  { read } for  pid=1375 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 02:51:58 ip-10-0-1-23 kernel: [567813.527018] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 03:00:48 ip-10-0-1-23 kernel: [1444057.240233] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 05:20:46 ip-10-0-1-23 kernel: [1590502.874498] audit: type=1400 audit(1797484846.589:1994): avc:  denied  { read } for  pid=4379 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 05:51:45 ip-10-0-1-23 kernel: [1660524.371249] audit: type=1400 audit(1797486705.802:3699): avc:  denied  { read } for  pid=5698 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 06:06:16 ip-10-0-1-23 kernel: [1449387.294442] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 179.
+Dec 17 07:35:36 ip-10-0-1-23 kernel: [693433.398952] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 238.
+Dec 17 08:53:42 ip-10-0-1-23 kernel: [1442783.922620] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 08:58:55 ip-10-0-1-23 kernel: [1838575.144389] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 205.
+Dec 17 09:32:37 ip-10-0-1-23 kernel: [700359.777359] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 17 10:21:04 ip-10-0-1-23 kernel: [1492193.923012] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 14.
+Dec 17 13:07:50 ip-10-0-1-23 kernel: [1752775.696193] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 447.
+Dec 17 13:37:20 ip-10-0-1-23 kernel: [1058477.872010] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 13:44:15 ip-10-0-1-23 kernel: [1424765.287752] audit: type=1400 audit(1797515055.967:7045): avc:  denied  { read } for  pid=6421 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 14:51:38 ip-10-0-1-23 kernel: [1521205.547915] audit: type=1400 audit(1797519098.787:9732): avc:  denied  { read } for  pid=4947 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 16:30:04 ip-10-0-1-23 kernel: [145506.807284] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 232.
+Dec 17 16:56:40 ip-10-0-1-23 kernel: [1783586.263039] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 671.
+Dec 17 16:58:54 ip-10-0-1-23 kernel: [455107.481403] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 17:18:13 ip-10-0-1-23 kernel: [620807.812963] audit: type=1400 audit(1797527893.404:1596): avc:  denied  { read } for  pid=6362 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 17:23:24 ip-10-0-1-23 kernel: [1893839.438443] audit: type=1400 audit(1797528204.934:5990): avc:  denied  { read } for  pid=1946 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 17 17:38:35 ip-10-0-1-23 kernel: [1443152.714513] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 17:50:21 ip-10-0-1-23 kernel: [1272868.596540] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 17:53:11 ip-10-0-1-23 kernel: [1084652.827358] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 18:58:35 ip-10-0-1-23 kernel: [1022676.209871] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 17 19:40:01 ip-10-0-1-23 kernel: [550849.746636] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 995.
+Dec 17 20:47:19 ip-10-0-1-23 kernel: [1216662.219066] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 21:28:05 ip-10-0-1-23 kernel: [135727.735740] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 23:14:31 ip-10-0-1-23 kernel: [493483.193906] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 17 23:33:03 ip-10-0-1-23 kernel: [370201.793537] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 17 23:38:55 ip-10-0-1-23 kernel: [555244.153339] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 836.
+Dec 18 00:18:43 ip-10-0-1-23 kernel: [947866.911212] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 503.
+Dec 18 01:08:35 ip-10-0-1-23 kernel: [535793.742470] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 18 01:37:22 ip-10-0-1-23 kernel: [164846.847126] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 682.
+Dec 18 01:57:48 ip-10-0-1-23 kernel: [609573.962719] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 02:53:31 ip-10-0-1-23 kernel: [1310774.246730] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 03:23:14 ip-10-0-1-23 kernel: [453625.438247] audit: type=1400 audit(1797564194.289:9833): avc:  denied  { read } for  pid=1691 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 18 04:35:44 ip-10-0-1-23 kernel: [308107.590471] audit: type=1400 audit(1797568544.444:5720): avc:  denied  { read } for  pid=1115 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 18 05:00:12 ip-10-0-1-23 kernel: [1402583.368414] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 567.
+Dec 18 05:42:50 ip-10-0-1-23 kernel: [162179.250727] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 649.
+Dec 18 06:11:06 ip-10-0-1-23 kernel: [1544314.670105] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 18 06:17:42 ip-10-0-1-23 kernel: [385901.114160] audit: type=1400 audit(1797574662.234:2326): avc:  denied  { read } for  pid=5265 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 18 06:18:32 ip-10-0-1-23 kernel: [996255.260369] audit: type=1400 audit(1797574712.252:2927): avc:  denied  { read } for  pid=3576 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 18 06:26:05 ip-10-0-1-23 kernel: [280666.220188] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 06:34:33 ip-10-0-1-23 kernel: [332495.446284] audit: type=1400 audit(1797575673.745:8684): avc:  denied  { read } for  pid=8497 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 18 07:20:15 ip-10-0-1-23 kernel: [970925.424753] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 174.
+Dec 18 07:33:47 ip-10-0-1-23 kernel: [518931.182672] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 482.
+Dec 18 07:53:40 ip-10-0-1-23 kernel: [1291007.958513] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 08:20:10 ip-10-0-1-23 kernel: [145774.743670] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 130.
+Dec 18 08:41:38 ip-10-0-1-23 kernel: [954787.217519] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 10:42:19 ip-10-0-1-23 kernel: [678094.835184] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 249.
+Dec 18 12:27:44 ip-10-0-1-23 kernel: [964315.792096] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 12:32:18 ip-10-0-1-23 kernel: [1602852.895403] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 13:06:10 ip-10-0-1-23 kernel: [1339601.840086] audit: type=1400 audit(1797599170.854:3184): avc:  denied  { read } for  pid=8821 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 18 16:15:32 ip-10-0-1-23 kernel: [1659710.985971] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 16:22:04 ip-10-0-1-23 kernel: [937694.801705] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 18 16:48:39 ip-10-0-1-23 kernel: [570535.308953] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 17:19:40 ip-10-0-1-23 kernel: [1626078.787812] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 821.
+Dec 18 17:23:58 ip-10-0-1-23 kernel: [1864786.417845] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 18 17:26:09 ip-10-0-1-23 kernel: [791345.905966] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 577.
+Dec 18 19:15:36 ip-10-0-1-23 kernel: [1454864.578135] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 606.
+Dec 18 20:25:01 ip-10-0-1-23 kernel: [722499.836681] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 43.
+Dec 18 22:30:48 ip-10-0-1-23 kernel: [441827.983477] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 371.
+Dec 18 23:06:05 ip-10-0-1-23 kernel: [491544.956679] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 57.
+Dec 18 23:46:28 ip-10-0-1-23 kernel: [710425.652136] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 364.
+Dec 18 23:53:49 ip-10-0-1-23 kernel: [1507863.815430] audit: type=1400 audit(1797638029.561:9654): avc:  denied  { read } for  pid=6885 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 00:12:52 ip-10-0-1-23 kernel: [526631.227077] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 00:58:05 ip-10-0-1-23 kernel: [679470.697011] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 405.
+Dec 19 01:08:31 ip-10-0-1-23 kernel: [1316316.750465] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 291.
+Dec 19 01:57:09 ip-10-0-1-23 kernel: [536968.656860] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 02:11:10 ip-10-0-1-23 kernel: [1775008.838856] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 02:13:42 ip-10-0-1-23 kernel: [374484.627277] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 04:23:58 ip-10-0-1-23 kernel: [329787.505891] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 04:33:58 ip-10-0-1-23 kernel: [1422116.873361] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 04:58:09 ip-10-0-1-23 kernel: [795497.305131] audit: type=1400 audit(1797656289.716:1372): avc:  denied  { read } for  pid=1462 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 05:24:48 ip-10-0-1-23 kernel: [867999.348563] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 439.
+Dec 19 05:29:18 ip-10-0-1-23 kernel: [503198.388352] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 05:39:33 ip-10-0-1-23 kernel: [1165172.262696] audit: type=1400 audit(1797658773.850:424): avc:  denied  { read } for  pid=8544 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 05:54:47 ip-10-0-1-23 kernel: [1551457.853034] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 752.
+Dec 19 06:46:12 ip-10-0-1-23 kernel: [708121.544361] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 07:14:29 ip-10-0-1-23 kernel: [112790.906318] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 533.
+Dec 19 07:20:29 ip-10-0-1-23 kernel: [1205934.139360] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 07:38:31 ip-10-0-1-23 kernel: [1795490.676002] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 08:13:48 ip-10-0-1-23 kernel: [1005788.359773] audit: type=1400 audit(1797668028.259:9945): avc:  denied  { read } for  pid=2794 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 08:33:22 ip-10-0-1-23 kernel: [214562.823312] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 300.
+Dec 19 10:36:04 ip-10-0-1-23 kernel: [1224125.569588] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 10:51:00 ip-10-0-1-23 kernel: [953799.606382] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 10:53:48 ip-10-0-1-23 kernel: [1734236.542205] audit: type=1400 audit(1797677628.286:2154): avc:  denied  { read } for  pid=3017 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 12:30:05 ip-10-0-1-23 kernel: [389232.765053] audit: type=1400 audit(1797683405.645:5627): avc:  denied  { read } for  pid=5753 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 13:05:27 ip-10-0-1-23 kernel: [824460.709082] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 14:28:40 ip-10-0-1-23 kernel: [696525.944165] audit: type=1400 audit(1797690520.941:2114): avc:  denied  { read } for  pid=9538 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 14:35:36 ip-10-0-1-23 kernel: [1685824.952146] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 15:28:32 ip-10-0-1-23 kernel: [964527.972694] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 15:32:26 ip-10-0-1-23 kernel: [364541.700175] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 16:06:22 ip-10-0-1-23 kernel: [332872.252643] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 147.
+Dec 19 16:16:48 ip-10-0-1-23 kernel: [472583.466651] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 16:54:04 ip-10-0-1-23 kernel: [1894917.140879] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 848.
+Dec 19 17:08:00 ip-10-0-1-23 kernel: [1167242.142864] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 177.
+Dec 19 18:36:33 ip-10-0-1-23 kernel: [1567753.657533] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 19:25:16 ip-10-0-1-23 kernel: [225674.604487] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 20:14:33 ip-10-0-1-23 kernel: [444236.124571] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 20:51:02 ip-10-0-1-23 kernel: [836539.357136] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 21:09:15 ip-10-0-1-23 kernel: [1414810.902817] audit: type=1400 audit(1797714555.679:4424): avc:  denied  { read } for  pid=2702 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 19 21:54:35 ip-10-0-1-23 kernel: [858390.931319] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 261.
+Dec 19 22:09:36 ip-10-0-1-23 kernel: [1061460.429211] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 22:28:21 ip-10-0-1-23 kernel: [264537.991169] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 19 22:33:30 ip-10-0-1-23 kernel: [1397267.511389] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 276.
+Dec 19 22:45:06 ip-10-0-1-23 kernel: [273091.784951] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 19 23:42:01 ip-10-0-1-23 kernel: [1716406.921346] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 20 00:03:55 ip-10-0-1-23 kernel: [451600.766055] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 20 00:12:28 ip-10-0-1-23 kernel: [1193658.258797] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 20 00:47:33 ip-10-0-1-23 kernel: [768470.140120] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 01:08:49 ip-10-0-1-23 kernel: [1437819.957468] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 321.
+Dec 20 02:33:55 ip-10-0-1-23 kernel: [1760332.522713] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 20 02:34:00 ip-10-0-1-23 kernel: [1568021.185137] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 02:36:24 ip-10-0-1-23 kernel: [1418788.327491] audit: type=1400 audit(1797734184.250:4936): avc:  denied  { read } for  pid=4826 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 20 02:51:25 ip-10-0-1-23 kernel: [961037.485096] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 728.
+Dec 20 03:02:03 ip-10-0-1-23 kernel: [112171.126608] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 05:00:51 ip-10-0-1-23 kernel: [628932.774023] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 06:19:28 ip-10-0-1-23 kernel: [1021576.415099] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 317.
+Dec 20 06:56:54 ip-10-0-1-23 kernel: [1408957.681302] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 07:31:08 ip-10-0-1-23 kernel: [664088.418945] audit: type=1400 audit(1797751868.886:1523): avc:  denied  { read } for  pid=4518 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 20 09:03:48 ip-10-0-1-23 kernel: [1530185.437500] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 604.
+Dec 20 11:47:02 ip-10-0-1-23 kernel: [1000170.958868] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 674.
+Dec 20 12:01:56 ip-10-0-1-23 kernel: [1080880.490048] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 12:27:12 ip-10-0-1-23 kernel: [1431225.551047] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 20 12:40:49 ip-10-0-1-23 kernel: [1393059.871092] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 12:42:33 ip-10-0-1-23 kernel: [1359765.396018] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 891.
+Dec 20 12:50:53 ip-10-0-1-23 kernel: [716861.161675] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 12:53:03 ip-10-0-1-23 kernel: [1048889.762983] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100000] java invoked oom-killer: gfp_mask=0x140cca(GFP_HIGHUSER_MOVABLE|__GFP_COMP), order=0, oom_score_adj=0
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100013] CPU: 1 PID: 4321 Comm: java Not tainted 6.1.115-126.197.amzn2023.x86_64 #1
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100026] Hardware name: Amazon EC2 t3.large/, BIOS 1.0 10/16/2017
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100039] Mem-Info:
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100052] active_anon:1923388 inactive_anon:2341 isolated_anon:0 active_file:112 inactive_file:58 isolated_file:0
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100065] [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100078] [   1187]     0  1187    13562     1380   131072        0             0 nginx
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100091] [   4321]  1001  4321  2891234  1902231 16314368        0             0 java
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100104] [   5521]  1001  5521   178234    12201   655360        0             0 node_exporter
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100117] oom-kill:constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/system.slice/shopkart-order.service,task=java,pid=4321,uid=1001
+Dec 20 14:02:11 ip-10-0-1-23 kernel: [1734211.100130] Out of memory: Killed process 4321 (java) total-vm:11564936kB, anon-rss:7608924kB, file-rss:0kB, shmem-rss:0kB, UID:1001 pgtables:15932kB oom_score_adj:0
+Dec 20 14:41:59 ip-10-0-1-23 kernel: [905532.171143] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 664.
+Dec 20 15:04:07 ip-10-0-1-23 kernel: [1774767.868327] audit: type=1400 audit(1797779047.572:5163): avc:  denied  { read } for  pid=6324 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 20 16:32:23 ip-10-0-1-23 kernel: [399618.528110] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 898.
+Dec 20 16:33:35 ip-10-0-1-23 kernel: [698951.183268] audit: type=1400 audit(1797784415.872:1704): avc:  denied  { read } for  pid=8905 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 20 16:36:44 ip-10-0-1-23 kernel: [727919.643439] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 16:48:17 ip-10-0-1-23 kernel: [727304.913207] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 16:58:03 ip-10-0-1-23 kernel: [1334645.603889] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 17:48:58 ip-10-0-1-23 kernel: [631456.497473] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 18:26:39 ip-10-0-1-23 kernel: [1227472.159100] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 109.
+Dec 20 18:31:45 ip-10-0-1-23 kernel: [1743470.595624] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 19:23:56 ip-10-0-1-23 kernel: [325251.323728] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 633.
+Dec 20 19:37:13 ip-10-0-1-23 kernel: [794710.924638] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 19:53:36 ip-10-0-1-23 kernel: [392001.847660] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 726.
+Dec 20 20:32:34 ip-10-0-1-23 kernel: [266847.876107] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 20 21:15:48 ip-10-0-1-23 kernel: [603287.801668] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 21:26:02 ip-10-0-1-23 kernel: [784408.103229] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 20 22:05:51 ip-10-0-1-23 kernel: [702586.356417] audit: type=1400 audit(1797804351.139:747): avc:  denied  { read } for  pid=1555 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 20 23:25:05 ip-10-0-1-23 kernel: [145252.693782] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 469.
+Dec 21 00:45:52 ip-10-0-1-23 kernel: [246573.862740] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 00:48:40 ip-10-0-1-23 kernel: [1156750.317095] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 21 00:54:51 ip-10-0-1-23 kernel: [713827.907273] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 21 01:47:43 ip-10-0-1-23 kernel: [883971.520837] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 532.
+Dec 21 02:09:44 ip-10-0-1-23 kernel: [592786.527679] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 540.
+Dec 21 02:14:00 ip-10-0-1-23 kernel: [1801234.551122] EXT4-fs warning (device nvme1n1p1): ext4_dx_add_entry:2516: Directory (ino: 1310722) index full, reach max htree level :2
+Dec 21 03:05:24 ip-10-0-1-23 kernel: [900345.773226] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 931.
+Dec 21 03:23:07 ip-10-0-1-23 kernel: [1855731.972589] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 03:41:40 ip-10-0-1-23 kernel: [1231942.737265] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 804.
+Dec 21 04:36:38 ip-10-0-1-23 kernel: [716813.200145] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 603.
+Dec 21 05:04:14 ip-10-0-1-23 kernel: [258981.437746] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 21 05:40:51 ip-10-0-1-23 kernel: [1630598.165055] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 06:55:23 ip-10-0-1-23 kernel: [1593936.624229] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 924.
+Dec 21 07:26:41 ip-10-0-1-23 kernel: [635881.426045] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 07:34:02 ip-10-0-1-23 kernel: [227883.830621] audit: type=1400 audit(1797838442.145:5789): avc:  denied  { read } for  pid=9852 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 21 08:16:56 ip-10-0-1-23 kernel: [343213.415309] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 09:06:32 ip-10-0-1-23 kernel: [1427737.794163] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 21 09:29:20 ip-10-0-1-23 kernel: [727342.556661] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 377.
+Dec 21 10:00:24 ip-10-0-1-23 kernel: [1484641.512729] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 424.
+Dec 21 10:29:30 ip-10-0-1-23 kernel: [511649.516803] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 10:59:10 ip-10-0-1-23 kernel: [1040908.240351] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 11:04:20 ip-10-0-1-23 kernel: [974016.402775] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 751.
+Dec 21 11:07:38 ip-10-0-1-23 kernel: [1597148.577760] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 12:33:30 ip-10-0-1-23 kernel: [468609.945004] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 13:34:20 ip-10-0-1-23 kernel: [1646524.446741] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 81.
+Dec 21 14:14:31 ip-10-0-1-23 kernel: [288194.681960] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 856.
+Dec 21 14:27:49 ip-10-0-1-23 kernel: [1322807.239612] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 14:41:42 ip-10-0-1-23 kernel: [694407.389245] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 631.
+Dec 21 15:04:42 ip-10-0-1-23 kernel: [1543401.676068] audit: type=1400 audit(1797865482.708:5909): avc:  denied  { read } for  pid=2141 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 21 15:31:10 ip-10-0-1-23 kernel: [402200.276934] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 15:51:10 ip-10-0-1-23 kernel: [707393.136017] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 16:14:09 ip-10-0-1-23 kernel: [1354013.797638] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 197.
+Dec 21 18:16:15 ip-10-0-1-23 kernel: [854580.317783] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 190.
+Dec 21 18:22:26 ip-10-0-1-23 kernel: [1204597.583488] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 18:46:54 ip-10-0-1-23 kernel: [1712817.534747] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 19:40:57 ip-10-0-1-23 kernel: [1186701.491527] audit: type=1400 audit(1797882057.463:8082): avc:  denied  { read } for  pid=2271 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 21 20:27:39 ip-10-0-1-23 kernel: [948758.122272] audit: type=1400 audit(1797884859.451:3030): avc:  denied  { read } for  pid=6335 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 21 20:31:31 ip-10-0-1-23 kernel: [1459480.763333] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 21:17:38 ip-10-0-1-23 kernel: [757514.561060] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 767.
+Dec 21 21:44:53 ip-10-0-1-23 kernel: [1833284.689856] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 612.
+Dec 21 22:23:25 ip-10-0-1-23 kernel: [286377.960493] audit: type=1400 audit(1797891805.461:1471): avc:  denied  { read } for  pid=5828 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 21 22:37:24 ip-10-0-1-23 kernel: [902014.477783] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 37.
+Dec 21 22:38:49 ip-10-0-1-23 kernel: [582201.397796] audit: type=1400 audit(1797892729.354:1204): avc:  denied  { read } for  pid=9316 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 21 23:26:41 ip-10-0-1-23 kernel: [1261036.553982] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 21 23:36:46 ip-10-0-1-23 kernel: [455137.353076] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 00:58:59 ip-10-0-1-23 kernel: [1883853.442317] audit: type=1400 audit(1797901139.859:4724): avc:  denied  { read } for  pid=8502 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 22 02:02:33 ip-10-0-1-23 kernel: [337975.395173] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 02:27:52 ip-10-0-1-23 kernel: [339340.130168] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 03:43:32 ip-10-0-1-23 kernel: [1564891.509200] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 03:59:14 ip-10-0-1-23 kernel: [1254548.226942] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 04:55:24 ip-10-0-1-23 kernel: [618111.818267] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 05:18:22 ip-10-0-1-23 kernel: [1553509.230743] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 05:42:40 ip-10-0-1-23 kernel: [1693862.816766] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 604.
+Dec 22 06:16:46 ip-10-0-1-23 kernel: [752582.248687] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 488.
+Dec 22 06:34:31 ip-10-0-1-23 kernel: [1316171.386501] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 08:06:17 ip-10-0-1-23 kernel: [979200.328875] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 09:41:39 ip-10-0-1-23 kernel: [127412.199155] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 3, index 848.
+Dec 22 09:56:22 ip-10-0-1-23 kernel: [351534.250462] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 09:56:44 ip-10-0-1-23 kernel: [903600.823648] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 10:20:43 ip-10-0-1-23 kernel: [1045793.840797] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 10:29:56 ip-10-0-1-23 kernel: [435315.275426] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 10:30:38 ip-10-0-1-23 kernel: [957980.422633] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 10:53:06 ip-10-0-1-23 kernel: [1098552.960907] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 870.
+Dec 22 11:56:13 ip-10-0-1-23 kernel: [109748.628319] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 12:54:33 ip-10-0-1-23 kernel: [544988.109951] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 13:35:23 ip-10-0-1-23 kernel: [1094400.914838] audit: type=1400 audit(1797946523.273:946): avc:  denied  { read } for  pid=7559 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 22 13:51:12 ip-10-0-1-23 kernel: [1407196.720060] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 180.
+Dec 22 15:05:23 ip-10-0-1-23 kernel: [628495.158217] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 738.
+Dec 22 15:43:26 ip-10-0-1-23 kernel: [277279.228832] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 15:46:27 ip-10-0-1-23 kernel: [1615230.379469] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 64.
+Dec 22 16:19:27 ip-10-0-1-23 kernel: [1525843.351586] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 16:40:55 ip-10-0-1-23 kernel: [1181996.999911] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 16:44:25 ip-10-0-1-23 kernel: [178559.754149] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 19:01:26 ip-10-0-1-23 kernel: [470774.717261] audit: type=1400 audit(1797966086.737:4673): avc:  denied  { read } for  pid=8795 comm="node_exporter" name="stat" dev="proc" scontext=system_u:system_r:unconfined_service_t:s0
+Dec 22 20:08:22 ip-10-0-1-23 kernel: [851888.269489] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 565.
+Dec 22 20:24:34 ip-10-0-1-23 kernel: [805518.209869] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 2, index 925.
+Dec 22 20:34:25 ip-10-0-1-23 kernel: [1341134.360497] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 21:26:48 ip-10-0-1-23 kernel: [738365.906347] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 21:29:42 ip-10-0-1-23 kernel: [1651938.935452] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 22:13:21 ip-10-0-1-23 kernel: [620844.626851] xfs filesystem being remounted at /tmp supports timestamps until 2038 (0x7fffffff)
+Dec 22 23:10:49 ip-10-0-1-23 kernel: [562205.556560] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 1, index 613.
+Dec 22 23:38:45 ip-10-0-1-23 kernel: [1016328.394059] ena 0000:00:05.0 eth0: Found a Tx that wasn't completed on time, qid 0, index 569.
+Dec 22 23:45:24 ip-10-0-1-23 kernel: [1772842.150045] nf_conntrack: nf_conntrack: table full, dropping packet
+Dec 22 23:56:37 ip-10-0-1-23 kernel: [333265.848300] nf_conntrack: nf_conntrack: table full, dropping packet

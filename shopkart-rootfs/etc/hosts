@@ -1,0 +1,13 @@
+127.0.0.1   localhost
+10.0.1.23   ip-10-0-1-23.ec2.internal ip-10-0-1-23
+# internal services
+10.0.2.15   order-1.shopkart.internal
+10.0.2.16   order-2.shopkart.internal
+10.0.2.17   order-3.shopkart.internal
+10.0.4.21   shopkart-redis.internal
+10.0.5.10   shopkart-db.internal
+10.0.3.40   prometheus.shopkart.internal
+10.0.3.50   ansible-controller.shopkart.internal
+# TODO remove - temporary override during migration (2026-09)
+10.0.9.99   payment-service
+::1         localhost ip6-localhost ip6-loopback

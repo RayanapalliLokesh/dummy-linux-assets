@@ -1,0 +1,113 @@
+[2026-12-01 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-01 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-01 02:05:01] archive /var/backups/shopkart-20261201.tar.gz size=3417MB
+[2026-12-01 02:05:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261201.tar.gz
+[2026-12-01 02:06:01] backup OK duration=360s
+[2026-12-02 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-02 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-02 02:07:01] archive /var/backups/shopkart-20261202.tar.gz size=3601MB
+[2026-12-02 02:07:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261202.tar.gz
+[2026-12-02 02:08:01] backup OK duration=480s
+[2026-12-03 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-03 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-03 02:06:01] archive /var/backups/shopkart-20261203.tar.gz size=3534MB
+[2026-12-03 02:06:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261203.tar.gz
+[2026-12-03 02:07:01] backup OK duration=420s
+[2026-12-04 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-04 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-04 02:04:01] archive /var/backups/shopkart-20261204.tar.gz size=3648MB
+[2026-12-04 02:04:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261204.tar.gz
+[2026-12-04 02:05:01] backup OK duration=300s
+[2026-12-05 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-05 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-05 02:07:01] archive /var/backups/shopkart-20261205.tar.gz size=3940MB
+[2026-12-05 02:07:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261205.tar.gz
+[2026-12-05 02:08:01] backup OK duration=480s
+[2026-12-06 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-06 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-06 02:07:01] archive /var/backups/shopkart-20261206.tar.gz size=3618MB
+[2026-12-06 02:07:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261206.tar.gz
+[2026-12-06 02:08:01] backup OK duration=480s
+[2026-12-07 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-07 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-07 02:06:01] archive /var/backups/shopkart-20261207.tar.gz size=3884MB
+[2026-12-07 02:06:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261207.tar.gz
+[2026-12-07 02:07:01] backup OK duration=420s
+[2026-12-07 02:07:01] WARNING: local cleanup skipped (retention script missing: /opt/scripts/prune.sh)
+[2026-12-08 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-08 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-08 02:09:01] archive /var/backups/shopkart-20261208.tar.gz size=3918MB
+[2026-12-08 02:09:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261208.tar.gz
+[2026-12-08 02:10:01] backup OK duration=600s
+[2026-12-09 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-09 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-09 02:04:01] archive /var/backups/shopkart-20261209.tar.gz size=4055MB
+[2026-12-09 02:04:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261209.tar.gz
+[2026-12-09 02:05:01] backup OK duration=300s
+[2026-12-10 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-10 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-10 02:06:01] archive /var/backups/shopkart-20261210.tar.gz size=3919MB
+[2026-12-10 02:06:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261210.tar.gz
+[2026-12-10 02:07:01] backup OK duration=420s
+[2026-12-11 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-11 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-11 02:04:01] archive /var/backups/shopkart-20261211.tar.gz size=4099MB
+[2026-12-11 02:04:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261211.tar.gz
+[2026-12-11 02:05:01] backup OK duration=300s
+[2026-12-12 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-12 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-12 02:07:01] archive /var/backups/shopkart-20261212.tar.gz size=3979MB
+[2026-12-12 02:07:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261212.tar.gz
+[2026-12-12 02:08:01] backup OK duration=480s
+[2026-12-13 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-13 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-13 02:08:01] archive /var/backups/shopkart-20261213.tar.gz size=4239MB
+[2026-12-13 02:08:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261213.tar.gz
+[2026-12-13 02:09:01] backup OK duration=540s
+[2026-12-14 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-14 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-14 02:04:01] archive /var/backups/shopkart-20261214.tar.gz size=4104MB
+[2026-12-14 02:04:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261214.tar.gz
+[2026-12-14 02:05:01] backup OK duration=300s
+[2026-12-14 02:05:01] WARNING: local cleanup skipped (retention script missing: /opt/scripts/prune.sh)
+[2026-12-15 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-15 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-15 02:04:01] archive /var/backups/shopkart-20261215.tar.gz size=3998MB
+[2026-12-15 02:04:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261215.tar.gz
+[2026-12-15 02:05:01] backup OK duration=300s
+[2026-12-16 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-16 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-16 02:08:01] archive /var/backups/shopkart-20261216.tar.gz size=4391MB
+[2026-12-16 02:08:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261216.tar.gz
+[2026-12-16 02:09:01] backup OK duration=540s
+[2026-12-17 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-17 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-17 02:05:01] archive /var/backups/shopkart-20261217.tar.gz size=4231MB
+[2026-12-17 02:05:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261217.tar.gz
+[2026-12-17 02:06:01] backup OK duration=360s
+[2026-12-18 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-18 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-18 02:04:01] archive /var/backups/shopkart-20261218.tar.gz size=4241MB
+[2026-12-18 02:04:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261218.tar.gz
+[2026-12-18 02:05:01] backup OK duration=300s
+[2026-12-19 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-19 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-19 02:05:01] archive /var/backups/shopkart-20261219.tar.gz size=4240MB
+[2026-12-19 02:05:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261219.tar.gz
+[2026-12-19 02:06:01] backup OK duration=360s
+[2026-12-20 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-20 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-20 02:07:01] archive /var/backups/shopkart-20261220.tar.gz size=4245MB
+[2026-12-20 02:07:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261220.tar.gz
+[2026-12-20 02:08:01] backup OK duration=480s
+[2026-12-21 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-21 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-21 02:13:01] tar: /var/backups/shopkart-20261221.tar.gz: Wrote only 4096 of 10240 bytes
+[2026-12-21 02:13:01] tar: Error is not recoverable: exiting now
+[2026-12-21 02:13:01] ERROR: write error: No space left on device
+[2026-12-21 02:13:01] backup FAILED exit_code=2
+[2026-12-22 02:00:01] backup started (host=ip-10-0-1-23)
+[2026-12-22 02:00:03] dumping database shopkart from shopkart-db.cluster-abc123.us-east-1.rds.amazonaws.com
+[2026-12-22 02:08:01] archive /var/backups/shopkart-20261222.tar.gz size=4708MB
+[2026-12-22 02:08:41] upload: s3://shopkart-backups-123456789012/db/shopkart-20261222.tar.gz
+[2026-12-22 02:09:01] backup OK duration=540s

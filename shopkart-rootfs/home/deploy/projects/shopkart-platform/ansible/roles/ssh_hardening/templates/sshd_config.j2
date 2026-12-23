@@ -1,0 +1,10 @@
+# {{ ansible_managed }}
+Port 22
+PermitRootLogin no
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+MaxAuthTries 3
+AllowGroups {{ admin_group }} wheel
+X11Forwarding no
+LogLevel VERBOSE
+Subsystem sftp /usr/lib/openssh/sftp-server

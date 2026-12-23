@@ -1,0 +1,2 @@
+{ "AWSEBDockerrunVersion": "1", "Image": { "Name": "123456789012.dkr.ecr.us-east-1.amazonaws.com/recommender:1.2.0", "Update": "true" },
+  "Ports": [{ "ContainerPort": 5000 }] }

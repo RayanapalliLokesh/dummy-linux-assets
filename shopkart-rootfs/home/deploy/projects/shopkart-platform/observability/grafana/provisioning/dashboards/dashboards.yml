@@ -1,0 +1,3 @@
+apiVersion: 1
+providers:
+  - { name: shopkart, folder: ShopKart, type: file, options: { path: /var/lib/grafana/dashboards } }

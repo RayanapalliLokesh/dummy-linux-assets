@@ -1,0 +1,5 @@
+*                        @shopkart/platform
+/apps/order-service/     @shopkart/orders
+/apps/payment-service/   @shopkart/payments
+/terraform/              @shopkart/platform @shopkart/security
+/aws/iam/                @shopkart/security

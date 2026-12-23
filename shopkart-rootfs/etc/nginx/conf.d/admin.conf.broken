@@ -1,0 +1,15 @@
+# Broken config left by a colleague: `nginx -t` fails. Find the 4 problems.
+server {
+    listen 8443 ssl
+    server_name admin.shop.example.com;
+    ssl_certificate /etc/letsencrypt/live/admin.shop.example.com/fullchain.pem;
+
+    location / {
+        proxy_pass http://127.0.0.1:9000
+        proxy_set_header Host $host;
+    }
+
+    location /reports {
+        alias /srv/shopkart/exports;
+        autoindex on;
+    }

@@ -1,0 +1,15 @@
+Started by GitHub push by arjun-reddy
+Obtained Jenkinsfile from git https://github.com/shopkart/shopkart-platform.git
+[Pipeline] Start of Pipeline
+[Pipeline] stage (Build & Unit test)
++ mvn -B -ntp verify
+[INFO] Scanning for projects...
+[INFO] Building order-service 2.4.1
+[INFO] --- surefire:3.5.2:test (default-test) @ order-service ---
+[INFO] Tests run: 48, Failures: 0, Errors: 0, Skipped: 1
+[INFO] BUILD SUCCESS
+[INFO] Total time:  01:12 min
+[Pipeline] stage (Image)
+INFO[0042] Pushing image to 123456789012.dkr.ecr.us-east-1.amazonaws.com/order-service:140-3f9a1c2e
+INFO[0047] Pushed 123456789012.dkr.ecr.us-east-1.amazonaws.com/order-service@sha256:8c1f0e5b0f9f3e3c2a1b0c9d8e7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f
+Finished: SUCCESS

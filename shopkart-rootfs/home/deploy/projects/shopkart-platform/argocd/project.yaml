@@ -1,0 +1,9 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata: { name: shopkart, namespace: argocd }
+spec:
+  sourceRepos: ["https://github.com/shopkart/shopkart-platform.git"]
+  destinations: [{ server: https://kubernetes.default.svc, namespace: shopkart }]
+  clusterResourceWhitelist: [{ group: "", kind: Namespace }, { group: storage.k8s.io, kind: StorageClass }]
+  syncWindows:
+    - { kind: deny, schedule: "0 22 24 12 *", duration: 48h, applications: ["*"], manualSync: true }   # Christmas freeze

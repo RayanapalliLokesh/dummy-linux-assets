@@ -1,0 +1,8 @@
+{
+  "Type": "Notification",
+  "MessageId": "5d1c8e1a-2b3c-4d5e-8f9a-0b1c2d3e4f5a",
+  "TopicArn": "arn:aws:sns:us-east-1:123456789012:order-events",
+  "Message": "{\"type\":\"OrderPlaced\",\"orderId\":\"ORD-9816798\",\"userId\":\"user00781\",\"amountCents\":52312}",
+  "Timestamp": "2026-12-14T00:00:49.027Z",
+  "MessageAttributes": { "traceparent": { "Type": "String", "Value": "00-4a6a196954d0d62eb68ced801befcc82-9950cee0a38c3e06-01" } }
+}

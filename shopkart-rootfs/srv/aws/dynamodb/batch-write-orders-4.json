@@ -1,0 +1,754 @@
+{
+  "shopkart-orders": [
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03589"
+          },
+          "sk": {
+            "S": "ORDER#ORD-360120"
+          },
+          "orderId": {
+            "S": "ORD-360120"
+          },
+          "status": {
+            "S": "PENDING"
+          },
+          "total": {
+            "N": "325.90"
+          },
+          "itemCount": {
+            "N": "5"
+          },
+          "createdAt": {
+            "S": "2026-12-08T10:19:53.775Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user02359"
+          },
+          "sk": {
+            "S": "ORDER#ORD-753002"
+          },
+          "orderId": {
+            "S": "ORD-753002"
+          },
+          "status": {
+            "S": "PAID"
+          },
+          "total": {
+            "N": "499.72"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-15T14:44:12.076Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03930"
+          },
+          "sk": {
+            "S": "ORDER#ORD-374633"
+          },
+          "orderId": {
+            "S": "ORD-374633"
+          },
+          "status": {
+            "S": "DELIVERED"
+          },
+          "total": {
+            "N": "886.77"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-11T18:34:33.331Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user00322"
+          },
+          "sk": {
+            "S": "ORDER#ORD-925478"
+          },
+          "orderId": {
+            "S": "ORD-925478"
+          },
+          "status": {
+            "S": "DELIVERED"
+          },
+          "total": {
+            "N": "533.29"
+          },
+          "itemCount": {
+            "N": "1"
+          },
+          "createdAt": {
+            "S": "2026-12-08T12:46:28.019Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01219"
+          },
+          "sk": {
+            "S": "ORDER#ORD-615291"
+          },
+          "orderId": {
+            "S": "ORD-615291"
+          },
+          "status": {
+            "S": "PENDING"
+          },
+          "total": {
+            "N": "723.46"
+          },
+          "itemCount": {
+            "N": "5"
+          },
+          "createdAt": {
+            "S": "2026-12-16T13:45:38.225Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user02561"
+          },
+          "sk": {
+            "S": "ORDER#ORD-817865"
+          },
+          "orderId": {
+            "S": "ORD-817865"
+          },
+          "status": {
+            "S": "PAID"
+          },
+          "total": {
+            "N": "545.56"
+          },
+          "itemCount": {
+            "N": "3"
+          },
+          "createdAt": {
+            "S": "2026-12-03T12:59:35.911Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01833"
+          },
+          "sk": {
+            "S": "ORDER#ORD-165777"
+          },
+          "orderId": {
+            "S": "ORD-165777"
+          },
+          "status": {
+            "S": "DELIVERED"
+          },
+          "total": {
+            "N": "534.60"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-21T08:26:04.264Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01068"
+          },
+          "sk": {
+            "S": "ORDER#ORD-805873"
+          },
+          "orderId": {
+            "S": "ORD-805873"
+          },
+          "status": {
+            "S": "CANCELLED"
+          },
+          "total": {
+            "N": "897.93"
+          },
+          "itemCount": {
+            "N": "8"
+          },
+          "createdAt": {
+            "S": "2026-12-19T10:55:11.239Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01143"
+          },
+          "sk": {
+            "S": "ORDER#ORD-353942"
+          },
+          "orderId": {
+            "S": "ORD-353942"
+          },
+          "status": {
+            "S": "PENDING"
+          },
+          "total": {
+            "N": "202.58"
+          },
+          "itemCount": {
+            "N": "8"
+          },
+          "createdAt": {
+            "S": "2026-12-06T20:26:18.054Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01311"
+          },
+          "sk": {
+            "S": "ORDER#ORD-275003"
+          },
+          "orderId": {
+            "S": "ORD-275003"
+          },
+          "status": {
+            "S": "PAID"
+          },
+          "total": {
+            "N": "848.78"
+          },
+          "itemCount": {
+            "N": "7"
+          },
+          "createdAt": {
+            "S": "2026-12-10T21:32:36.356Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user00499"
+          },
+          "sk": {
+            "S": "ORDER#ORD-893841"
+          },
+          "orderId": {
+            "S": "ORD-893841"
+          },
+          "status": {
+            "S": "CANCELLED"
+          },
+          "total": {
+            "N": "402.92"
+          },
+          "itemCount": {
+            "N": "3"
+          },
+          "createdAt": {
+            "S": "2026-12-03T19:23:59.663Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user00906"
+          },
+          "sk": {
+            "S": "ORDER#ORD-752335"
+          },
+          "orderId": {
+            "S": "ORD-752335"
+          },
+          "status": {
+            "S": "DELIVERED"
+          },
+          "total": {
+            "N": "85.47"
+          },
+          "itemCount": {
+            "N": "8"
+          },
+          "createdAt": {
+            "S": "2026-12-01T11:56:44.845Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01015"
+          },
+          "sk": {
+            "S": "ORDER#ORD-337051"
+          },
+          "orderId": {
+            "S": "ORD-337051"
+          },
+          "status": {
+            "S": "PENDING"
+          },
+          "total": {
+            "N": "335.96"
+          },
+          "itemCount": {
+            "N": "6"
+          },
+          "createdAt": {
+            "S": "2026-12-06T17:36:54.644Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03406"
+          },
+          "sk": {
+            "S": "ORDER#ORD-951188"
+          },
+          "orderId": {
+            "S": "ORD-951188"
+          },
+          "status": {
+            "S": "SHIPPED"
+          },
+          "total": {
+            "N": "359.93"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-19T17:31:22.658Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user02566"
+          },
+          "sk": {
+            "S": "ORDER#ORD-781514"
+          },
+          "orderId": {
+            "S": "ORD-781514"
+          },
+          "status": {
+            "S": "CANCELLED"
+          },
+          "total": {
+            "N": "699.08"
+          },
+          "itemCount": {
+            "N": "8"
+          },
+          "createdAt": {
+            "S": "2026-12-15T09:39:22.357Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01482"
+          },
+          "sk": {
+            "S": "ORDER#ORD-536381"
+          },
+          "orderId": {
+            "S": "ORD-536381"
+          },
+          "status": {
+            "S": "SHIPPED"
+          },
+          "total": {
+            "N": "155.90"
+          },
+          "itemCount": {
+            "N": "6"
+          },
+          "createdAt": {
+            "S": "2026-12-05T09:40:18.309Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01413"
+          },
+          "sk": {
+            "S": "ORDER#ORD-602692"
+          },
+          "orderId": {
+            "S": "ORD-602692"
+          },
+          "status": {
+            "S": "SHIPPED"
+          },
+          "total": {
+            "N": "41.19"
+          },
+          "itemCount": {
+            "N": "6"
+          },
+          "createdAt": {
+            "S": "2026-12-22T22:59:40.626Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03847"
+          },
+          "sk": {
+            "S": "ORDER#ORD-800036"
+          },
+          "orderId": {
+            "S": "ORD-800036"
+          },
+          "status": {
+            "S": "PAID"
+          },
+          "total": {
+            "N": "588.76"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-20T19:13:50.316Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03715"
+          },
+          "sk": {
+            "S": "ORDER#ORD-388246"
+          },
+          "orderId": {
+            "S": "ORD-388246"
+          },
+          "status": {
+            "S": "PAID"
+          },
+          "total": {
+            "N": "172.07"
+          },
+          "itemCount": {
+            "N": "6"
+          },
+          "createdAt": {
+            "S": "2026-12-09T15:53:34.090Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user02941"
+          },
+          "sk": {
+            "S": "ORDER#ORD-958378"
+          },
+          "orderId": {
+            "S": "ORD-958378"
+          },
+          "status": {
+            "S": "CANCELLED"
+          },
+          "total": {
+            "N": "703.91"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-11T12:33:09.190Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user02540"
+          },
+          "sk": {
+            "S": "ORDER#ORD-283149"
+          },
+          "orderId": {
+            "S": "ORD-283149"
+          },
+          "status": {
+            "S": "PENDING"
+          },
+          "total": {
+            "N": "277.58"
+          },
+          "itemCount": {
+            "N": "4"
+          },
+          "createdAt": {
+            "S": "2026-12-10T07:21:40.341Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03662"
+          },
+          "sk": {
+            "S": "ORDER#ORD-639232"
+          },
+          "orderId": {
+            "S": "ORD-639232"
+          },
+          "status": {
+            "S": "CANCELLED"
+          },
+          "total": {
+            "N": "27.56"
+          },
+          "itemCount": {
+            "N": "6"
+          },
+          "createdAt": {
+            "S": "2026-12-14T19:29:13.736Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user03571"
+          },
+          "sk": {
+            "S": "ORDER#ORD-717273"
+          },
+          "orderId": {
+            "S": "ORD-717273"
+          },
+          "status": {
+            "S": "CANCELLED"
+          },
+          "total": {
+            "N": "305.81"
+          },
+          "itemCount": {
+            "N": "6"
+          },
+          "createdAt": {
+            "S": "2026-12-22T18:48:36.533Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01582"
+          },
+          "sk": {
+            "S": "ORDER#ORD-623158"
+          },
+          "orderId": {
+            "S": "ORD-623158"
+          },
+          "status": {
+            "S": "DELIVERED"
+          },
+          "total": {
+            "N": "259.25"
+          },
+          "itemCount": {
+            "N": "2"
+          },
+          "createdAt": {
+            "S": "2026-12-02T21:27:44.412Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "pk": {
+            "S": "USER#user01486"
+          },
+          "sk": {
+            "S": "ORDER#ORD-293713"
+          },
+          "orderId": {
+            "S": "ORD-293713"
+          },
+          "status": {
+            "S": "PAID"
+          },
+          "total": {
+            "N": "419.04"
+          },
+          "itemCount": {
+            "N": "3"
+          },
+          "createdAt": {
+            "S": "2026-12-20T23:31:53.816Z"
+          },
+          "gsi1pk": {
+            "S": "ORDERS"
+          }
+        }
+      }
+    }
+  ]
+}

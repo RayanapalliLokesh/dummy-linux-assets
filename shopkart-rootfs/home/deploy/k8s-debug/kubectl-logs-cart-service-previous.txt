@@ -1,0 +1,21 @@
+2026-12-22T09:58:01.112Z  INFO 1 --- [cart-service] [           main] c.s.cart.CartApplication                 : Starting CartApplication v2.4.0 using Java 21.0.5 with PID 1
+2026-12-22T09:58:01.120Z  INFO 1 --- [cart-service] [           main] c.s.cart.CartApplication                 : The following 1 profile is active: "prod"
+2026-12-22T09:58:07.871Z  WARN 1 --- [cart-service] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'cartRepository': Unsatisfied dependency expressed through constructor parameter 0
+2026-12-22T09:58:08.002Z ERROR 1 --- [cart-service] [           main] o.s.b.d.LoggingFailureAnalysisReporter   :
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'spring.data.redis.port' to java.lang.Integer:
+
+    Property: spring.data.redis.port
+    Value: "6379 "
+    Origin: System Environment Property "SPRING_DATA_REDIS_PORT"
+    Reason: failed to convert java.lang.String to java.lang.Integer (caused by java.lang.NumberFormatException: For input string: "6379 ")
+
+Action:
+
+Update your application's configuration

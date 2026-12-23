@@ -1,0 +1,8 @@
+# Pod stays Pending; PVC stays Pending. Two bugs.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { name: prometheus-data, namespace: monitoring }
+spec:
+  accessModes: [ReadWriteMany]
+  storageClassName: gp2-old
+  resources: { requests: { storage: 50Gi } }

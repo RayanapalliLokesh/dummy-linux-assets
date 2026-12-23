@@ -1,0 +1,17 @@
+{
+  "_doc": "IAM Identity Center design: groups -> permission sets -> accounts. Recreate with aws sso-admin create-permission-set / create-account-assignment",
+  "instanceArn": "arn:aws:sso:::instance/ssoins-1234567890abcdef",
+  "permissionSets": [
+    { "name": "AdministratorAccess", "sessionDuration": "PT1H", "managedPolicies": ["arn:aws:iam::aws:policy/AdministratorAccess"] },
+    { "name": "PowerUserAccess", "sessionDuration": "PT8H", "managedPolicies": ["arn:aws:iam::aws:policy/PowerUserAccess"] },
+    { "name": "ReadOnly-Billing", "sessionDuration": "PT8H", "managedPolicies": ["arn:aws:iam::aws:policy/ReadOnlyAccess", "arn:aws:iam::aws:policy/job-function/Billing"] },
+    { "name": "EKSDeveloper", "sessionDuration": "PT4H", "inlinePolicy": { "Version": "2012-10-17",
+      "Statement": [{ "Effect": "Allow", "Action": ["eks:DescribeCluster", "eks:ListClusters"], "Resource": "*" }] } }
+  ],
+  "assignments": [
+    { "group": "platform-admins", "permissionSet": "AdministratorAccess", "accounts": ["123456789012", "210987654321"] },
+    { "group": "developers", "permissionSet": "PowerUserAccess", "accounts": ["210987654321"] },
+    { "group": "developers", "permissionSet": "EKSDeveloper", "accounts": ["123456789012"] },
+    { "group": "finance", "permissionSet": "ReadOnly-Billing", "accounts": ["123456789012"] }
+  ]
+}

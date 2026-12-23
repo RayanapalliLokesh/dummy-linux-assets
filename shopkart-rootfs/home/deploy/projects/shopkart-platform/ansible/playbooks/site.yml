@@ -1,0 +1,16 @@
+- name: Baseline every host
+  hosts: prod
+  become: true
+  roles: [common, ssh_hardening]
+
+- name: Web tier
+  hosts: web
+  become: true
+  roles: [nginx]
+
+- name: App tier (rolling, one host at a time)
+  hosts: app
+  become: true
+  serial: 1
+  max_fail_percentage: 0
+  roles: [order_service]

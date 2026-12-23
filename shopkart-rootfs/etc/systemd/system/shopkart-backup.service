@@ -1,0 +1,10 @@
+[Unit]
+Description=ShopKart nightly DB backup
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/opt/scripts/backup.sh
+StandardOutput=append:/var/log/backup.log
+StandardError=append:/var/log/backup.log

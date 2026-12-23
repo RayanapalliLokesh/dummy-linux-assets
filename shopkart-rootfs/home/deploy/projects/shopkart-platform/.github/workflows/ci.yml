@@ -1,0 +1,51 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+concurrency: { group: ci-${{ github.ref }}, cancel-in-progress: true }
+permissions: { contents: read }
+jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs: { services: ${{ steps.f.outputs.changes }} }
+    steps:
+      - uses: actions/checkout@v4
+      - id: f
+        uses: dorny/paths-filter@v3
+        with:
+          filters: |
+            order-service: apps/order-service/**
+            catalog-service: apps/catalog-service/**
+            payment-service: apps/payment-service/**
+            recommender: apps/recommender/**
+            frontend: apps/frontend/**
+  test:
+    needs: changes
+    if: needs.changes.outputs.services != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: { service: "${{ fromJSON(needs.changes.outputs.services) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - if: matrix.service == 'order-service'
+        uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "21", cache: maven }
+      - if: matrix.service == 'order-service'
+        run: mvn -B -ntp -f apps/order-service verify
+      - if: matrix.service == 'payment-service'
+        uses: actions/setup-go@v5
+        with: { go-version: "1.23" }
+      - if: matrix.service == 'payment-service'
+        run: cd apps/payment-service && go vet ./... && go test ./...
+      - if: matrix.service == 'recommender'
+        uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - if: matrix.service == 'recommender'
+        run: cd apps/recommender && pip install -r requirements.txt && pytest -q
+      - if: matrix.service == 'catalog-service' || matrix.service == 'frontend'
+        uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - if: matrix.service == 'catalog-service' || matrix.service == 'frontend'
+        run: cd apps/${{ matrix.service }} && npm install && npm test --if-present

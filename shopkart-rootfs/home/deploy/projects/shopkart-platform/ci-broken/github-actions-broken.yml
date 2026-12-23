@@ -1,0 +1,22 @@
+# Copy to .github/workflows/ to see it fail. 7 problems (YAML, expressions, permissions, security).
+name: broken
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Configure AWS
+      uses: aws-actions/configure-aws-credentials@v4
+      with:
+        role-to-assume: arn:aws:iam::123456789012:role/GitHubActionsDeployRole
+        aws-region: us-east-1
+    - name: Build
+      run: echo "Building ${{ github.event.head_commit.message }}"
+    - name: Push
+      if: github.ref == 'main'
+      run: |
+        docker build -t app .
+         docker push app
+      env:
+        AWS_SECRET_ACCESS_KEY: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY

@@ -1,0 +1,22 @@
+# `kubectl get hpa` shows TARGETS <unknown>/70%. List every possible cause and fix the one here.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: { name: recommender, namespace: shopkart }
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: recommender }
+  minReplicas: 2
+  maxReplicas: 10
+  metrics: [{ type: Resource, resource: { name: cpu, target: { type: Utilization, averageUtilization: 70 } } }]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: recommender, namespace: shopkart }
+spec:
+  selector: { matchLabels: { app: recommender } }
+  template:
+    metadata: { labels: { app: recommender } }
+    spec:
+      containers:
+        - name: recommender
+          image: 123456789012.dkr.ecr.us-east-1.amazonaws.com/recommender:1.2.0
+          resources: { limits: { memory: 256Mi } }

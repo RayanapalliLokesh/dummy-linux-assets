@@ -1,0 +1,359 @@
+[
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "SSLCertExpiringSoon",
+      "severity": "warning",
+      "service": "blackbox",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "api.carrier-sim.example certificate expires in < 24h",
+      "runbook_url": "https://runbooks.shopkart.example/SSLCertExpiringSoon"
+    },
+    "startsAt": "2026-12-14T00:02:00.000Z",
+    "endsAt": "2026-12-14T21:03:00.000Z",
+    "fingerprint": "2c18b323db0a6dda"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "RDSConnectionsNearMax",
+      "severity": "critical",
+      "service": "aws-rds",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "RDS shopkart-db DatabaseConnections > 95% of max_connections",
+      "runbook_url": "https://runbooks.shopkart.example/RDSConnectionsNearMax"
+    },
+    "startsAt": "2026-12-14T02:12:00.000Z",
+    "endsAt": "2026-12-14T02:43:00.000Z",
+    "fingerprint": "7841f9be4d6d07c7"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "HikariPoolPendingHigh",
+      "severity": "critical",
+      "service": "order-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "order-service threads waiting for DB connections > 50",
+      "runbook_url": "https://runbooks.shopkart.example/HikariPoolPendingHigh"
+    },
+    "startsAt": "2026-12-14T02:12:00.000Z",
+    "endsAt": "2026-12-14T02:43:00.000Z",
+    "fingerprint": "ceed9dfa471f50c7"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "High5xxRate",
+      "severity": "critical",
+      "service": "api-gateway",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "5xx rate at the edge > 5% for 2m",
+      "runbook_url": "https://runbooks.shopkart.example/High5xxRate"
+    },
+    "startsAt": "2026-12-14T02:12:00.000Z",
+    "endsAt": "2026-12-14T02:43:00.000Z",
+    "fingerprint": "74617c941cd33668"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "CoreDNSErrorsHigh",
+      "severity": "warning",
+      "service": "coredns",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "CoreDNS NXDOMAIN/SERVFAIL spike",
+      "runbook_url": "https://runbooks.shopkart.example/CoreDNSErrorsHigh"
+    },
+    "startsAt": "2026-12-14T07:44:00.000Z",
+    "endsAt": "2026-12-14T07:49:00.000Z",
+    "fingerprint": "1af015f9d7ef102b"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "JvmHeapHigh",
+      "severity": "warning",
+      "service": "order-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "order-service heap > 90% for 5m",
+      "runbook_url": "https://runbooks.shopkart.example/JvmHeapHigh"
+    },
+    "startsAt": "2026-12-14T09:00:00.000Z",
+    "endsAt": "2026-12-14T09:15:33.000Z",
+    "fingerprint": "a8da947734e349e9"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "KubePodOOMKilled",
+      "severity": "warning",
+      "service": "order-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "pod order-service-7c9d8f6b5-x8k2p OOMKilled",
+      "runbook_url": "https://runbooks.shopkart.example/KubePodOOMKilled"
+    },
+    "startsAt": "2026-12-14T09:14:33.000Z",
+    "endsAt": "2026-12-14T09:25:33.000Z",
+    "fingerprint": "8ac3247fa4f01aea"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "PaymentProviderLatencyHigh",
+      "severity": "warning",
+      "service": "payment-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "stripe-sim p99 > 2s",
+      "runbook_url": "https://runbooks.shopkart.example/PaymentProviderLatencyHigh"
+    },
+    "startsAt": "2026-12-14T11:02:00.000Z",
+    "endsAt": "2026-12-14T11:23:00.000Z",
+    "fingerprint": "cc5013326017931c"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "OrphanChargesDetected",
+      "severity": "critical",
+      "service": "payment-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "reconciler found captured charges without orders",
+      "runbook_url": "https://runbooks.shopkart.example/OrphanChargesDetected"
+    },
+    "startsAt": "2026-12-14T11:20:00.000Z",
+    "endsAt": "2026-12-14T11:58:00.000Z",
+    "fingerprint": "e5d24c3b21be48f4"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "CircuitBreakerOpen",
+      "severity": "warning",
+      "service": "order-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "CircuitBreaker 'fraud' OPEN",
+      "runbook_url": "https://runbooks.shopkart.example/CircuitBreakerOpen"
+    },
+    "startsAt": "2026-12-14T13:10:00.000Z",
+    "endsAt": "2026-12-14T13:28:00.000Z",
+    "fingerprint": "200b28ad877ec211"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "EdgeRateLimiting",
+      "severity": "info",
+      "service": "api-gateway",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "> 1000 req/min rate limited from 203.0.113.77",
+      "runbook_url": "https://runbooks.shopkart.example/EdgeRateLimiting"
+    },
+    "startsAt": "2026-12-14T14:02:00.000Z",
+    "endsAt": "2026-12-14T14:13:00.000Z",
+    "fingerprint": "76d8a47e80a5d0bc"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "SQSQueueBacklog",
+      "severity": "warning",
+      "service": "notification-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "notification-queue visible messages > 200",
+      "runbook_url": "https://runbooks.shopkart.example/SQSQueueBacklog"
+    },
+    "startsAt": "2026-12-14T15:02:00.000Z",
+    "endsAt": "2026-12-14T16:03:00.000Z",
+    "fingerprint": "0a27b7115d57c484"
+  },
+  {
+    "status": "firing",
+    "labels": {
+      "alertname": "DLQNotEmpty",
+      "severity": "critical",
+      "service": "notification-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "notification-dlq has messages",
+      "runbook_url": "https://runbooks.shopkart.example/DLQNotEmpty"
+    },
+    "startsAt": "2026-12-14T15:04:00.000Z",
+    "endsAt": "0001-01-01T00:00:00Z",
+    "fingerprint": "a4cf22ff6e33f460"
+  },
+  {
+    "status": "firing",
+    "labels": {
+      "alertname": "NodeDiskWillFillIn24h",
+      "severity": "warning",
+      "service": "node",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "ip-10-0-31-77 /var/lib/containerd predicted full within 24h",
+      "runbook_url": "https://runbooks.shopkart.example/NodeDiskWillFillIn24h"
+    },
+    "startsAt": "2026-12-14T16:02:00.000Z",
+    "endsAt": "0001-01-01T00:00:00Z",
+    "fingerprint": "c35c2bb3a5f6dbff"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "KubeHpaMaxedOut",
+      "severity": "warning",
+      "service": "shipping-worker",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "HPA shipping-worker desired 24 > max 10",
+      "runbook_url": "https://runbooks.shopkart.example/KubeHpaMaxedOut"
+    },
+    "startsAt": "2026-12-14T17:02:00.000Z",
+    "endsAt": "2026-12-14T17:43:00.000Z",
+    "fingerprint": "ec1dfd11867d23fc"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "SQSOldestMessageAge",
+      "severity": "warning",
+      "service": "shipping-worker",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "shipping-queue oldest message > 10m",
+      "runbook_url": "https://runbooks.shopkart.example/SQSOldestMessageAge"
+    },
+    "startsAt": "2026-12-14T17:12:00.000Z",
+    "endsAt": "2026-12-14T17:48:00.000Z",
+    "fingerprint": "d6ecdab583735222"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "RedisDown",
+      "severity": "critical",
+      "service": "elasticache",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "redis_up == 0",
+      "runbook_url": "https://runbooks.shopkart.example/RedisDown"
+    },
+    "startsAt": "2026-12-14T18:32:00.000Z",
+    "endsAt": "2026-12-14T18:48:00.000Z",
+    "fingerprint": "87bb3f9df0f73b91"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "High5xxRate",
+      "severity": "critical",
+      "service": "inventory-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "inventory-service 5xx > 5% (after deploy 3.2.0)",
+      "runbook_url": "https://runbooks.shopkart.example/High5xxRate"
+    },
+    "startsAt": "2026-12-14T20:02:00.000Z",
+    "endsAt": "2026-12-14T20:18:00.000Z",
+    "fingerprint": "4cf012e1d1055b6d"
+  },
+  {
+    "status": "firing",
+    "labels": {
+      "alertname": "BlackboxProbeFailed",
+      "severity": "critical",
+      "service": "blackbox",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "probe to https://api.carrier-sim.example failing",
+      "runbook_url": "https://runbooks.shopkart.example/BlackboxProbeFailed"
+    },
+    "startsAt": "2026-12-14T21:02:00.000Z",
+    "endsAt": "0001-01-01T00:00:00Z",
+    "fingerprint": "b1f30fbc95826aaa"
+  },
+  {
+    "status": "firing",
+    "labels": {
+      "alertname": "DLQNotEmpty",
+      "severity": "critical",
+      "service": "shipping-worker",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "shipping-dlq has messages",
+      "runbook_url": "https://runbooks.shopkart.example/DLQNotEmpty"
+    },
+    "startsAt": "2026-12-14T21:05:00.000Z",
+    "endsAt": "0001-01-01T00:00:00Z",
+    "fingerprint": "00071bd0792e5f63"
+  },
+  {
+    "status": "resolved",
+    "labels": {
+      "alertname": "DynamoDBThrottling",
+      "severity": "warning",
+      "service": "auth-service",
+      "cluster": "shopkart-prod",
+      "namespace": "shopkart"
+    },
+    "annotations": {
+      "summary": "sessions table throttled",
+      "runbook_url": "https://runbooks.shopkart.example/DynamoDBThrottling"
+    },
+    "startsAt": "2026-12-14T22:02:00.000Z",
+    "endsAt": "2026-12-14T22:13:00.000Z",
+    "fingerprint": "4e12cb0df2f7a41b"
+  }
+]

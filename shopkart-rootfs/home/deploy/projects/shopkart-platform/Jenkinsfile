@@ -1,0 +1,80 @@
+// Declarative pipeline for order-service. Uses the shared library in jenkins/shared-library.
+@Library('shopkart-lib@main') _
+
+pipeline {
+  agent {
+    kubernetes {
+      yaml '''
+        apiVersion: v1
+        kind: Pod
+        spec:
+          serviceAccountName: jenkins-agent
+          containers:
+            - name: maven
+              image: maven:3.9.9-eclipse-temurin-21
+              command: [sleep]
+              args: [infinity]
+            - name: kaniko
+              image: gcr.io/kaniko-project/executor:debug
+              command: [sleep]
+              args: [infinity]
+      '''
+    }
+  }
+  options {
+    timeout(time: 30, unit: 'MINUTES')
+    buildDiscarder(logRotator(numToKeepStr: '30'))
+    disableConcurrentBuilds()
+    timestamps()
+  }
+  parameters {
+    choice(name: 'DEPLOY_ENV', choices: ['dev', 'staging', 'prod'], description: 'Target environment')
+    booleanParam(name: 'SKIP_TESTS', defaultValue: false)
+  }
+  environment {
+    REGISTRY = '123456789012.dkr.ecr.us-east-1.amazonaws.com'
+    APP      = 'order-service'
+    VERSION  = "${env.BUILD_NUMBER}-${env.GIT_COMMIT?.take(8)}"
+  }
+  stages {
+    stage('Checkout') { steps { checkout scm } }
+    stage('Build & Unit test') {
+      when { expression { !params.SKIP_TESTS } }
+      steps {
+        container('maven') {
+          dir('apps/order-service') { sh 'mvn -B -ntp verify' }
+        }
+      }
+      post { always { junit allowEmptyResults: true, testResults: 'apps/order-service/target/surefire-reports/*.xml' } }
+    }
+    stage('Static analysis') {
+      parallel {
+        stage('SonarQube') { steps { container('maven') { dir('apps/order-service') { sh 'mvn -B sonar:sonar -Dsonar.projectKey=order-service || true' } } } }
+        stage('Secrets scan') { steps { sh 'gitleaks detect --no-git -s . --redact || true' } }
+      }
+    }
+    stage('Image') {
+      steps {
+        container('kaniko') {
+          sh "/kaniko/executor --context apps/order-service --destination ${REGISTRY}/${APP}:${VERSION} --cache=true"
+        }
+      }
+    }
+    stage('Deploy') {
+      when { anyOf { branch 'main'; expression { params.DEPLOY_ENV != 'prod' } } }
+      steps {
+        script {
+          if (params.DEPLOY_ENV == 'prod') {
+            input message: "Deploy ${VERSION} to PROD?", ok: 'Ship it', submitter: 'release-managers'
+          }
+          gitopsBump(app: env.APP, env: params.DEPLOY_ENV, tag: env.VERSION)
+        }
+      }
+    }
+  }
+  post {
+    success { notifySlack(status: 'SUCCESS') }
+    failure { notifySlack(status: 'FAILURE') }
+    always  { cleanWs() }
+  }
+}

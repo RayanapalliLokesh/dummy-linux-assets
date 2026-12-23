@@ -1,0 +1,29 @@
+# AWS Distro for OpenTelemetry (ADOT) collector running in EKS (deployed by the `adot` EKS add-on / OpenTelemetryCollector CR)
+apiVersion: opentelemetry.io/v1beta1
+kind: OpenTelemetryCollector
+metadata: { name: adot, namespace: observability }
+spec:
+  mode: deployment
+  serviceAccount: adot-collector          # Pod Identity -> role with AMP remote write + X-Ray + CloudWatch
+  config:
+    receivers:
+      otlp: { protocols: { grpc: { endpoint: 0.0.0.0:4317 }, http: { endpoint: 0.0.0.0:4318 } } }
+    processors:
+      batch: {}
+      k8sattributes: {}
+      resourcedetection: { detectors: [env, eks, ec2] }
+    exporters:
+      awsxray: { region: us-east-1, indexed_attributes: [enduser.id, app.order.id] }
+      prometheusremotewrite:
+        endpoint: https://aps-workspaces.us-east-1.amazonaws.com/workspaces/ws-1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d/api/v1/remote_write
+        auth: { authenticator: sigv4auth }
+      awsemf: { namespace: ShopKart, log_group_name: /aws/otel/shopkart, dimension_rollup_option: NoDimensionRollup }
+      otlphttp/gateway: { endpoint: http://10.0.1.23:4318 }      # the VM gateway -> /var/log/otel
+    extensions:
+      sigv4auth: { region: us-east-1, service: aps }
+    service:
+      extensions: [sigv4auth]
+      pipelines:
+        traces:  { receivers: [otlp], processors: [k8sattributes, resourcedetection, batch], exporters: [awsxray, otlphttp/gateway] }
+        metrics: { receivers: [otlp], processors: [k8sattributes, resourcedetection, batch], exporters: [prometheusremotewrite, awsemf] }
+        logs:    { receivers: [otlp], processors: [k8sattributes, batch], exporters: [otlphttp/gateway] }

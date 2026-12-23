@@ -1,0 +1,11 @@
+- name: Set timezone
+  community.general.timezone: { name: "{{ timezone }}" }
+- name: Base packages
+  ansible.builtin.apt: { name: [curl, jq, unzip, chrony, htop], state: present, update_cache: true, cache_valid_time: 3600 }
+- name: Admin group
+  ansible.builtin.group: { name: "{{ admin_group }}", state: present }
+- name: Remove the vendor account (incident 2026-12-18)
+  ansible.builtin.user: { name: test, state: absent, remove: true }
+- name: Sysctl tuning
+  ansible.posix.sysctl: { name: "{{ item.k }}", value: "{{ item.v }}", sysctl_file: /etc/sysctl.d/99-shopkart.conf }
+  loop: [{ k: net.core.somaxconn, v: "4096" }, { k: vm.swappiness, v: "10" }]

@@ -1,0 +1,7 @@
+/var/log/shopkart/*/*.log {
+    weekly
+    rotate 52
+    # no compress -> /var filled up on 2026-12-21
+    missingok
+    copytruncate
+}

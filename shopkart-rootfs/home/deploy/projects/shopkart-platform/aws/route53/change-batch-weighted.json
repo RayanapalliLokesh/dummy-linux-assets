@@ -1,0 +1,9 @@
+{
+  "Comment": "Canary: shift 10% of api traffic to the new ALB",
+  "Changes": [
+    { "Action": "UPSERT", "ResourceRecordSet": { "Name": "api.shop.example.com", "Type": "A", "SetIdentifier": "blue", "Weight": 90,
+      "AliasTarget": { "HostedZoneId": "Z35SXDOTRQ7X7K", "DNSName": "dualstack.shopkart-blue-123456.us-east-1.elb.amazonaws.com", "EvaluateTargetHealth": true } } },
+    { "Action": "UPSERT", "ResourceRecordSet": { "Name": "api.shop.example.com", "Type": "A", "SetIdentifier": "green", "Weight": 10,
+      "AliasTarget": { "HostedZoneId": "Z35SXDOTRQ7X7K", "DNSName": "dualstack.shopkart-green-654321.us-east-1.elb.amazonaws.com", "EvaluateTargetHealth": true } } }
+  ]
+}

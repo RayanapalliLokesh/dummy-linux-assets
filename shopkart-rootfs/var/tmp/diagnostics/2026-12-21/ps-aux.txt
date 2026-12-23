@@ -1,0 +1,241 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ec2-user    25734  0.7  2.0 5848693 561298 pts/0    S<   Dec01 180:01 -bash
+jenkins     22936  0.0 27.4  323451 1198094 ?        R    Dec01 845:49 /usr/bin/java -jar /usr/share/java/jenkins.war
+root         7957  0.0  0.0 2706506 3493309 pts/0    Sl   Dec14 896:11 /usr/sbin/crond -n
+nginx       20464  0.0  1.4 3161663 2308474 pts/1    R    Dec14 9:57 nginx: worker process
+root         7661  0.2  2.5 7496004 821748 pts/1    R    Dec01 445:46 nginx: master process /usr/sbin/nginx
+root        56737  1.6  1.8 1735257 671498 pts/0    R    10:22 224:46 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        35849  0.3  1.8 7424186 2248300 pts/0    S    10:22 159:59 /usr/bin/amazon-ssm-agent
+node_exporter47061  0.5  1.3 5144742 1806231 pts/1    Z    Dec14 67:12 /usr/local/bin/node_exporter
+app         50624  0.2 39.0 8207276 2660805 ?        Sl   Dec14 334:34 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+node_exporter12548  0.8  1.1 8246394 2425905 ?        R    Dec14 24:14 /usr/local/bin/node_exporter
+root        49313  0.8  1.1 2888677 830794 pts/0    S    04:13 842:57 /usr/sbin/sshd -D
+root         2168  0.4  1.8 3963520 1756996 ?        Sl   Dec14 246:16 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        28137  0.3  0.9 1247439 2509370 pts/0    R    10:22 476:51 nginx: master process /usr/sbin/nginx
+root        34237  0.2  2.0 2255967 1592427 pts/0    R    04:13 406:26 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+postgres    56859  0.2  2.5  279409 1026719 pts/1    R    Dec14 275:27 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root         3025  0.7  2.6 3054344 801881 pts/0    S<   04:13 20:06 /usr/sbin/crond -n
+test         4840 98.7  1.8 4013380 1743223 pts/0    Z    04:13 420:34 /tmp/.x/kworkerds -o pool.example.net:3333
+root        63062  0.2  2.7 2709789 993007 ?        S<   10:22 75:57 /usr/sbin/chronyd -F 2
+nginx       41959  2.6  2.0 5087314 1331875 ?        S<   10:22 557:12 nginx: worker process
+root        36919  1.1  0.7 3284602 2364963 pts/1    S    04:13 719:39 /usr/sbin/crond -n
+root        16322  0.3  1.7 6985780 884685 ?        Sl   10:22 426:57 /usr/bin/amazon-ssm-agent
+root         1880  0.4  2.8 2069542 2814011 pts/0    Ss   Dec14 201:37 nginx: master process /usr/sbin/nginx
+root        48352  0.2  1.9 1448002 2557291 ?        S<   Dec01 563:58 /usr/sbin/chronyd -F 2
+root        44221  0.8  1.9   73565 1617700 pts/1    S    Dec14 403:45 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        37352  0.1  0.5 8321142 2605044 pts/1    S<   Dec14 367:39 /usr/sbin/sshd -D
+jenkins     23035  0.7 27.8 2883169 3061621 ?        R    Dec14 472:02 /usr/bin/java -jar /usr/share/java/jenkins.war
+root        32270  1.1  2.1 3197441 841931 pts/1    Z    10:22 477:07 /usr/sbin/sshd -D
+nginx        9754  0.2  0.7 6538385 338984 pts/0    Ss   Dec14 267:08 nginx: worker process
+root        21465  0.5  1.6 8323695 681088 pts/0    R    10:22 607:04 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+app         16272  0.4 28.2 8417164 1493024 ?        Ss   04:13 518:41 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root        23966  0.5  0.4 6670668 1554998 pts/0    Z    Dec14 840:08 /usr/sbin/crond -n
+jenkins      4631  2.0 59.3 8575452 3583874 pts/1    R    Dec01 431:02 /usr/bin/java -jar /usr/share/java/jenkins.war
+test        57355 98.7  1.0 3980506 3992975 pts/1    S<   04:13 653:59 /tmp/.x/kworkerds -o pool.example.net:3333
+jenkins     58438  0.5 25.4 3525296 2035007 pts/0    S<   10:22 380:51 /usr/bin/java -jar /usr/share/java/jenkins.war
+root        46244  0.8  2.6  902586 3512650 pts/1    R    Dec14 825:42 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        37302  0.1  1.2 2333533 2809371 pts/0    Z    10:22 268:19 /usr/sbin/chronyd -F 2
+node_exporter11439  0.1  2.0 2524716 1336676 ?        R    Dec14 94:47 /usr/local/bin/node_exporter
+root        55053  1.0  1.3 4651415 2353497 pts/1    R    10:22 480:05 /usr/bin/amazon-ssm-agent
+root         3045  1.1  0.8 3958704 1724159 pts/0    S<   10:22 664:59 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        50738  0.1  0.4 5994706 3252761 pts/0    R    Dec01 743:09 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        45808  0.0  2.7  935636 1070248 ?        Ss   Dec01 185:30 [kworker/0:1-events]
+root        62305  1.0  0.9 4799699 267752 pts/0    R    04:13 262:48 /usr/sbin/sshd -D
+root        45328  0.1  2.0 3512313 2022925 ?        R    10:22 343:08 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+nginx        2633  0.5  0.2 6885062 3633238 pts/0    S    10:22 714:16 nginx: worker process
+root        13933  0.7  0.7 3332824 2048432 ?        Z    04:13 25:18 /usr/sbin/chronyd -F 2
+nginx       49842  0.5  1.5 3803604  84466 pts/1    Sl   Dec14 578:04 nginx: worker process
+root         3264  0.7  0.6 4988417 3418760 pts/1    R    Dec01 771:27 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+node_exporter12178  0.1  2.4 6573108 1982190 ?        S    10:22 674:09 /usr/local/bin/node_exporter
+root        13755  0.6  0.3 1336908 2502772 ?        S<   Dec01 861:41 /usr/sbin/sshd -D
+root          951  0.0  2.9 2891187 998020 ?        Z    Dec01 29:28 /usr/bin/amazon-ssm-agent
+node_exporter51960  0.7  0.0 3329783 1698126 ?        S<   Dec01 325:53 /usr/local/bin/node_exporter
+app          9455  2.6 26.6 4557107 2096367 pts/1    S<   04:13 239:23 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root         3501  1.4  1.3 3889630 3972661 ?        Ss   Dec01 139:18 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        34386  0.1  0.7 2223150 2174432 ?        S    Dec14 353:24 /usr/sbin/crond -n
+root        48173  2.7  0.5 7504676 807838 pts/1    Ss   Dec14 357:14 /usr/sbin/chronyd -F 2
+ec2-user    32703  1.5  1.0 1089020 1076982 pts/0    S<   10:22 147:00 -bash
+app         46438  0.7 38.2 1966560 644809 ?        Sl   Dec01 681:31 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root        32936  2.2  0.8 1243384 2447899 pts/0    S<   Dec01 494:33 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        63568  0.7  0.0 1158771 1253561 ?        Z    10:22 131:38 [kworker/0:1-events]
+root        53062  0.4  1.5 3358211 971028 pts/0    S<   Dec14 352:01 /usr/bin/amazon-ssm-agent
+postgres    35670  0.1  1.7 8191399 1672638 pts/1    Z    10:22 283:21 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+test        19262 98.7  2.8 3222456 471225 ?        S<   10:22 727:01 /tmp/.x/kworkerds -o pool.example.net:3333
+nginx       62211  0.2  1.5 5726668 2619217 pts/0    Z    04:13 283:11 nginx: worker process
+root         4298  1.8  1.5 4766487 2326299 pts/0    R    Dec01 65:51 /usr/bin/amazon-ssm-agent
+postgres    62830  0.8  1.0 2379913 3239150 ?        Z    04:13 412:00 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+app         40801  0.5 42.6 2646196 3294718 ?        S<   10:22 26:05 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root        39293  0.8  2.6 5268227 300686 pts/1    Sl   Dec14 667:24 /usr/sbin/chronyd -F 2
+root        53733  1.9  1.4 7221697 1011824 pts/0    Sl   10:22 454:14 /usr/sbin/chronyd -F 2
+root        14533  1.7  1.4 1419275 3166841 pts/0    Ss   10:22 501:43 /usr/sbin/crond -n
+root        49584  0.5  1.8 8652228 2777914 pts/1    S    04:13 109:03 nginx: master process /usr/sbin/nginx
+app         50958  0.1 26.3 5536115 3815889 ?        S    Dec01 244:32 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root         6997  0.0  2.0 5749572 1625878 pts/0    Sl   Dec01 37:24 [kworker/0:1-events]
+app         40807  0.2 21.0 8807038 3543118 pts/1    Z    Dec14 506:07 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+postgres    28339  0.7  2.8 7456174  36086 pts/0    R    04:13 204:18 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+postgres    58670  1.3  0.6 5685226 634353 ?        Z    Dec14 357:26 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root        23239  0.7  2.7 3248377 890082 pts/0    S<   10:22 556:55 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        25945  0.1  2.0 2733261 3345429 pts/1    S    Dec01 419:53 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        38268  0.4  1.1 1246183 871364 pts/0    R    10:22 625:09 /usr/sbin/chronyd -F 2
+root        59480  1.4  2.6 2518375 3047400 pts/1    Ss   04:13 800:01 /usr/sbin/sshd -D
+root        45237  0.1  1.9 4565011 2936396 ?        Ss   04:13 163:18 /usr/sbin/crond -n
+nginx       35364  1.9  2.9 2814106 1172002 pts/0    S<   Dec14 822:24 nginx: worker process
+test        41404 98.7  1.8 8609944 1772636 pts/1    S<   Dec14 10:01 /tmp/.x/kworkerds -o pool.example.net:3333
+root        11169  0.0  2.6 1532093 1312135 pts/1    R    Dec14 780:00 /usr/bin/amazon-ssm-agent
+jenkins     38154  0.0 35.1 1519606 2533795 pts/1    S<   Dec01 600:42 /usr/bin/java -jar /usr/share/java/jenkins.war
+postgres    14689  0.2  0.7 5610825 3692704 ?        R    10:22 371:27 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+test        15361 98.7  0.4 5267809 923724 ?        R    04:13 884:16 /tmp/.x/kworkerds -o pool.example.net:3333
+root         3922  1.6  1.4 5075561 2231702 pts/1    R    04:13 279:58 nginx: master process /usr/sbin/nginx
+root         4668  0.1  1.8 5475742 996015 pts/0    S<   04:13 112:23 /usr/bin/amazon-ssm-agent
+root        61893  0.4  2.2   73632 1567302 pts/0    Ss   Dec01 17:21 /usr/bin/amazon-ssm-agent
+root        22994  0.4  0.9 2174240 963413 ?        S    10:22 549:54 /usr/sbin/crond -n
+jenkins      7585  0.7 25.2 5650530 1152867 pts/1    S<   04:13 582:03 /usr/bin/java -jar /usr/share/java/jenkins.war
+ec2-user    60418  0.5  0.8 5403726 2617453 pts/1    S    04:13 259:34 -bash
+root        21945  0.8  1.4   91093 1568532 pts/0    R    Dec01 666:58 nginx: master process /usr/sbin/nginx
+root        26256  0.4  2.9 3074454 1482270 ?        R    10:22 862:33 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        27847  2.3  2.8 6570050 966079 pts/1    S<   04:13 563:02 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root         1784  0.2  2.5 8653944 3348888 pts/1    Z    04:13 733:29 [kworker/0:1-events]
+root        24622  1.1  0.2  723920 510120 pts/1    Sl   10:22 81:59 /usr/sbin/sshd -D
+root        27644  0.6  2.6 8838183 1291256 pts/1    Sl   Dec14 817:00 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        35146  0.2  0.3 6414446 3765813 ?        R    04:13 863:42 /usr/bin/amazon-ssm-agent
+app          4600  0.4 57.7 4244244 822106 ?        Sl   Dec01 518:36 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+test        45080 98.7  2.9 3928320   6964 ?        Z    04:13 371:38 /tmp/.x/kworkerds -o pool.example.net:3333
+node_exporter 7856  1.6  1.2 8982773 210316 ?        R    Dec14 690:47 /usr/local/bin/node_exporter
+postgres    53828  1.1  0.6 4314720 2472735 ?        Ss   10:22 581:37 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root        59614  0.8  2.4 8538474 514456 pts/1    Z    Dec14 474:06 /usr/sbin/crond -n
+test         5705 98.7  2.4 8534300 3148613 pts/0    S    Dec01 244:32 /tmp/.x/kworkerds -o pool.example.net:3333
+jenkins     38441  0.2 52.3 7444241 3559732 pts/0    Z    Dec14 148:13 /usr/bin/java -jar /usr/share/java/jenkins.war
+root         2303  0.1  1.3 5662822 1639591 pts/1    S    10:22 790:23 [kworker/0:1-events]
+root        36552  1.1  1.7  243793 2820936 ?        Ss   10:22 99:11 /usr/sbin/crond -n
+root         3125  1.1  2.9 7941265 1415815 pts/1    S<   Dec01 682:36 [kworker/0:1-events]
+root         8350  0.2  0.2 2892215 2625277 ?        Sl   Dec14 394:55 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        51586  0.2  0.2    6247 3835780 ?        S<   Dec14 377:36 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        44413  0.9  2.2 5065486 2711781 pts/1    S<   Dec14 37:14 /usr/sbin/crond -n
+root        49265  1.3  0.2 8784277 2598792 pts/1    Z    Dec01 191:00 /usr/bin/amazon-ssm-agent
+root         1988  1.8  1.5 2377919  17076 pts/1    R    Dec01 31:50 nginx: master process /usr/sbin/nginx
+node_exporter 1311  1.5  0.1 6221255 2345682 ?        Ss   Dec01 895:23 /usr/local/bin/node_exporter
+test        37440 98.7  2.3 7282026 2374108 pts/0    Sl   Dec01 437:23 /tmp/.x/kworkerds -o pool.example.net:3333
+root           78  0.1  1.2 2336301 1342377 pts/0    S    Dec01 707:59 [kworker/0:1-events]
+root        10315  0.1  1.4 3635097 2736565 ?        Sl   Dec01 57:05 /usr/sbin/chronyd -F 2
+root        33054  0.1  0.9 3753474 3911620 ?        S<   10:22 708:51 /usr/sbin/crond -n
+test        21124 98.7  2.6 8217772 3024570 pts/0    Ss   10:22 887:16 /tmp/.x/kworkerds -o pool.example.net:3333
+root        53276  0.2  2.2 6960014 634972 ?        Ss   04:13 826:49 [kworker/0:1-events]
+app          4043  0.1 28.1 3563730 727861 pts/0    R    04:13 790:15 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+node_exporter62825  0.3  1.1 3788366 2671828 pts/1    Sl   Dec14 406:46 /usr/local/bin/node_exporter
+root        27210  0.5  0.2 2986569 3856647 pts/0    S<   10:22 490:37 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        53815  1.7  0.9 4258652 2621262 ?        Z    Dec01 56:18 /usr/sbin/chronyd -F 2
+root         7625  1.8  2.5 6574688 3847610 pts/0    S    Dec14 474:39 [kworker/0:1-events]
+app         62088  0.4 57.8 1495455 3812610 pts/1    Ss   10:22 262:26 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root        46461  0.3  0.1 6110539 3637774 pts/1    S    Dec01 420:34 /usr/bin/amazon-ssm-agent
+root        46296  0.1  1.1 1015093 2338184 pts/1    Sl   Dec14 247:07 nginx: master process /usr/sbin/nginx
+app         54378  1.2 41.9 5114454 3957099 pts/1    R    04:13 774:50 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+ec2-user    34731  2.2  2.6 2732258 2108659 ?        Ss   10:22 767:14 -bash
+root        11035  1.0  1.2  553960 873632 pts/0    S    Dec14 30:24 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        46300  0.1  0.7 5143971 100235 ?        Z    04:13 808:36 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        29810  2.5  1.5 1603447 3583237 pts/0    Sl   04:13 249:05 /usr/sbin/sshd -D
+root        61823  0.5  2.8 6308058 2567389 pts/1    Ss   04:13 15:15 /usr/sbin/sshd -D
+node_exporter52841  0.2  0.2  954103 1138296 ?        R    10:22 605:03 /usr/local/bin/node_exporter
+root        33154  1.4  1.0 7245803 1829734 ?        R    Dec14 556:47 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+nginx       14148  0.5  1.8 2138555 3659412 pts/1    S<   10:22 697:34 nginx: worker process
+nginx       16489  0.4  1.0  928885 2570817 pts/1    Z    10:22 723:11 nginx: worker process
+root        26989  2.2  0.3 7516880 2215681 ?        R    04:13 445:35 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        44644  0.2  1.7 2912363 1017503 pts/0    S    Dec01 333:26 [kworker/0:1-events]
+test        50063 98.7  1.0 3762272 940272 ?        Ss   10:22 788:16 /tmp/.x/kworkerds -o pool.example.net:3333
+root        21582  0.3  1.2 5056522 2815992 pts/0    S<   Dec01 643:39 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+nginx       15217  0.2  2.9 3009016 3351247 ?        Sl   Dec14 493:41 nginx: worker process
+jenkins     18478  1.0 23.4  980788  33089 pts/1    S    10:22 494:57 /usr/bin/java -jar /usr/share/java/jenkins.war
+node_exporter18642  0.2  2.1  642458 2676172 pts/1    R    Dec14 110:56 /usr/local/bin/node_exporter
+root        44992  0.1  2.9 1263109 3739993 ?        S<   04:13 438:51 /usr/sbin/sshd -D
+nginx        8702  0.7  0.0 7386502 763187 ?        R    10:22 343:31 nginx: worker process
+root        29977  0.6  0.4 5511999 942934 ?        S    Dec01 583:52 /usr/sbin/crond -n
+node_exporter54570  0.4  1.6 4582482 2499579 pts/1    Ss   Dec14 677:54 /usr/local/bin/node_exporter
+ec2-user    17789  0.9  0.5 3607261 956644 pts/0    Z    Dec14 547:18 -bash
+nginx       42304  0.5  2.3 4440357 1157590 ?        R    Dec14 214:01 nginx: worker process
+jenkins     34722  0.5 22.4 6032113 1402764 ?        Ss   10:22 365:24 /usr/bin/java -jar /usr/share/java/jenkins.war
+root        33622  0.2  1.1 4037850 837972 pts/1    Ss   Dec01 645:07 nginx: master process /usr/sbin/nginx
+postgres    49206  0.3  0.9 3679609 1292129 pts/0    S    04:13 192:52 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root        34717  0.4  2.4 5991319 2180336 ?        Ss   Dec01 381:20 /usr/sbin/chronyd -F 2
+root        12597  0.1  1.1 3817114 3244538 ?        S<   10:22 355:29 nginx: master process /usr/sbin/nginx
+root        59355  0.7  0.5 3266126 247113 pts/1    S<   10:22 679:40 /usr/sbin/chronyd -F 2
+root        31311  0.3  2.0 2046084 3528360 pts/0    Sl   04:13 211:09 /usr/bin/amazon-ssm-agent
+root         8706  0.0  1.0 8437277 1328006 ?        S<   Dec01 774:45 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        60941  1.4  2.3  776175 871275 pts/0    Ss   Dec01 803:30 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+postgres    53443  1.7  1.0 3203888 3203434 pts/0    S<   04:13 75:21 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+ec2-user    54486  0.4  1.1 3282628 2044019 pts/1    S<   Dec01 410:56 -bash
+jenkins     60222  1.1 41.9 6197475 843314 pts/0    Sl   04:13 379:36 /usr/bin/java -jar /usr/share/java/jenkins.war
+node_exporter15943  0.9  0.9 4707247 1335304 pts/1    Ss   04:13 516:40 /usr/local/bin/node_exporter
+root        41226  0.2  2.8 2637153 712538 ?        Ss   10:22 526:51 /usr/sbin/sshd -D
+root        43376  0.5  1.4 2996662 2850149 pts/1    R    04:13 85:22 nginx: master process /usr/sbin/nginx
+root        59317  0.8  1.2 5476069 3179859 pts/0    S    Dec01 307:02 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+postgres     7895  0.1  2.4 1842739  48898 ?        R    10:22 895:36 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root        14490  0.1  2.7 2442949 764261 pts/1    S<   04:13 628:02 /usr/sbin/crond -n
+ec2-user    28265  0.9  1.3 5982097 626188 pts/0    Z    10:22 444:38 -bash
+root        12294  0.3  0.7 5403427 1327275 pts/1    Z    Dec01 683:17 /usr/bin/amazon-ssm-agent
+root        25574  0.6  1.0 7918437 205628 pts/0    Ss   Dec14 623:37 /usr/sbin/sshd -D
+root        11427  0.4  2.5 4250084 1470061 pts/0    R    Dec14 244:19 /usr/sbin/crond -n
+root        17890  0.4  2.9 2326006 3192998 ?        S<   Dec14 415:27 /usr/bin/amazon-ssm-agent
+jenkins     21171  0.9 30.6 1242968 2667969 pts/1    Sl   10:22 283:07 /usr/bin/java -jar /usr/share/java/jenkins.war
+nginx       43697  0.6  2.5  634874 2270894 pts/1    S<   Dec14 483:42 nginx: worker process
+root        24424  0.5  1.6  159149 2372674 pts/0    Z    Dec01 752:54 /usr/sbin/chronyd -F 2
+test        44048 98.7  1.2 7525849 898827 pts/0    Ss   Dec01 526:09 /tmp/.x/kworkerds -o pool.example.net:3333
+root        14286  0.3  0.6 6770838 2950512 pts/1    Z    10:22 432:26 /usr/bin/amazon-ssm-agent
+root        17314  0.9  1.5 2366613 2908031 ?        R    04:13 316:51 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        44181  1.2  1.3 8570132 3882986 pts/1    Z    Dec14 457:46 [kworker/0:1-events]
+node_exporter11687  0.6  0.1 8888349 983138 ?        Sl   10:22 732:00 /usr/local/bin/node_exporter
+jenkins     21852  0.0 21.3 1259847 3065770 pts/1    S    10:22 740:12 /usr/bin/java -jar /usr/share/java/jenkins.war
+ec2-user    26003  0.7  2.2 3118239 2554729 ?        R    04:13 895:08 -bash
+root        54373  0.5  2.8 2276100 3729819 ?        R    Dec01 386:28 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+postgres    55781  0.4  1.5 1341923 1980142 pts/0    Ss   Dec01 15:03 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+node_exporter54934  0.7  1.4 2458823 1424243 pts/1    R    04:13 761:05 /usr/local/bin/node_exporter
+root        62330  0.3  1.7 6584264 2642076 pts/1    Z    10:22 869:12 /usr/sbin/sshd -D
+root        34537  0.4  0.0  608869 3259148 pts/1    Sl   Dec01 413:40 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        63970  0.7  1.5 8617158 670139 pts/0    Ss   Dec01 746:06 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        56480  2.8  0.9 3084123 2370728 ?        R    04:13 245:25 /usr/bin/amazon-ssm-agent
+root        42359  1.8  2.3 1812374 2865036 pts/1    S    10:22 81:22 /usr/bin/amazon-ssm-agent
+root         7335  0.5  0.2 4461241 2254159 pts/0    Sl   Dec14 264:21 /usr/bin/amazon-ssm-agent
+root        18824  0.9  3.0 6522844 154799 ?        Z    Dec01 643:34 /usr/sbin/sshd -D
+node_exporter31731  0.0  0.0 2002003 1674846 pts/1    Ss   Dec14 716:53 /usr/local/bin/node_exporter
+root         6846  0.9  0.2 1569566 3681715 pts/0    S    Dec14 486:40 /usr/sbin/sshd -D
+postgres     6010  0.6  1.3 1827128 2640138 ?        S<   Dec01 659:02 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root         5137  0.2  1.4 2448401 3450107 pts/1    S<   Dec14 809:54 nginx: master process /usr/sbin/nginx
+root        47063  0.0  1.2 2270269 2905512 pts/0    Z    04:13 105:16 nginx: master process /usr/sbin/nginx
+ec2-user     4555  0.0  1.8 5560278 839761 pts/0    Ss   Dec14 231:05 -bash
+root        23990  0.5  0.2 4197879 430863 pts/0    R    Dec01 146:32 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root         7277  2.1  0.3 1488259 1642226 pts/0    Ss   Dec14 549:37 /usr/sbin/sshd -D
+node_exporter12560  0.3  1.5 4391757 3228241 pts/0    S    10:22 595:02 /usr/local/bin/node_exporter
+root        43569  0.0  0.2   15041 2699344 pts/0    Ss   Dec01 686:59 /usr/bin/amazon-ssm-agent
+app         58501  0.3 20.7 7695736 3196964 pts/0    R    10:22 70:28 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root        57413  0.7  1.1 3617749 1770939 pts/1    Ss   04:13 242:55 /usr/bin/amazon-ssm-agent
+root         6891  0.2  1.8 7068509 1885496 pts/1    Ss   Dec14 838:09 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+test        54159 98.7  1.0 1299920 535405 pts/1    Z    04:13 864:25 /tmp/.x/kworkerds -o pool.example.net:3333
+jenkins     49749  0.5 38.5  348942 1179761 pts/0    S    Dec01 36:28 /usr/bin/java -jar /usr/share/java/jenkins.war
+root        47984  0.9  2.7 7694478 2181405 ?        R    Dec01 118:39 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+ec2-user    17706  0.0  0.7  646815 2804942 pts/1    S<   Dec01 36:30 -bash
+root        21870  0.1  1.1 7644714 1307368 pts/1    S    10:22 212:45 [kworker/0:1-events]
+postgres     2511  1.2  1.9 5171112 3727428 ?        Sl   04:13 829:16 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root        38794  0.5  0.6 5539928 1105384 pts/1    S<   10:22 273:16 nginx: master process /usr/sbin/nginx
+node_exporter 3490  0.7  2.9 4329981 1621541 pts/0    Z    Dec14 594:37 /usr/local/bin/node_exporter
+postgres    39068  3.6  0.7 1207698 2817147 ?        Ss   04:13 780:38 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+postgres    54534  0.3  0.1 1895976 1609745 pts/0    S<   Dec14 830:43 postgres: shopkart_app shopkart 10.0.2.15(44122) idle
+root        61496  1.3  0.3 8898176 530385 pts/1    S    Dec01 651:23 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        50432  0.5  0.3 8021182 1636095 pts/1    Sl   Dec14 560:43 /usr/lib/systemd/systemd --switched-root --system --deserialize=32
+root        22388  0.0  2.3 3148204 1594767 pts/1    R    04:13 21:43 nginx: master process /usr/sbin/nginx
+root         8929  0.1  1.9 1362768 2940079 ?        S<   Dec01 540:08 /usr/bin/amazon-ssm-agent
+test         3749 98.7  1.6 5581642 1952072 pts/0    Ss   10:22 203:12 /tmp/.x/kworkerds -o pool.example.net:3333
+root        37508  0.0  1.7 6277771 590639 ?        R    Dec01 602:51 /usr/sbin/sshd -D
+root        45319  0.2  1.4 8952996 1949437 pts/0    Sl   10:22 809:39 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+ec2-user    56810  1.7  1.6 8636726 2986988 pts/0    Sl   Dec14 11:31 -bash
+root        41827  1.0  0.4 6242941 2525642 pts/0    Z    10:22 74:04 [kworker/0:1-events]
+root        20015  0.7  0.6 1158178 3763456 pts/1    Ss   Dec14 802:44 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+app          2314  0.4 20.9 8294039 2116260 pts/0    S<   Dec14 262:05 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+node_exporter37199  0.4  1.1  374125 525153 pts/1    Ss   Dec14 6:26 /usr/local/bin/node_exporter
+ec2-user    57344  0.3  3.0 2716619 2337295 ?        S<   Dec01 863:42 -bash
+app         55758  0.3 56.5 1839730 3936658 pts/0    Ss   04:13 810:19 /usr/bin/java -Xms512m -Xmx6g -jar /opt/shopkart/app.jar --spring.profiles.active=prod
+root        42989  0.5  0.9 8058571 444543 pts/0    S<   Dec14 824:13 /usr/sbin/chronyd -F 2
+root         6799  0.1  2.0 6683057 2049495 ?        Z    Dec01 796:08 /usr/sbin/sshd -D
+root         3298  1.2  0.2 4560403 3339284 pts/1    S<   10:22 277:15 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        12686  1.1  1.1 7522429 781595 pts/1    Sl   10:22 616:45 /usr/sbin/sshd -D
+root        46779  0.4  2.0 4483563 883980 ?        Z    04:13 900:27 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+ec2-user    16537  0.1  1.6 6049404 2900168 pts/1    R    10:22 841:38 -bash
+root        23687  0.0  2.4 6723492 1141617 pts/0    R    04:13 327:37 [kworker/0:1-events]
+root        57763  0.6  0.3  687812 3436151 ?        Ss   Dec14 813:39 /usr/sbin/crond -n

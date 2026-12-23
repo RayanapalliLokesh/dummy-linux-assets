@@ -1,0 +1,95 @@
+# ShopKart local stack.   docker compose -f docker/docker-compose.yml up -d --build
+# Networks: edge (frontend only), backend (apps + data), observability (telemetry).
+name: shopkart
+
+x-otel-env: &otel-env
+  OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4318
+  OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: http://otel-collector:4318/v1/traces
+
+services:
+  frontend:
+    build: ../apps/frontend
+    image: shopkart/frontend:5.12.0
+    ports: ["8088:80"]
+    depends_on: [order-service, catalog-service]
+    networks: [edge, backend]
+
+  order-service:
+    build: ../apps/order-service
+    image: shopkart/order-service:2.4.1
+    environment:
+      <<: *otel-env
+      SPRING_PROFILES_ACTIVE: docker
+      CHAOS_FAIL_RATE: "0.05"
+    deploy:
+      resources: { limits: { memory: 768M, cpus: "1.0" } }
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/actuator/health"]
+      interval: 15s
+      retries: 5
+      start_period: 40s
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_started }
+    networks: [backend, observability]
+
+  catalog-service:
+    build: ../apps/catalog-service
+    image: shopkart/catalog-service:4.2.0
+    environment: { CHAOS_ERROR_RATE: "0.02" }
+    networks: [backend]
+
+  payment-service:
+    build: ../apps/payment-service
+    image: shopkart/payment-service:1.8.3
+    environment: { CHAOS_DECLINE_RATE: "0.05", CHAOS_SLOW_MS: "0" }
+    networks: [backend]
+
+  recommender:
+    build: ../apps/recommender
+    image: shopkart/recommender:1.2.0
+    networks: [backend]
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: shopkart
+      POSTGRES_USER: shopkart_app
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets: [db_password]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../../../../../opt/shopkart/db/seed-postgres.sql:/docker-entrypoint-initdb.d/01-seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shopkart_app -d shopkart"]
+      interval: 5s
+      retries: 10
+    networks: [backend]
+
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    networks: [backend]
+
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.117.0   # not 0.116.0: its image has a dynamically linked binary in a scratch image (exec ... no such file or directory)
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes: ["./observability/otel-collector.yaml:/etc/otelcol/config.yaml:ro"]
+    networks: [observability]
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.64.0
+    ports: ["16686:16686"]
+    networks: [observability]
+
+networks:
+  edge: {}
+  backend: { internal: true }
+  observability: {}
+
+volumes:
+  pgdata: {}
+
+secrets:
+  db_password:
+    file: ./secrets/db_password.txt

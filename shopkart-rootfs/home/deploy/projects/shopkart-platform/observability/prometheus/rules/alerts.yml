@@ -1,0 +1,52 @@
+groups:
+  - name: shopkart-slo
+    rules:
+      - alert: High5xxRate
+        expr: service:http_error_ratio:rate5m > 0.05
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: "{{ $labels.service }} 5xx ratio {{ $value | humanizePercentage }}"
+          runbook_url: https://runbooks.shopkart.example/High5xxRate
+      - alert: HighP99Latency
+        expr: http_server_request_duration_seconds{quantile="0.99",service="api-gateway"} > 2
+        for: 5m
+        labels: { severity: warning }
+  - name: shopkart-infra
+    rules:
+      - alert: HikariPoolPendingHigh
+        expr: hikaricp_connections_pending > 50
+        for: 1m
+        labels: { severity: critical }
+        annotations: { summary: "order-service threads waiting for DB connections" }
+      - alert: JvmHeapHigh
+        expr: jvm_memory_used_bytes{area="heap"} / (1024*1024*1024) > 0.9
+        for: 5m
+        labels: { severity: warning }
+      - alert: KubePodOOMKilled
+        expr: increase(kube_pod_container_status_restarts_total[10m]) > 0 and on (pod) kube_pod_container_status_last_terminated_reason{reason="OOMKilled"} == 1
+        labels: { severity: warning }
+      - alert: RedisDown
+        expr: redis_up == 0
+        for: 1m
+        labels: { severity: critical }
+      - alert: CircuitBreakerOpen
+        expr: resilience4j_circuitbreaker_state{state="open"} == 1
+        for: 1m
+        labels: { severity: warning }
+      - alert: DLQNotEmpty
+        expr: aws_sqs_approximate_number_of_messages_visible{queue=~".*-dlq"} > 0
+        labels: { severity: critical }
+      - alert: SQSOldestMessageAge
+        expr: aws_sqs_approximate_age_of_oldest_message_seconds > 600
+        for: 5m
+        labels: { severity: warning }
+      - alert: SSLCertExpiringSoon
+        expr: probe_ssl_earliest_cert_expiry - time() < 14 * 86400
+        for: 10m
+        labels: { severity: warning }
+        annotations: { summary: "{{ $labels.instance }} cert expires in {{ $value | humanizeDuration }}" }
+      - alert: NodeDiskWillFillIn24h
+        expr: predict_linear(node_filesystem_avail_bytes[6h], 24 * 3600) < 0
+        for: 30m
+        labels: { severity: warning }

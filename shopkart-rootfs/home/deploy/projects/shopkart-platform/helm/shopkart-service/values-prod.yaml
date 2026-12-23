@@ -1,0 +1,5 @@
+replicaCount: 3
+env:
+  SPRING_PROFILES_ACTIVE: prod
+autoscaling: { enabled: true, minReplicas: 3, maxReplicas: 30, targetCPUUtilizationPercentage: 60 }
+ingress: { enabled: true }

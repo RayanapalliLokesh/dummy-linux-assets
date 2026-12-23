@@ -1,0 +1,22 @@
+# aws cloudformation validate-template / deploy fails. 6 problems (some only show at deploy time).
+AWSTemplateFormatVersion: "2010-09-09"
+Resources:
+  Bucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: ShopKart_Invoices
+  Queue:
+    Type: AWS::SQS::Queue
+    Properties:
+      VisibilityTimeout: 50000
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Statement: [{ Effect: Allow, Principal: { Service: lambda.amazonaws.com }, Action: sts:AssumeRole }]
+      Policies:
+        - PolicyName: all
+          PolicyDocument: { Statement: [{ Effect: Allow, Action: "*", Resource: "*" }] }
+Outputs:
+  BucketArn: { Value: !GetAtt Bucket.Arnn }
+  QueueUrl: { Value: !Ref Queuee }

@@ -1,0 +1,23 @@
+Started by GitHub push by arjun-reddy
+[Pipeline] stage (Build & Unit test)
++ mvn -B -ntp verify
+[INFO] --- surefire:3.5.2:test (default-test) @ order-service ---
+[INFO] Running com.shopkart.order.OrderServiceTest
+[ERROR] Tests run: 3, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 2.31 s <<< FAILURE! -- in com.shopkart.order.OrderServiceTest
+[ERROR] com.shopkart.order.OrderServiceTest.placesOrder -- Time elapsed: 0.044 s <<< FAILURE!
+org.opentest4j.AssertionFailedError:
+expected: "PAID"
+ but was: "PENDING"
+	at com.shopkart.order.OrderServiceTest.placesOrder(OrderServiceTest.java:15)
+[ERROR] com.shopkart.order.OrderServiceTest.rejectsDuplicate -- Time elapsed: 0.012 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "String.isBlank()" because "idempotencyKey" is null
+	at com.shopkart.order.service.OrderService.place(OrderService.java:31)
+[INFO] Results:
+[ERROR] Failures:
+[ERROR]   OrderServiceTest.placesOrder:15 expected: "PAID" but was: "PENDING"
+[ERROR] Errors:
+[ERROR]   OrderServiceTest.rejectsDuplicate:22 NullPointer Cannot invoke "String.isBlank()"
+[ERROR] Tests run: 3, Failures: 1, Errors: 1, Skipped: 0
+[INFO] BUILD FAILURE
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project order-service: There are test failures.
+Finished: FAILURE

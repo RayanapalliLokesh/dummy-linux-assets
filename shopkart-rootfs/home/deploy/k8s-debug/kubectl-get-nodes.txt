@@ -1,0 +1,10 @@
+NAME                           STATUS     ROLES    AGE   VERSION
+ip-10-0-51-175.ec2.internal    Ready      <none>   38d   v1.31.3-eks-57382ba
+ip-10-0-15-105.ec2.internal    Ready      <none>   43d   v1.31.2-eks-fab022f
+ip-10-0-12-94.ec2.internal     Ready      <none>   33d   v1.31.3-eks-da9d62d
+ip-10-0-14-119.ec2.internal    Ready      <none>   25d   v1.31.2-eks-fb23e06
+ip-10-0-29-180.ec2.internal    Ready      <none>   6d   v1.31.2-eks-fde82f8
+ip-10-0-46-6.ec2.internal      NotReady   <none>   40d   v1.31.3-eks-8fcd3c8
+ip-10-0-35-143.ec2.internal    Ready      <none>   12d   v1.31.2-eks-8797f61
+ip-10-0-29-96.ec2.internal     Ready      <none>   8d   v1.31.3-eks-f4023d2
+ip-10-0-39-137.ec2.internal    Ready      <none>   5d   v1.31.3-eks-6cee141

@@ -1,0 +1,5 @@
+timezone: UTC
+admin_group: devops
+order_service_version: 2.4.1
+java_heap_max: 2g          # was 6g on a t3.large -> OOM (2026-12-20)
+db_password: "{{ vault_db_password }}"

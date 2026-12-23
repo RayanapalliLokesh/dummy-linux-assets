@@ -1,0 +1,1 @@
+*/5 * * * * root /opt/scripts/job6.sh

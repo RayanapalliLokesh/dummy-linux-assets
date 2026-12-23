@@ -1,0 +1,17 @@
+{
+  "family": "order-service",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "arn:aws:iam::123456789012:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::123456789012:role/shopkart-order-service",
+  "containerDefinitions": [{
+    "name": "order-service",
+    "image": "123456789012.dkr.ecr.us-east-1.amazonaws.com/order-service:2.4.1",
+    "portMappings": [{ "containerPort": 8080 }],
+    "secrets": [{ "name": "DB_PASSWORD", "valueFrom": "arn:aws:secretsmanager:us-east-1:123456789012:secret:prod/shopkart/db-AbCdEf:password::" }],
+    "logConfiguration": { "logDriver": "awslogs", "options": { "awslogs-group": "/ecs/order-service", "awslogs-region": "us-east-1", "awslogs-stream-prefix": "app" } },
+    "healthCheck": { "command": ["CMD-SHELL", "wget -qO- http://localhost:8080/actuator/health || exit 1"], "interval": 30, "retries": 3 }
+  }]
+}

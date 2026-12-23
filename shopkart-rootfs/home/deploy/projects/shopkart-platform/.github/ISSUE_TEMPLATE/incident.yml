@@ -1,0 +1,10 @@
+name: Incident postmortem
+description: Blameless postmortem
+labels: [incident]
+body:
+  - { type: input, id: start, attributes: { label: "Start (UTC)" } }
+  - { type: input, id: end, attributes: { label: "End (UTC)" } }
+  - { type: textarea, id: impact, attributes: { label: Customer impact (orders failed / charged without order) } }
+  - { type: textarea, id: timeline, attributes: { label: Timeline } }
+  - { type: textarea, id: root, attributes: { label: Root cause (5 whys) } }
+  - { type: textarea, id: actions, attributes: { label: Action items } }

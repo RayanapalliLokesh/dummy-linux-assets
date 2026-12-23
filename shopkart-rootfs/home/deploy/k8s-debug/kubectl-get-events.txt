@@ -1,0 +1,601 @@
+NAMESPACE   LAST SEEN   TYPE      REASON              OBJECT                                   MESSAGE
+shopkart    54m         Warning   FailedScheduling    pod/grafana-ac38d                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    32m         Warning   FailedAttachVolume  pod/prometheus-server-97f98              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    14m         Normal    Nominated           pod/recommender-708d3                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    13m         Warning   Failed              pod/payment-service-5cb1e                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    16s         Warning   Unhealthy           pod/order-service-ff5d6                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    21s         Warning   FailedAttachVolume  pod/prometheus-server-251ee              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    58s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    56s         Warning   Failed              pod/payment-service-4cb44                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    40m         Warning   BackOff             pod/cart-service-6c5bd                   Back-off restarting failed container cart-service in pod cart-service-6c5bd
+shopkart    28s         Warning   FailedMount         pod/order-service-a5a33                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-a5a33, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    21s         Normal    Scheduled           pod/order-service-05685                  Successfully assigned shopkart/order-service-05685 to ip-10-0-22-14.ec2.internal
+shopkart    4s          Warning   FailedAttachVolume  pod/prometheus-server-4fa10              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    2m          Normal    Scheduled           pod/order-service-2e0b5                  Successfully assigned shopkart/order-service-2e0b5 to ip-10-0-22-14.ec2.internal
+shopkart    55m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    2s          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    3m          Normal    Nominated           pod/recommender-641bb                    Pod should schedule on: nodeclaim/default-8x7kq
+default     18s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    44s         Normal    Scheduled           pod/order-service-55cd4                  Successfully assigned shopkart/order-service-55cd4 to ip-10-0-22-14.ec2.internal
+shopkart    5m          Warning   FailedAttachVolume  pod/prometheus-server-177fa              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    39s         Warning   BackOff             pod/cart-service-14c97                   Back-off restarting failed container cart-service in pod cart-service-14c97
+shopkart    59s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    47s         Warning   BackOff             pod/cart-service-ef322                   Back-off restarting failed container cart-service in pod cart-service-ef322
+shopkart    43m         Warning   Failed              pod/payment-service-2a7b0                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    30m         Warning   Failed              pod/payment-service-541ac                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+default     46m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    57m         Warning   Failed              pod/payment-service-3041c                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+default     10s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    45s         Warning   Unhealthy           pod/order-service-e77f6                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    57s         Warning   FailedMount         pod/order-service-6c982                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-6c982, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    8s          Warning   Unhealthy           pod/order-service-aa936                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    39s         Warning   BackOff             pod/cart-service-fc9c9                   Back-off restarting failed container cart-service in pod cart-service-fc9c9
+shopkart    35m         Normal    Nominated           pod/recommender-252b9                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    37m         Normal    Pulled              pod/order-service-405f0                  Container image already present on machine
+shopkart    43s         Normal    Scheduled           pod/order-service-5e3c3                  Successfully assigned shopkart/order-service-5e3c3 to ip-10-0-22-14.ec2.internal
+shopkart    27s         Warning   Failed              pod/payment-service-37a0c                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    14s         Warning   BackOff             pod/cart-service-da53c                   Back-off restarting failed container cart-service in pod cart-service-da53c
+shopkart    3s          Normal    Killing             pod/catalog-service-d2193                Stopping container catalog
+shopkart    27s         Normal    Pulled              pod/order-service-8f075                  Container image already present on machine
+shopkart    58s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     22m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    24m         Normal    Scheduled           pod/order-service-6a156                  Successfully assigned shopkart/order-service-6a156 to ip-10-0-22-14.ec2.internal
+shopkart    30m         Normal    Nominated           pod/recommender-f9a63                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    54s         Warning   FailedScheduling    pod/grafana-b7ac9                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    5s          Warning   FailedScheduling    pod/grafana-eda44                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    14m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    47s         Warning   Unhealthy           pod/order-service-d71a3                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    33s         Warning   FailedScheduling    pod/grafana-0ab50                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    31s         Warning   FailedScheduling    pod/grafana-bc62d                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+default     28s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    55s         Normal    Killing             pod/catalog-service-e6a28                Stopping container catalog
+shopkart    5m          Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    22s         Normal    Killing             pod/catalog-service-763ab                Stopping container catalog
+shopkart    14s         Normal    Killing             pod/catalog-service-a7e56                Stopping container catalog
+shopkart    1m          Warning   FailedAttachVolume  pod/prometheus-server-a02ec              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    43s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    40s         Normal    Pulled              pod/order-service-53ead                  Container image already present on machine
+shopkart    18m         Normal    Scheduled           pod/order-service-e3a1a                  Successfully assigned shopkart/order-service-e3a1a to ip-10-0-22-14.ec2.internal
+shopkart    58s         Normal    Scheduled           pod/order-service-cdd79                  Successfully assigned shopkart/order-service-cdd79 to ip-10-0-22-14.ec2.internal
+shopkart    25m         Warning   BackOff             pod/cart-service-8058a                   Back-off restarting failed container cart-service in pod cart-service-8058a
+shopkart    42s         Warning   BackOff             pod/cart-service-85a90                   Back-off restarting failed container cart-service in pod cart-service-85a90
+default     10s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    1m          Normal    Pulled              pod/order-service-1eb78                  Container image already present on machine
+shopkart    12m         Warning   FailedAttachVolume  pod/prometheus-server-07ca0              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    34s         Normal    Pulled              pod/order-service-1cd8e                  Container image already present on machine
+shopkart    33m         Warning   FailedMount         pod/order-service-2ba72                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-2ba72, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+default     9s          Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    33m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    45s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    6s          Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    37m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    12m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    41s         Normal    Killing             pod/catalog-service-39826                Stopping container catalog
+shopkart    1s          Normal    Pulled              pod/order-service-21f76                  Container image already present on machine
+shopkart    49m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    14m         Normal    Nominated           pod/recommender-6f98e                    Pod should schedule on: nodeclaim/default-8x7kq
+default     38m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    31m         Normal    Nominated           pod/recommender-20b14                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    48m         Warning   BackOff             pod/cart-service-9a0d0                   Back-off restarting failed container cart-service in pod cart-service-9a0d0
+default     29m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+default     32s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+default     33m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    22m         Normal    Killing             pod/catalog-service-1cdf0                Stopping container catalog
+shopkart    44s         Warning   Unhealthy           pod/order-service-9e601                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    24m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    40s         Normal    Pulled              pod/order-service-c1347                  Container image already present on machine
+shopkart    11s         Normal    Nominated           pod/recommender-3112b                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    6s          Normal    Pulled              pod/order-service-0b3b6                  Container image already present on machine
+shopkart    11s         Normal    Pulled              pod/order-service-7bcbe                  Container image already present on machine
+shopkart    29s         Normal    Nominated           pod/recommender-20cf9                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    27m         Warning   FailedAttachVolume  pod/prometheus-server-c5b12              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    22m         Warning   FailedAttachVolume  pod/prometheus-server-1d0eb              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    44m         Warning   FailedScheduling    pod/grafana-dec11                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    14s         Warning   Unhealthy           pod/order-service-ef9e4                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    41m         Normal    Killing             pod/catalog-service-d5488                Stopping container catalog
+shopkart    43m         Warning   BackOff             pod/cart-service-d2572                   Back-off restarting failed container cart-service in pod cart-service-d2572
+shopkart    16m         Warning   FailedAttachVolume  pod/prometheus-server-fbdc2              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    2s          Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+default     45m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    18s         Normal    Scheduled           pod/order-service-433cb                  Successfully assigned shopkart/order-service-433cb to ip-10-0-22-14.ec2.internal
+shopkart    32s         Normal    Killing             pod/catalog-service-6fffd                Stopping container catalog
+shopkart    6m          Warning   FailedAttachVolume  pod/prometheus-server-9de94              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    4m          Normal    Nominated           pod/recommender-ea954                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    15m         Normal    Pulled              pod/order-service-5ce63                  Container image already present on machine
+shopkart    34s         Warning   FailedMount         pod/order-service-913cb                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-913cb, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    31s         Warning   Unhealthy           pod/order-service-bfdcc                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    41m         Warning   BackOff             pod/cart-service-25e89                   Back-off restarting failed container cart-service in pod cart-service-25e89
+default     33s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    7s          Warning   Failed              pod/payment-service-443d5                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    22s         Normal    Killing             pod/catalog-service-9edab                Stopping container catalog
+shopkart    17s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     40s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    53s         Warning   FailedScheduling    pod/grafana-aee43                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    24m         Warning   BackOff             pod/cart-service-f119a                   Back-off restarting failed container cart-service in pod cart-service-f119a
+shopkart    35s         Warning   BackOff             pod/cart-service-adbb5                   Back-off restarting failed container cart-service in pod cart-service-adbb5
+shopkart    41s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    22m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    37m         Warning   Failed              pod/payment-service-da912                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    44m         Warning   Unhealthy           pod/order-service-b87d3                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    58m         Warning   FailedAttachVolume  pod/prometheus-server-a6900              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    15m         Warning   FailedAttachVolume  pod/prometheus-server-ad7c9              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    14s         Warning   FailedScheduling    pod/grafana-c8867                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    4s          Normal    Scheduled           pod/order-service-b5715                  Successfully assigned shopkart/order-service-b5715 to ip-10-0-22-14.ec2.internal
+shopkart    14s         Normal    Nominated           pod/recommender-3048f                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    10m         Warning   BackOff             pod/cart-service-d352f                   Back-off restarting failed container cart-service in pod cart-service-d352f
+shopkart    31s         Warning   FailedScheduling    pod/grafana-821e4                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    33m         Warning   FailedAttachVolume  pod/prometheus-server-beb62              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    53s         Normal    Killing             pod/catalog-service-4884e                Stopping container catalog
+shopkart    24s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    59s         Warning   FailedScheduling    pod/grafana-8a9e2                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    43m         Warning   Unhealthy           pod/order-service-888e7                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    4m          Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    26m         Warning   BackOff             pod/cart-service-11627                   Back-off restarting failed container cart-service in pod cart-service-11627
+shopkart    48m         Normal    Scheduled           pod/order-service-512ae                  Successfully assigned shopkart/order-service-512ae to ip-10-0-22-14.ec2.internal
+shopkart    22s         Warning   Failed              pod/payment-service-1e2d3                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    36m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    51s         Normal    Pulled              pod/order-service-8b881                  Container image already present on machine
+shopkart    4m          Warning   Unhealthy           pod/order-service-8335e                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    43s         Warning   FailedAttachVolume  pod/prometheus-server-5efd0              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    1m          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    38s         Warning   FailedScheduling    pod/grafana-ab268                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    44m         Warning   BackOff             pod/cart-service-9350c                   Back-off restarting failed container cart-service in pod cart-service-9350c
+shopkart    48m         Normal    Nominated           pod/recommender-791d1                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    39m         Normal    Nominated           pod/recommender-a17b3                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    10m         Warning   FailedMount         pod/order-service-41544                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-41544, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    52s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    26s         Normal    Pulled              pod/order-service-6de93                  Container image already present on machine
+shopkart    6m          Normal    Killing             pod/catalog-service-fa66e                Stopping container catalog
+shopkart    2m          Normal    Nominated           pod/recommender-dd719                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    46m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    22s         Normal    Pulled              pod/order-service-bbc43                  Container image already present on machine
+shopkart    11s         Normal    Killing             pod/catalog-service-029b7                Stopping container catalog
+shopkart    19s         Warning   FailedScheduling    pod/grafana-4968e                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    26s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    34m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    30m         Normal    Scheduled           pod/order-service-4e340                  Successfully assigned shopkart/order-service-4e340 to ip-10-0-22-14.ec2.internal
+shopkart    31s         Warning   BackOff             pod/cart-service-52ce2                   Back-off restarting failed container cart-service in pod cart-service-52ce2
+shopkart    45s         Warning   BackOff             pod/cart-service-3b955                   Back-off restarting failed container cart-service in pod cart-service-3b955
+shopkart    52m         Warning   FailedAttachVolume  pod/prometheus-server-02aae              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    24m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    33m         Normal    Killing             pod/catalog-service-1557d                Stopping container catalog
+default     6s          Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    6m          Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    32s         Warning   BackOff             pod/cart-service-64afa                   Back-off restarting failed container cart-service in pod cart-service-64afa
+shopkart    40s         Normal    Nominated           pod/recommender-eb1bd                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    32s         Warning   FailedMount         pod/order-service-ee33d                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-ee33d, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    10s         Warning   FailedMount         pod/order-service-c481a                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-c481a, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    34m         Warning   FailedScheduling    pod/grafana-505ef                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    30s         Normal    Pulled              pod/order-service-37560                  Container image already present on machine
+shopkart    9m          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     14m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    1s          Warning   Unhealthy           pod/order-service-093a3                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    1s          Warning   FailedMount         pod/order-service-a60dd                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-a60dd, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    12s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    52m         Warning   BackOff             pod/cart-service-9093f                   Back-off restarting failed container cart-service in pod cart-service-9093f
+shopkart    49s         Warning   Failed              pod/payment-service-31d46                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    55m         Normal    Killing             pod/catalog-service-370c5                Stopping container catalog
+shopkart    32s         Warning   Failed              pod/payment-service-5991c                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    2m          Warning   Unhealthy           pod/order-service-cc833                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    48m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     25m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    50m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    45m         Warning   FailedAttachVolume  pod/prometheus-server-d194a              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     55s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    29s         Warning   FailedMount         pod/order-service-1c46d                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-1c46d, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    17s         Warning   Unhealthy           pod/order-service-fed53                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+default     58m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    50s         Warning   FailedScheduling    pod/grafana-6d091                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    17s         Normal    Scheduled           pod/order-service-67a93                  Successfully assigned shopkart/order-service-67a93 to ip-10-0-22-14.ec2.internal
+shopkart    29m         Warning   Failed              pod/payment-service-54f58                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    11m         Warning   FailedMount         pod/order-service-39ce4                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-39ce4, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    3s          Warning   Failed              pod/payment-service-08cfb                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    36m         Warning   FailedMount         pod/order-service-9a92e                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-9a92e, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    20s         Warning   Failed              pod/payment-service-5a64e                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    8s          Normal    Scheduled           pod/order-service-b04d1                  Successfully assigned shopkart/order-service-b04d1 to ip-10-0-22-14.ec2.internal
+shopkart    56m         Warning   Unhealthy           pod/order-service-8c467                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    25m         Warning   Unhealthy           pod/order-service-eaaa2                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    30s         Warning   FailedAttachVolume  pod/prometheus-server-aefd4              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    25s         Warning   BackOff             pod/cart-service-d2cb7                   Back-off restarting failed container cart-service in pod cart-service-d2cb7
+shopkart    58s         Normal    Killing             pod/catalog-service-2cf06                Stopping container catalog
+shopkart    54s         Warning   FailedScheduling    pod/grafana-a9c89                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    17s         Warning   FailedScheduling    pod/grafana-c9c35                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    49s         Normal    Scheduled           pod/order-service-a60ea                  Successfully assigned shopkart/order-service-a60ea to ip-10-0-22-14.ec2.internal
+shopkart    17m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    32m         Warning   Unhealthy           pod/order-service-3b2b3                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    26m         Normal    Pulled              pod/order-service-caf7d                  Container image already present on machine
+shopkart    25s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    55m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    11m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    38m         Normal    Scheduled           pod/order-service-fab59                  Successfully assigned shopkart/order-service-fab59 to ip-10-0-22-14.ec2.internal
+shopkart    50s         Warning   BackOff             pod/cart-service-ac9d9                   Back-off restarting failed container cart-service in pod cart-service-ac9d9
+shopkart    49s         Warning   FailedMount         pod/order-service-007f0                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-007f0, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+default     41s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    32m         Warning   FailedAttachVolume  pod/prometheus-server-40241              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     45s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    3m          Warning   FailedScheduling    pod/grafana-66779                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    26s         Warning   Unhealthy           pod/order-service-d7fa8                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+default     54m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    4m          Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    1s          Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    58s         Normal    Scheduled           pod/order-service-7bcdd                  Successfully assigned shopkart/order-service-7bcdd to ip-10-0-22-14.ec2.internal
+shopkart    57s         Warning   FailedAttachVolume  pod/prometheus-server-37242              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    10m         Normal    Killing             pod/catalog-service-22e15                Stopping container catalog
+shopkart    10m         Normal    Scheduled           pod/order-service-e09c1                  Successfully assigned shopkart/order-service-e09c1 to ip-10-0-22-14.ec2.internal
+shopkart    34m         Normal    Pulled              pod/order-service-1767a                  Container image already present on machine
+shopkart    38m         Normal    Nominated           pod/recommender-59846                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    48s         Normal    Scheduled           pod/order-service-499c9                  Successfully assigned shopkart/order-service-499c9 to ip-10-0-22-14.ec2.internal
+shopkart    4m          Normal    Nominated           pod/recommender-14783                    Pod should schedule on: nodeclaim/default-8x7kq
+default     26m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    25m         Warning   FailedAttachVolume  pod/prometheus-server-f446b              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     22s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    20s         Warning   FailedMount         pod/order-service-f8aa6                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-f8aa6, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    39s         Warning   FailedAttachVolume  pod/prometheus-server-5e8eb              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    54m         Warning   Failed              pod/payment-service-d27ac                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    22s         Normal    Pulled              pod/order-service-02d56                  Container image already present on machine
+shopkart    13m         Normal    Scheduled           pod/order-service-3bfaa                  Successfully assigned shopkart/order-service-3bfaa to ip-10-0-22-14.ec2.internal
+default     20m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    15m         Warning   Failed              pod/payment-service-87b38                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    9s          Warning   Failed              pod/payment-service-6f473                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    41m         Normal    Pulled              pod/order-service-1fa10                  Container image already present on machine
+shopkart    3s          Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    19m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    15s         Warning   FailedAttachVolume  pod/prometheus-server-f0ba0              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     35m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    41m         Warning   Failed              pod/payment-service-02f86                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    51s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    47m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    20s         Warning   FailedAttachVolume  pod/prometheus-server-93719              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    20m         Normal    Killing             pod/catalog-service-c1618                Stopping container catalog
+shopkart    36s         Warning   FailedMount         pod/order-service-f07a5                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-f07a5, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+default     28m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    15m         Warning   FailedScheduling    pod/grafana-f2f69                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    7s          Warning   BackOff             pod/cart-service-3f034                   Back-off restarting failed container cart-service in pod cart-service-3f034
+shopkart    30s         Normal    Scheduled           pod/order-service-bfa5c                  Successfully assigned shopkart/order-service-bfa5c to ip-10-0-22-14.ec2.internal
+shopkart    28s         Warning   Failed              pod/payment-service-87224                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    17s         Normal    Killing             pod/catalog-service-15b0e                Stopping container catalog
+shopkart    16s         Warning   FailedScheduling    pod/grafana-027b7                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    50m         Warning   FailedAttachVolume  pod/prometheus-server-0bfc7              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     55s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    54m         Normal    Pulled              pod/order-service-53e05                  Container image already present on machine
+shopkart    35m         Warning   FailedScheduling    pod/grafana-5ffe7                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+default     24m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    40m         Warning   BackOff             pod/cart-service-72c31                   Back-off restarting failed container cart-service in pod cart-service-72c31
+shopkart    16m         Normal    Scheduled           pod/order-service-cb3c7                  Successfully assigned shopkart/order-service-cb3c7 to ip-10-0-22-14.ec2.internal
+shopkart    26m         Warning   FailedScheduling    pod/grafana-bb064                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    58m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    15m         Warning   FailedScheduling    pod/grafana-efc1c                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    50m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    46m         Normal    Scheduled           pod/order-service-bfb05                  Successfully assigned shopkart/order-service-bfb05 to ip-10-0-22-14.ec2.internal
+shopkart    42m         Warning   BackOff             pod/cart-service-a2ae5                   Back-off restarting failed container cart-service in pod cart-service-a2ae5
+shopkart    25s         Normal    Killing             pod/catalog-service-27b2c                Stopping container catalog
+shopkart    32s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    54s         Warning   FailedMount         pod/order-service-1556f                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-1556f, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+default     29m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    21m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    52m         Warning   FailedAttachVolume  pod/prometheus-server-f1328              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    52s         Warning   FailedMount         pod/order-service-daa46                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-daa46, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    59s         Warning   FailedMount         pod/order-service-c7c5d                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-c7c5d, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    3s          Normal    Killing             pod/catalog-service-ed114                Stopping container catalog
+shopkart    8s          Warning   FailedAttachVolume  pod/prometheus-server-d64f7              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    35m         Warning   Failed              pod/payment-service-5e707                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    40s         Normal    Killing             pod/catalog-service-68296                Stopping container catalog
+shopkart    38m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    35s         Normal    Scheduled           pod/order-service-d2c67                  Successfully assigned shopkart/order-service-d2c67 to ip-10-0-22-14.ec2.internal
+shopkart    26m         Warning   FailedMount         pod/order-service-3ffeb                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-3ffeb, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    24m         Warning   Failed              pod/payment-service-62ede                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    5m          Normal    Pulled              pod/order-service-1d795                  Container image already present on machine
+shopkart    32m         Warning   Unhealthy           pod/order-service-e4dab                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    30m         Warning   Failed              pod/payment-service-80c4f                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+default     35s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    48s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    55s         Normal    Pulled              pod/order-service-68083                  Container image already present on machine
+shopkart    53m         Normal    Scheduled           pod/order-service-ebb66                  Successfully assigned shopkart/order-service-ebb66 to ip-10-0-22-14.ec2.internal
+shopkart    40m         Warning   FailedAttachVolume  pod/prometheus-server-d7e10              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    17m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+default     10m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    16s         Warning   Failed              pod/payment-service-820ee                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    14s         Warning   Unhealthy           pod/order-service-a2109                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    58s         Normal    Scheduled           pod/order-service-357f8                  Successfully assigned shopkart/order-service-357f8 to ip-10-0-22-14.ec2.internal
+shopkart    59s         Normal    Nominated           pod/recommender-1184b                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    37s         Warning   FailedAttachVolume  pod/prometheus-server-599df              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     55m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    39s         Warning   FailedAttachVolume  pod/prometheus-server-d2cb8              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    27m         Normal    Scheduled           pod/order-service-ed1e4                  Successfully assigned shopkart/order-service-ed1e4 to ip-10-0-22-14.ec2.internal
+shopkart    13m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    37m         Warning   FailedScheduling    pod/grafana-ecf0c                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    49m         Warning   BackOff             pod/cart-service-bc21a                   Back-off restarting failed container cart-service in pod cart-service-bc21a
+shopkart    35s         Normal    Pulled              pod/order-service-d8ff0                  Container image already present on machine
+shopkart    15m         Normal    Pulled              pod/order-service-2a9cb                  Container image already present on machine
+default     35m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    52m         Warning   BackOff             pod/cart-service-e48ff                   Back-off restarting failed container cart-service in pod cart-service-e48ff
+shopkart    50m         Warning   FailedAttachVolume  pod/prometheus-server-612aa              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    29s         Normal    Pulled              pod/order-service-84aa5                  Container image already present on machine
+shopkart    40m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    59m         Warning   FailedMount         pod/order-service-2d63e                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-2d63e, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    44m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+default     13m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    51s         Normal    Scheduled           pod/order-service-2155f                  Successfully assigned shopkart/order-service-2155f to ip-10-0-22-14.ec2.internal
+shopkart    12s         Normal    Nominated           pod/recommender-bc38a                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    35s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    1s          Normal    Pulled              pod/order-service-73274                  Container image already present on machine
+shopkart    45m         Normal    Killing             pod/catalog-service-33a20                Stopping container catalog
+shopkart    58m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    34m         Warning   Unhealthy           pod/order-service-16b78                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    36s         Warning   FailedScheduling    pod/grafana-e8182                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    36s         Normal    Scheduled           pod/order-service-b197a                  Successfully assigned shopkart/order-service-b197a to ip-10-0-22-14.ec2.internal
+shopkart    12s         Warning   Failed              pod/payment-service-77ad0                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    57m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    28s         Warning   Unhealthy           pod/order-service-3048a                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    56s         Normal    Pulled              pod/order-service-8e94b                  Container image already present on machine
+shopkart    30m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    53s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    21m         Warning   FailedAttachVolume  pod/prometheus-server-723cf              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    49s         Normal    Killing             pod/catalog-service-07e64                Stopping container catalog
+shopkart    15m         Normal    Nominated           pod/recommender-0b3d3                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    56s         Normal    Killing             pod/catalog-service-a5536                Stopping container catalog
+shopkart    13s         Warning   FailedScheduling    pod/grafana-f3fcf                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    31m         Warning   Unhealthy           pod/order-service-5453c                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    12m         Normal    Killing             pod/catalog-service-48225                Stopping container catalog
+shopkart    54s         Normal    Killing             pod/catalog-service-7eea4                Stopping container catalog
+shopkart    50s         Warning   BackOff             pod/cart-service-ea978                   Back-off restarting failed container cart-service in pod cart-service-ea978
+shopkart    3s          Normal    Pulled              pod/order-service-61921                  Container image already present on machine
+shopkart    57s         Normal    Pulled              pod/order-service-5d87b                  Container image already present on machine
+shopkart    28m         Warning   Failed              pod/payment-service-55a4c                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    51m         Normal    Nominated           pod/recommender-cb9b6                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    19m         Warning   Unhealthy           pod/order-service-8246c                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    46m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    33s         Warning   FailedAttachVolume  pod/prometheus-server-16712              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    47m         Normal    Scheduled           pod/order-service-c5f3f                  Successfully assigned shopkart/order-service-c5f3f to ip-10-0-22-14.ec2.internal
+shopkart    2m          Warning   FailedAttachVolume  pod/prometheus-server-a6aca              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    12m         Warning   Unhealthy           pod/order-service-176df                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    9m          Warning   Failed              pod/payment-service-2810a                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    8m          Normal    Pulled              pod/order-service-8dbbf                  Container image already present on machine
+default     41m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    58m         Warning   Failed              pod/payment-service-d73a3                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    35m         Warning   Failed              pod/payment-service-e524f                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    38m         Warning   FailedAttachVolume  pod/prometheus-server-1ad17              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    16s         Warning   FailedScheduling    pod/grafana-a1250                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    23m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     1s          Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    2s          Warning   FailedMount         pod/order-service-7da01                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-7da01, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+default     29s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    31s         Warning   BackOff             pod/cart-service-2d490                   Back-off restarting failed container cart-service in pod cart-service-2d490
+shopkart    21s         Warning   FailedAttachVolume  pod/prometheus-server-7ba9c              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    23m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    37s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    22m         Normal    Scheduled           pod/order-service-95c3e                  Successfully assigned shopkart/order-service-95c3e to ip-10-0-22-14.ec2.internal
+shopkart    19m         Warning   FailedScheduling    pod/grafana-256cb                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    53s         Normal    Nominated           pod/recommender-80e5a                    Pod should schedule on: nodeclaim/default-8x7kq
+default     47m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    4s          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    31s         Warning   Unhealthy           pod/order-service-e131e                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    52m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    27m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    59m         Warning   Unhealthy           pod/order-service-8b6b5                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    58s         Normal    Killing             pod/catalog-service-c28d1                Stopping container catalog
+default     44s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    26s         Normal    Nominated           pod/recommender-c69dc                    Pod should schedule on: nodeclaim/default-8x7kq
+default     14s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    38m         Warning   Unhealthy           pod/order-service-391f7                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    28s         Warning   FailedScheduling    pod/grafana-e234d                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    31s         Warning   FailedScheduling    pod/grafana-56afa                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    11s         Warning   Failed              pod/payment-service-9597d                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    2s          Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    13m         Warning   FailedAttachVolume  pod/prometheus-server-a3646              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    50s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    15m         Normal    Scheduled           pod/order-service-66ebc                  Successfully assigned shopkart/order-service-66ebc to ip-10-0-22-14.ec2.internal
+default     31s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    44m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    43m         Warning   FailedScheduling    pod/grafana-b0c97                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    43m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    42s         Warning   BackOff             pod/cart-service-bed65                   Back-off restarting failed container cart-service in pod cart-service-bed65
+shopkart    2m          Normal    Scheduled           pod/order-service-2e65e                  Successfully assigned shopkart/order-service-2e65e to ip-10-0-22-14.ec2.internal
+shopkart    14m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    42m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    15m         Warning   FailedMount         pod/order-service-266fe                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-266fe, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    54s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    40s         Warning   FailedAttachVolume  pod/prometheus-server-ab8d6              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    25m         Normal    Pulled              pod/order-service-2c0cc                  Container image already present on machine
+shopkart    43s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    23m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    1m          Warning   Unhealthy           pod/order-service-914ab                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    17m         Normal    Killing             pod/catalog-service-8dd74                Stopping container catalog
+shopkart    41m         Normal    Nominated           pod/recommender-46983                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    10m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    30m         Warning   FailedScheduling    pod/grafana-92c04                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    18m         Warning   FailedScheduling    pod/grafana-f8d5a                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    51m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    16s         Warning   FailedMount         pod/order-service-fe4e9                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-fe4e9, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    31m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    11s         Warning   BackOff             pod/cart-service-45cf5                   Back-off restarting failed container cart-service in pod cart-service-45cf5
+shopkart    16s         Warning   FailedMount         pod/order-service-f1043                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-f1043, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    57m         Normal    Pulled              pod/order-service-225a2                  Container image already present on machine
+shopkart    7s          Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    17m         Warning   FailedScheduling    pod/grafana-a1dd2                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    13s         Warning   Unhealthy           pod/order-service-a8017                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    35m         Warning   FailedScheduling    pod/grafana-d18f1                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+default     26m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    41m         Normal    Pulled              pod/order-service-573ab                  Container image already present on machine
+shopkart    39m         Warning   FailedMount         pod/order-service-50c22                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-50c22, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    8m          Warning   FailedMount         pod/order-service-51e73                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-51e73, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    26m         Warning   FailedAttachVolume  pod/prometheus-server-a0ab2              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    31m         Warning   BackOff             pod/cart-service-d1c8d                   Back-off restarting failed container cart-service in pod cart-service-d1c8d
+shopkart    34m         Warning   FailedMount         pod/order-service-da29a                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-da29a, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    15m         Warning   Unhealthy           pod/order-service-c7df2                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    28m         Normal    Nominated           pod/recommender-efd9c                    Pod should schedule on: nodeclaim/default-8x7kq
+default     32s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    50m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    50m         Normal    Killing             pod/catalog-service-aef0d                Stopping container catalog
+shopkart    8m          Warning   FailedScheduling    pod/grafana-f96f4                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    15m         Warning   FailedMount         pod/order-service-9c736                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-9c736, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    13s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    14s         Normal    Nominated           pod/recommender-786c1                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    56m         Normal    Pulled              pod/order-service-1c610                  Container image already present on machine
+default     18m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    52m         Normal    Killing             pod/catalog-service-473c8                Stopping container catalog
+default     26s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    11m         Warning   FailedAttachVolume  pod/prometheus-server-c1fd4              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    31m         Warning   FailedScheduling    pod/grafana-eac74                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    34m         Normal    Killing             pod/catalog-service-d7ae0                Stopping container catalog
+shopkart    52m         Warning   Unhealthy           pod/order-service-37aad                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    35s         Warning   FailedMount         pod/order-service-63cac                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-63cac, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    57s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     11s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    21m         Warning   FailedMount         pod/order-service-03294                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-03294, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    36s         Warning   FailedAttachVolume  pod/prometheus-server-a3177              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    8m          Warning   Unhealthy           pod/order-service-b0547                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    59s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    48m         Normal    Scheduled           pod/order-service-69d1f                  Successfully assigned shopkart/order-service-69d1f to ip-10-0-22-14.ec2.internal
+default     28m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+default     23m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+default     5s          Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    7s          Normal    Scheduled           pod/order-service-5b1ee                  Successfully assigned shopkart/order-service-5b1ee to ip-10-0-22-14.ec2.internal
+shopkart    12s         Warning   Unhealthy           pod/order-service-9248c                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    28s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    26s         Normal    Pulled              pod/order-service-8d9cb                  Container image already present on machine
+shopkart    6s          Normal    Pulled              pod/order-service-0012f                  Container image already present on machine
+shopkart    53m         Warning   Failed              pod/payment-service-be839                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    11s         Warning   FailedAttachVolume  pod/prometheus-server-ccd85              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    4s          Normal    Killing             pod/catalog-service-6687b                Stopping container catalog
+default     43m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    56s         Normal    Scheduled           pod/order-service-e44d4                  Successfully assigned shopkart/order-service-e44d4 to ip-10-0-22-14.ec2.internal
+shopkart    58m         Warning   Unhealthy           pod/order-service-a87ef                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    43m         Warning   Failed              pod/payment-service-8a0ad                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+default     30m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    9s          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    18s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    14s         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    15s         Normal    Pulled              pod/order-service-873f9                  Container image already present on machine
+shopkart    25m         Warning   BackOff             pod/cart-service-ca894                   Back-off restarting failed container cart-service in pod cart-service-ca894
+shopkart    24m         Warning   Failed              pod/payment-service-adc0b                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    28s         Normal    Pulled              pod/order-service-8582c                  Container image already present on machine
+shopkart    33m         Normal    Scheduled           pod/order-service-884db                  Successfully assigned shopkart/order-service-884db to ip-10-0-22-14.ec2.internal
+shopkart    58s         Warning   Unhealthy           pod/order-service-61664                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    6m          Normal    Nominated           pod/recommender-c1cd6                    Pod should schedule on: nodeclaim/default-8x7kq
+default     24s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    43s         Warning   FailedScheduling    pod/grafana-0d07f                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    51m         Normal    Scheduled           pod/order-service-f358d                  Successfully assigned shopkart/order-service-f358d to ip-10-0-22-14.ec2.internal
+shopkart    9m          Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    26m         Warning   Unhealthy           pod/order-service-7d15d                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+default     44m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    51m         Normal    Pulled              pod/order-service-ecf0a                  Container image already present on machine
+shopkart    24s         Warning   FailedMount         pod/order-service-5e0a9                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-5e0a9, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+default     16m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    56s         Normal    Pulled              pod/order-service-9a4f4                  Container image already present on machine
+shopkart    1m          Warning   FailedMount         pod/order-service-76b81                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-76b81, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    40s         Warning   Unhealthy           pod/order-service-31f0c                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    2m          Warning   Unhealthy           pod/order-service-2a4b6                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    42s         Warning   BackOff             pod/cart-service-780d0                   Back-off restarting failed container cart-service in pod cart-service-780d0
+default     49m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    46s         Warning   Failed              pod/payment-service-6226b                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+default     57m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    54s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    14m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    31m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    3s          Warning   Unhealthy           pod/order-service-4e067                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    17m         Warning   Failed              pod/payment-service-9dc42                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    24s         Warning   Failed              pod/payment-service-d6f61                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    47s         Warning   FailedMount         pod/order-service-f11c2                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-f11c2, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    36s         Warning   Failed              pod/payment-service-d8383                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    50s         Normal    Pulled              pod/order-service-201c7                  Container image already present on machine
+shopkart    59m         Warning   FailedAttachVolume  pod/prometheus-server-2f857              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    2m          Normal    Scheduled           pod/order-service-29ced                  Successfully assigned shopkart/order-service-29ced to ip-10-0-22-14.ec2.internal
+shopkart    32m         Warning   FailedScheduling    pod/grafana-b16f3                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    42m         Warning   Unhealthy           pod/order-service-70693                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    57s         Normal    Pulled              pod/order-service-01ce2                  Container image already present on machine
+shopkart    35s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    45m         Normal    Killing             pod/catalog-service-7165f                Stopping container catalog
+shopkart    48s         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    53m         Normal    Killing             pod/catalog-service-24694                Stopping container catalog
+shopkart    5m          Warning   Unhealthy           pod/order-service-7d9ea                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    13m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    13s         Normal    Killing             pod/catalog-service-6b55a                Stopping container catalog
+shopkart    24m         Warning   BackOff             pod/cart-service-66cce                   Back-off restarting failed container cart-service in pod cart-service-66cce
+default     4m          Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    23s         Normal    Nominated           pod/recommender-e64ca                    Pod should schedule on: nodeclaim/default-8x7kq
+default     25s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    32s         Warning   FailedAttachVolume  pod/prometheus-server-d4408              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    39s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    1m          Warning   BackOff             pod/cart-service-c10ac                   Back-off restarting failed container cart-service in pod cart-service-c10ac
+shopkart    52m         Warning   FailedScheduling    pod/grafana-1ae9e                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    51s         Warning   BackOff             pod/cart-service-0eaa3                   Back-off restarting failed container cart-service in pod cart-service-0eaa3
+shopkart    11m         Normal    Scheduled           pod/order-service-26679                  Successfully assigned shopkart/order-service-26679 to ip-10-0-22-14.ec2.internal
+shopkart    30m         Normal    Scheduled           pod/order-service-43971                  Successfully assigned shopkart/order-service-43971 to ip-10-0-22-14.ec2.internal
+shopkart    18m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    13m         Warning   Unhealthy           pod/order-service-04e13                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    33s         Warning   Failed              pod/payment-service-713fa                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    45s         Warning   FailedMount         pod/order-service-afdd9                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-afdd9, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    32m         Warning   BackOff             pod/cart-service-c14be                   Back-off restarting failed container cart-service in pod cart-service-c14be
+shopkart    14s         Warning   FailedMount         pod/order-service-6907d                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-6907d, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    13m         Warning   Failed              pod/payment-service-4d5fb                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    50s         Warning   FailedAttachVolume  pod/prometheus-server-39815              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    36m         Warning   FailedMount         pod/order-service-710f0                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-710f0, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    26m         Warning   BackOff             pod/cart-service-4c0ac                   Back-off restarting failed container cart-service in pod cart-service-4c0ac
+default     50m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    41s         Normal    Pulled              pod/order-service-fe670                  Container image already present on machine
+default     48s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    47s         Normal    Scheduled           pod/order-service-a6b24                  Successfully assigned shopkart/order-service-a6b24 to ip-10-0-22-14.ec2.internal
+shopkart    51s         Warning   Failed              pod/payment-service-969b4                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    49m         Warning   FailedScheduling    pod/grafana-ade6a                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    1s          Warning   FailedScheduling    pod/grafana-91626                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+default     30m         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    50m         Warning   BackOff             pod/cart-service-4c62e                   Back-off restarting failed container cart-service in pod cart-service-4c62e
+shopkart    48s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    39m         Normal    Scheduled           pod/order-service-7b560                  Successfully assigned shopkart/order-service-7b560 to ip-10-0-22-14.ec2.internal
+shopkart    32m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    33m         Normal    Scheduled           pod/order-service-00a54                  Successfully assigned shopkart/order-service-00a54 to ip-10-0-22-14.ec2.internal
+shopkart    37m         Warning   FailedMount         pod/order-service-ae626                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-ae626, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    13s         Warning   FailedScheduling    pod/grafana-04633                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    3m          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     2m          Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    14m         Warning   BackOff             pod/cart-service-7d5ef                   Back-off restarting failed container cart-service in pod cart-service-7d5ef
+shopkart    20s         Warning   Unhealthy           pod/order-service-25706                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    5m          Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+default     34s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    56m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    58m         Normal    Nominated           pod/recommender-a7301                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    14m         Warning   FailedScheduling    pod/grafana-590e8                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    6s          Warning   FailedMount         pod/order-service-1eb12                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-1eb12, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    21s         Warning   Failed              pod/payment-service-6b0b4                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+shopkart    5m          Normal    Nominated           pod/recommender-89e73                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    14m         Warning   Unhealthy           pod/order-service-f19ee                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    48s         Normal    Killing             pod/catalog-service-acc61                Stopping container catalog
+shopkart    9m          Warning   FailedAttachVolume  pod/prometheus-server-06722              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     42s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+default     50s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    39m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    38s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    9s          Warning   Failed              pod/payment-service-a1cad                Failed to pull image "123456789012.dkr.ecr.us-east-1.amazonaws.com/payment-service:v1.9.0": not found
+default     52s         Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    40m         Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+shopkart    47s         Warning   FailedAttachVolume  pod/prometheus-server-46f58              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+shopkart    5s          Normal    Killing             pod/catalog-service-2bbd9                Stopping container catalog
+shopkart    3s          Warning   FailedScheduling    pod/grafana-5902e                        0/9 nodes are available: 9 node(s) didn't match pod anti-affinity rules, 3 Insufficient memory. preemption: 0/9 nodes are available
+shopkart    2s          Warning   FailedMount         pod/order-service-4dbaf                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-4dbaf, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    26m         Warning   FailedMount         pod/order-service-a0b81                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-a0b81, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    17m         Warning   FailedMount         pod/order-service-6815e                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-6815e, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    9s          Normal    Nominated           pod/recommender-532f9                    Pod should schedule on: nodeclaim/default-8x7kq
+shopkart    39m         Warning   Unhealthy           pod/order-service-b17d7                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+shopkart    43m         Warning   FailedMount         pod/order-service-3f072                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-3f072, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    33m         Warning   FailedMount         pod/order-service-35dd0                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-35dd0, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    38s         Normal    Killing             pod/catalog-service-0aa14                Stopping container catalog
+shopkart    56m         Normal    Killing             pod/catalog-service-2227f                Stopping container catalog
+shopkart    43m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    49m         Warning   FailedDeployModel   ingress/shopkart                         Failed deploy model due to AccessDenied: User is not authorized to perform: elasticloadbalancing:AddTags
+shopkart    24s         Warning   FailedAttachVolume  pod/prometheus-server-06c90              AttachVolume.Attach failed for volume "pvc-1a2b" : rpc error: code = Internal desc = Could not attach volume: volume is in us-east-1a but instance is in us-east-1b
+default     33s         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    45m         Warning   FailedMount         pod/order-service-3c54b                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-3c54b, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    38m         Warning   BackOff             pod/cart-service-e9ca2                   Back-off restarting failed container cart-service in pod cart-service-e9ca2
+shopkart    57s         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    5s          Warning   FailedGetResourceMetric horizontalpodautoscaler/catalog-service  failed to get cpu utilization: missing request for cpu in container catalog
+default     12m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    19m         Warning   FailedMount         pod/order-service-8b4d3                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-8b4d3, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue
+shopkart    29m         Normal    SuccessfulRescale   horizontalpodautoscaler/order-service    New size: 6; reason: cpu resource utilization (percentage of request) above target
+shopkart    39s         Warning   BackOff             pod/cart-service-b89fd                   Back-off restarting failed container cart-service in pod cart-service-b89fd
+shopkart    2m          Normal    Pulled              pod/order-service-427fe                  Container image already present on machine
+default     9s          Warning   OOMKilling          node/ip-10-0-31-77.ec2.internal          Memory cgroup out of memory: Killed process 31337 (gunicorn)
+shopkart    52s         Warning   BackOff             pod/cart-service-be697                   Back-off restarting failed container cart-service in pod cart-service-be697
+shopkart    52s         Warning   Unhealthy           pod/order-service-4e5aa                  Readiness probe failed: Get "http://10.0.22.14:8080/actuator/health/readiness": context deadline exceeded
+default     31m         Normal    Launched            nodeclaim/default-8x7kq                  Status condition transitioned, Type: Launched, Status: True
+shopkart    56m         Warning   FailedMount         pod/order-service-65f6d                  MountVolume.SetUp failed for volume "secrets-store" : rpc error: code = Unknown desc = failed to mount secrets store objects for pod shopkart/order-service-65f6d, err: AccessDeniedException: User is not authorized to perform: secretsmanager:GetSecretValue

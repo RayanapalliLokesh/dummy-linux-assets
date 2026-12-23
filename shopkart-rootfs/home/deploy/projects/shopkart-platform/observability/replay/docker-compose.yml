@@ -1,0 +1,50 @@
+# Load the generated 2026-12-14 telemetry into a local stack and investigate it like on-call.
+#   cd observability/replay && docker compose up -d
+#   python ../tools/replay_traces.py            # sends 127k spans to the collector -> Jaeger
+#   Grafana http://localhost:3000 (admin/admin)  time range: 2026-12-14 00:00 -> 2026-12-15 00:00 UTC
+#   Jaeger  http://localhost:16686  (set lookback to custom range: 2026-12-14)
+# ROOTFS defaults to the shopkart-rootfs dir (6 levels up). Override: ROOTFS=/abs/path docker compose up -d
+name: shopkart-replay
+services:
+  prom-backfill:            # one-shot: converts the OpenMetrics file into TSDB blocks
+    image: prom/prometheus:v3.1.0
+    entrypoint: ["sh", "-c", "promtool tsdb create-blocks-from openmetrics /backfill/shopkart-2026-12-14.om /prometheus && touch /prometheus/.backfilled"]
+    volumes:
+      - ${ROOTFS:-../../../../../..}/var/lib/prometheus/backfill:/backfill:ro
+      - promdata:/prometheus
+  prometheus:
+    image: prom/prometheus:v3.1.0
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.path=/prometheus", "--storage.tsdb.retention.time=10y", "--web.enable-remote-write-receiver"]
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ../prometheus/rules:/etc/prometheus/rules:ro
+      - promdata:/prometheus
+    ports: ["9090:9090"]
+    depends_on: { prom-backfill: { condition: service_completed_successfully } }
+  jaeger:
+    user: "0:0"               # the jaegerdata volume is created root-owned; as uid 10001 Badger cannot mkdir /badger/key
+    image: jaegertracing/all-in-one:1.64.0
+    environment: { COLLECTOR_OTLP_ENABLED: "true", SPAN_STORAGE_TYPE: badger, BADGER_EPHEMERAL: "false", BADGER_DIRECTORY_VALUE: /badger/data, BADGER_DIRECTORY_KEY: /badger/key, BADGER_SPAN_STORE_TTL: 87600h }
+    volumes: [jaegerdata:/badger]
+    ports: ["16686:16686"]
+  loki:
+    image: grafana/loki:3.3.2
+    command: ["-config.file=/etc/loki/loki.yaml"]
+    volumes: [./loki.yaml:/etc/loki/loki.yaml:ro]
+    ports: ["3100:3100"]
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:0.117.0   # not 0.116.0: its image has a dynamically linked binary in a scratch image (exec ... no such file or directory)
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes:
+      - ./otel-collector.yaml:/etc/otelcol/config.yaml:ro
+      - ${ROOTFS:-../../../../../..}/var/log/otel/logs:/data/logs:ro
+    ports: ["4317:4317", "4318:4318"]
+    depends_on: [jaeger, loki]
+  grafana:
+    image: grafana/grafana:11.4.0
+    environment: { GF_AUTH_ANONYMOUS_ENABLED: "true", GF_AUTH_ANONYMOUS_ORG_ROLE: Admin }
+    volumes:
+      - ../grafana/provisioning:/etc/grafana/provisioning:ro
+      - ../grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["3000:3000"]
+volumes: { promdata: {}, jaegerdata: {} }

@@ -1,0 +1,20 @@
+> Task :compileJava FAILED
+/home/jenkins/workspace/order-service/src/main/java/com/shopkart/order/web/OrderController.java:23: error: cannot find symbol
+        Order o = service.placeOrder((String) body.get("userId"));
+                         ^
+  symbol:   method placeOrder(String)
+  location: variable service of type OrderService
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 14s
+1 actionable task: 1 executed

@@ -1,0 +1,85 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Order events - SNS fan-out to SQS (with DLQ), EventBridge rule, DynamoDB, ElastiCache Redis
+Resources:
+  OrderEvents:
+    Type: AWS::SNS::Topic
+    Properties: { TopicName: order-events }
+  NotificationDLQ:
+    Type: AWS::SQS::Queue
+    Properties: { QueueName: notification-dlq, MessageRetentionPeriod: 1209600 }
+  NotificationQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: notification-queue
+      VisibilityTimeout: 30
+      RedrivePolicy: { deadLetterTargetArn: !GetAtt NotificationDLQ.Arn, maxReceiveCount: 3 }
+  NotificationSub:
+    Type: AWS::SNS::Subscription
+    Properties: { TopicArn: !Ref OrderEvents, Protocol: sqs, Endpoint: !GetAtt NotificationQueue.Arn, RawMessageDelivery: true }
+  QueuePolicy:
+    Type: AWS::SQS::QueuePolicy
+    Properties:
+      Queues: [!Ref NotificationQueue]
+      PolicyDocument:
+        Statement:
+          - Effect: Allow
+            Principal: { Service: sns.amazonaws.com }
+            Action: sqs:SendMessage
+            Resource: !GetAtt NotificationQueue.Arn
+            Condition: { ArnEquals: { aws:SourceArn: !Ref OrderEvents } }
+  DlqAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: notification-dlq-not-empty
+      Namespace: AWS/SQS
+      MetricName: ApproximateNumberOfMessagesVisible
+      Dimensions: [{ Name: QueueName, Value: notification-dlq }]
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      AlarmActions: [!Ref OrderEvents]
+  HighValueOrderRule:
+    Type: AWS::Events::Rule
+    Properties:
+      Name: high-value-orders
+      EventBusName: default
+      EventPattern:
+        source: [shopkart.orders]
+        detail-type: [OrderPlaced]
+        detail: { amountCents: [{ numeric: [">=", 100000] }] }
+      Targets: [{ Arn: !Ref OrderEvents, Id: sns }]
+  OrdersTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: shopkart-orders
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - { AttributeName: pk, AttributeType: S }
+        - { AttributeName: sk, AttributeType: S }
+        - { AttributeName: gsi1pk, AttributeType: S }
+      KeySchema: [{ AttributeName: pk, KeyType: HASH }, { AttributeName: sk, KeyType: RANGE }]
+      GlobalSecondaryIndexes:
+        - IndexName: gsi1
+          KeySchema: [{ AttributeName: gsi1pk, KeyType: HASH }, { AttributeName: sk, KeyType: RANGE }]
+          Projection: { ProjectionType: ALL }
+      PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
+  RedisSubnets:
+    Type: AWS::ElastiCache::SubnetGroup
+    Properties: { Description: redis, SubnetIds: [subnet-0aaa1111bbbb2222a, subnet-0aaa1111bbbb2222b] }
+  Redis:
+    Type: AWS::ElastiCache::ReplicationGroup
+    Properties:
+      ReplicationGroupDescription: shopkart cache
+      Engine: redis
+      CacheNodeType: cache.t4g.small
+      NumCacheClusters: 2
+      AutomaticFailoverEnabled: true
+      MultiAZEnabled: true
+      TransitEncryptionEnabled: true
+      AtRestEncryptionEnabled: true
+      CacheSubnetGroupName: !Ref RedisSubnets
+Outputs:
+  TopicArn: { Value: !Ref OrderEvents }
+  QueueUrl: { Value: !Ref NotificationQueue }

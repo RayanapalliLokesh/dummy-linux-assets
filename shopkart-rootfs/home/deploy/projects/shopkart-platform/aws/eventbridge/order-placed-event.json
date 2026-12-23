@@ -1,0 +1,6 @@
+[{
+  "Source": "shopkart.orders",
+  "DetailType": "OrderPlaced",
+  "Detail": "{\"orderId\":\"ORD-9816798\",\"userId\":\"user00781\",\"amountCents\":152312,\"currency\":\"USD\"}",
+  "EventBusName": "default"
+}]

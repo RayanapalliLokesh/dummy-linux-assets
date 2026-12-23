@@ -1,0 +1,21 @@
+nameOverride: ""
+image:
+  repository: 123456789012.dkr.ecr.us-east-1.amazonaws.com/order-service
+  tag: ""                 # defaults to .Chart.AppVersion
+  pullPolicy: IfNotPresent
+replicaCount: 2
+containerPort: 8080
+probes:
+  liveness: /actuator/health/liveness
+  readiness: /actuator/health/readiness
+env: {}
+resources:
+  requests: { cpu: 250m, memory: 512Mi }
+  limits: { memory: 1Gi }
+autoscaling: { enabled: true, minReplicas: 2, maxReplicas: 10, targetCPUUtilizationPercentage: 65 }
+service: { port: 8080 }
+ingress:
+  enabled: false
+  host: api.shop.example.com
+  path: /api/v1/orders
+serviceAccount: { create: true, name: "" }

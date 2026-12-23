@@ -1,0 +1,7 @@
+provider: { name: aws }
+domainFilters: [shop.example.com]
+policy: upsert-only
+registry: txt
+txtOwnerId: shopkart-prod
+sources: [ingress, service]
+serviceAccount: { name: external-dns }

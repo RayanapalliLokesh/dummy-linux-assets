@@ -1,0 +1,14 @@
+# This Dockerfile "works" but has at least 12 problems (security, size, caching, correctness).
+# Rewrite it as a small multi-stage, non-root image. Answers: answers/broken-files.md
+FROM ubuntu:latest
+MAINTAINER devops@shopkart.example
+RUN apt-get update
+RUN apt-get install -y openjdk-21-jdk maven curl vim git
+ADD . /app
+WORKDIR /app
+ENV DB_PASSWORD=ChangeMe_prod_123
+ENV AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+RUN mvn package
+RUN chmod -R 777 /app
+EXPOSE 8080 22
+CMD java -jar target/app.jar

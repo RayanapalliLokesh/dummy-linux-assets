@@ -1,0 +1,27 @@
+version: 0.2
+env:
+  variables: { ECR_REPO: order-service, AWS_DEFAULT_REGION: us-east-1 }
+  parameter-store: { SONAR_TOKEN: /shopkart/ci/sonar-token }
+phases:
+  install:
+    runtime-versions: { java: corretto21 }
+  pre_build:
+    commands:
+      - ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
+      - REGISTRY=$ACCOUNT.dkr.ecr.$AWS_DEFAULT_REGION.amazonaws.com
+      - aws ecr get-login-password | docker login --username AWS --password-stdin $REGISTRY
+      - TAG=$(echo $CODEBUILD_RESOLVED_SOURCE_VERSION | cut -c1-8)
+  build:
+    commands:
+      - cd apps/order-service && mvn -B verify
+      - docker build -t $REGISTRY/$ECR_REPO:$TAG .
+  post_build:
+    commands:
+      - docker push $REGISTRY/$ECR_REPO:$TAG
+      - printf '[{"name":"order-service","imageUri":"%s"}]' $REGISTRY/$ECR_REPO:$TAG > $CODEBUILD_SRC_DIR/imagedefinitions.json
+reports:
+  junit: { files: ["apps/order-service/target/surefire-reports/*.xml"], file-format: JUNITXML }
+artifacts:
+  files: [imagedefinitions.json]
+cache:
+  paths: ["/root/.m2/**/*"]

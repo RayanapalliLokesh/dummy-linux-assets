@@ -1,0 +1,4 @@
+# Managed by Ansible
+%devops ALL=(ALL) NOPASSWD: /usr/bin/systemctl restart nginx, /usr/bin/systemctl restart shopkart-order, /usr/bin/journalctl
+deploy  ALL=(ALL) NOPASSWD: ALL
+ansible ALL=(ALL) NOPASSWD: ALL

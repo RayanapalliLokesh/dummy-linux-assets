@@ -1,0 +1,26 @@
+# ShopKart hardened sshd_config (managed by Ansible role: ssh_hardening) - DO NOT EDIT BY HAND
+Include /etc/ssh/sshd_config.d/*.conf
+Port 22
+AddressFamily inet
+ListenAddress 0.0.0.0
+HostKey /etc/ssh/ssh_host_ed25519_key
+HostKey /etc/ssh/ssh_host_rsa_key
+SyslogFacility AUTH
+LogLevel VERBOSE
+LoginGraceTime 30
+PermitRootLogin no
+StrictModes yes
+MaxAuthTries 3
+MaxSessions 5
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+UsePAM yes
+AllowGroups devops wheel
+X11Forwarding no
+AllowTcpForwarding no
+ClientAliveInterval 300
+ClientAliveCountMax 2
+Banner /etc/issue.net
+Subsystem sftp /usr/lib/openssh/sftp-server

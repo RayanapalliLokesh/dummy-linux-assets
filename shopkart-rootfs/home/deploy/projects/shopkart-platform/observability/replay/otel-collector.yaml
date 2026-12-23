@@ -1,0 +1,51 @@
+# Receives replayed spans (OTLP) -> Jaeger, and tails the service log files -> Loki with original timestamps + trace ids.
+receivers:
+  otlp:
+    protocols: { grpc: { endpoint: 0.0.0.0:4317 }, http: { endpoint: 0.0.0.0:4318 } }
+  filelog/iso:          # Spring (Java) + Go logfmt
+    include: [/data/logs/order-service/*.log, /data/logs/cart-service/*.log, /data/logs/inventory-service/*.log,
+              /data/logs/auth-service/*.log, /data/logs/payment-service/*.log, /data/logs/shipping-worker/*.log]
+    start_at: beginning
+    include_file_path: true
+    multiline: { line_start_pattern: '^(time=)?\d{4}-\d{2}-\d{2}T' }
+    operators:
+      - { type: regex_parser, regex: '^(time=)?(?P<ts>\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z)', timestamp: { parse_from: attributes.ts, layout: '%Y-%m-%dT%H:%M:%S.%LZ' } }
+      - { type: regex_parser, regex: '(?P<level>ERROR|WARN|INFO|DEBUG)', severity: { parse_from: attributes.level } }
+      - { type: regex_parser, if: 'body matches "[0-9a-f]{32}"', regex: '(?:\[|trace_id=)(?P<trace_id>[0-9a-f]{32})(?:-| span_id=)(?P<span_id>[0-9a-f]{16})' }
+      - { type: trace_parser, trace_id: { parse_from: attributes.trace_id }, span_id: { parse_from: attributes.span_id } }
+      - { type: regex_parser, parse_from: 'attributes["log.file.path"]', regex: '/data/logs/(?P<svc>[^/]+)/' }
+      - { type: move, from: attributes.svc, to: 'resource["service.name"]' }
+  filelog/python:
+    include: [/data/logs/fraud-service/*.log]
+    start_at: beginning
+    include_file_path: true
+    multiline: { line_start_pattern: '^\d{4}-\d{2}-\d{2} ' }
+    operators:
+      - { type: regex_parser, regex: '^(?P<ts>\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}),(?P<ms>\d{3}) (?P<level>\w+)', timestamp: { parse_from: attributes.ts, layout: '%Y-%m-%d %H:%M:%S' }, severity: { parse_from: attributes.level } }
+      - { type: regex_parser, if: 'body matches "trace_id=[0-9a-f]{32}"', regex: 'trace_id=(?P<trace_id>[0-9a-f]{32}) span_id=(?P<span_id>[0-9a-f]{16})' }
+      - { type: trace_parser, trace_id: { parse_from: attributes.trace_id }, span_id: { parse_from: attributes.span_id } }
+      - { type: add, field: 'resource["service.name"]', value: fraud-service }
+  filelog/pino:         # Node.js
+    include: [/data/logs/catalog-service/*.log, /data/logs/notification-service/*.log]
+    start_at: beginning
+    include_file_path: true
+    operators:
+      - { type: json_parser, timestamp: { parse_from: attributes.time, layout_type: epoch, layout: ms } }
+      - { type: trace_parser, trace_id: { parse_from: attributes.trace_id }, span_id: { parse_from: attributes.span_id } }
+      - { type: move, from: attributes.service, to: 'resource["service.name"]' }
+  filelog/gateway:      # Envoy access log
+    include: [/data/logs/api-gateway/access.log]
+    start_at: beginning
+    operators:
+      - { type: json_parser, timestamp: { parse_from: attributes.start_time, layout: '%Y-%m-%dT%H:%M:%S.%LZ' } }
+      - { type: trace_parser, trace_id: { parse_from: attributes.trace_id } }
+      - { type: add, field: 'resource["service.name"]', value: api-gateway }
+processors:
+  batch: { send_batch_size: 2000, timeout: 2s }
+exporters:
+  otlp/jaeger: { endpoint: jaeger:4317, tls: { insecure: true } }
+  otlphttp/loki: { endpoint: http://loki:3100/otlp }
+service:
+  pipelines:
+    traces: { receivers: [otlp], processors: [batch], exporters: [otlp/jaeger] }
+    logs:   { receivers: [filelog/iso, filelog/python, filelog/pino, filelog/gateway], processors: [batch], exporters: [otlphttp/loki] }

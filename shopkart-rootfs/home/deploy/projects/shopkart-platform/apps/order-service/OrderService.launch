@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Eclipse launch configuration: File > Import > Run/Debug > Launch Configurations -->
+<launchConfiguration type="org.eclipse.jdt.launching.localJavaApplication">
+  <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="com.shopkart.order.OrderServiceApplication"/>
+  <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="order-service"/>
+  <stringAttribute key="org.eclipse.jdt.launching.VM_ARGUMENTS" value="-Xmx512m -Dspring.profiles.active=local"/>
+  <mapAttribute key="org.eclipse.debug.core.environmentVariables">
+    <mapEntry key="CHAOS_FAIL_RATE" value="0.1"/>
+  </mapAttribute>
+</launchConfiguration>

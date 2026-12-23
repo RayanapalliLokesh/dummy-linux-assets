@@ -1,0 +1,6 @@
+# HELP shopkart_backup_last_success_timestamp_seconds Last successful backup
+# TYPE shopkart_backup_last_success_timestamp_seconds gauge
+shopkart_backup_last_success_timestamp_seconds 1797300540
+# HELP shopkart_backup_last_exit_code Exit code of the last backup
+# TYPE shopkart_backup_last_exit_code gauge
+shopkart_backup_last_exit_code 2

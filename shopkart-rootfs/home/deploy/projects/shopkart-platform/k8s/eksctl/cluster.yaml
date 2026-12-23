@@ -1,0 +1,46 @@
+# eksctl create cluster -f k8s/eksctl/cluster.yaml
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+metadata:
+  name: shopkart-prod
+  region: us-east-1
+  version: "1.31"
+  tags: { env: prod, team: platform }
+vpc:
+  id: vpc-0a1b2c3d4e5f60001
+  subnets:
+    private:
+      us-east-1a: { id: subnet-0aaa1111bbbb2222a }
+      us-east-1b: { id: subnet-0aaa1111bbbb2222b }
+      us-east-1c: { id: subnet-0aaa1111bbbb2222c }
+iam:
+  withOIDC: true
+  podIdentityAssociations:
+    - namespace: kube-system
+      serviceAccountName: aws-load-balancer-controller
+      wellKnownPolicies: { awsLoadBalancerController: true }
+    - namespace: external-dns
+      serviceAccountName: external-dns
+      wellKnownPolicies: { externalDNS: true }
+    - namespace: kube-system
+      serviceAccountName: ebs-csi-controller-sa
+      wellKnownPolicies: { ebsCSIController: true }
+addons:
+  - name: vpc-cni
+  - name: coredns
+  - name: kube-proxy
+  - name: eks-pod-identity-agent
+  - name: aws-ebs-csi-driver
+  - name: metrics-server
+  - name: adot
+managedNodeGroups:
+  - name: system
+    instanceType: m6i.large
+    minSize: 2
+    maxSize: 3
+    desiredCapacity: 2
+    privateNetworking: true
+    labels: { role: system }
+    taints: [{ key: CriticalAddonsOnly, value: "true", effect: NoSchedule }]
+cloudWatch:
+  clusterLogging: { enableTypes: ["api", "audit", "authenticator"] }

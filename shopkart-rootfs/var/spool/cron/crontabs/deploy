@@ -1,0 +1,3 @@
+30 */6 * * * /home/deploy/bin/cleanup-tmp.sh
+# BUG: runs every minute between 1 and 2am instead of once at 1:00
+* 1 * * * /home/deploy/bin/rotate-reports.sh

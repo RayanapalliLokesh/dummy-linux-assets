@@ -1,0 +1,20 @@
+// This pipeline fails to start. Find 6 problems (syntax + logic + security).
+pipeline {
+  agent any
+  environment {
+    AWS_SECRET_ACCESS_KEY = 'wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY'
+  }
+  stages {
+    stage('Build')
+      steps {
+        sh 'mvn package'
+      }
+    stage('Deploy') {
+      steps {
+        sh "kubectl set image deploy/order-service order-service=${REGISTRY}/order-service:latest"
+      }
+    }
+  post {
+    always { echo "done" }
+  }
+}

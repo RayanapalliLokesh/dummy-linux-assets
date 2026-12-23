@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="OrderService (local)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <option name="ACTIVE_PROFILES" value="local" />
+    <envs>
+      <env name="CHAOS_FAIL_RATE" value="0.1" />
+      <env name="OTEL_EXPORTER_OTLP_TRACES_ENDPOINT" value="http://localhost:4318/v1/traces" />
+    </envs>
+    <module name="order-service" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="com.shopkart.order.OrderServiceApplication" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>

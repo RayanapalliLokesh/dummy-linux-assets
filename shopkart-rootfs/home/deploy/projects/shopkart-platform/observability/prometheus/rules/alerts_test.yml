@@ -1,0 +1,19 @@
+# promtool test rules observability/prometheus/rules/alerts_test.yml
+rule_files: [alerts.yml, recording.yml]
+evaluation_interval: 1m
+tests:
+  - interval: 1m
+    input_series:
+      - series: 'redis_up{instance="shopkart-redis"}'
+        values: '1 1 0 0 0 0 1'
+      - series: 'hikaricp_connections_pending{service="order-service",pool="HikariPool-1"}'
+        values: '0 0 180 190 200 0'
+    alert_rule_test:
+      - eval_time: 4m
+        alertname: RedisDown
+        exp_alerts: [{ exp_labels: { severity: critical, instance: shopkart-redis } }]
+      - eval_time: 4m
+        alertname: HikariPoolPendingHigh
+        exp_alerts:
+          - exp_labels: { severity: critical, service: order-service, pool: HikariPool-1 }
+            exp_annotations: { summary: "order-service threads waiting for DB connections" }

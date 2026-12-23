@@ -1,0 +1,12 @@
+[Unit]
+Description=OpenTelemetry Collector (gateway for EKS telemetry -> file + AMP + X-Ray)
+After=network-online.target
+
+[Service]
+User=otel
+ExecStart=/usr/local/bin/otelcol-contrib --config=/etc/otelcol/config.yaml
+Restart=always
+MemoryMax=1G
+
+[Install]
+WantedBy=multi-user.target

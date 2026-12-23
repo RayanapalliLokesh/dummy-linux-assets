@@ -1,0 +1,15 @@
+target/
+build/
+.gradle/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.terraform/
+*.tfstate
+*.tfstate.*
+.idea/workspace.xml
+*.iml
+.env
+docker/secrets/*.txt

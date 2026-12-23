@@ -1,0 +1,18 @@
+apiVersion: 1
+datasources:
+  - { name: Prometheus, uid: prom, type: prometheus, url: http://prometheus:9090, isDefault: true }
+  - name: Jaeger
+    uid: jaeger
+    type: jaeger
+    url: http://jaeger:16686
+    jsonData:
+      tracesToLogsV2: { datasourceUid: loki, filterByTraceID: true, spanStartTimeShift: "-5m", spanEndTimeShift: "5m" }
+  - name: Loki
+    uid: loki
+    type: loki
+    url: http://loki:3100
+    jsonData:
+      derivedFields:
+        - { name: TraceID, matcherType: label, matcherRegex: trace_id, datasourceUid: jaeger, url: "$${__value.raw}" }
+  # Amazon Managed Prometheus / Amazon Managed Grafana use the same datasource with SigV4:
+  # - { name: AMP, type: prometheus, url: https://aps-workspaces.us-east-1.amazonaws.com/workspaces/ws-.../, jsonData: { sigV4Auth: true, sigV4Region: us-east-1, sigV4AuthType: ec2_iam_role } }

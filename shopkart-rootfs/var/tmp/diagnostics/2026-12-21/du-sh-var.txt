@@ -1,0 +1,10 @@
+61G	/var/backups
+21G	/var/lib/docker
+9.8G	/var/log
+4.2G	/var/log/nginx
+3.9G	/var/log/journal
+1.1G	/var/cache/dnf
+612M	/var/lib/pgsql
+220M	/var/lib/jenkins
+48K	/var/spool/cron
+100G	/var

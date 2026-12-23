@@ -1,0 +1,47 @@
+# OpenTelemetry Collector (contrib) running on ip-10-0-1-23 as a telemetry GATEWAY.
+# EKS pods send OTLP here; we export to files (practice data in /var/log/otel), AMP and X-Ray.
+receivers:
+  otlp:
+    protocols:
+      grpc: { endpoint: 0.0.0.0:4317 }
+      http: { endpoint: 0.0.0.0:4318 }
+  hostmetrics:
+    collection_interval: 30s
+    scrapers: { cpu: {}, memory: {}, disk: {}, filesystem: {}, network: {}, load: {} }
+  filelog/nginx:
+    include: [/var/log/nginx/access.log]
+    operators:
+      - type: regex_parser
+        regex: '^(?P<client>\S+) - (?P<user>\S+) \[(?P<ts>[^\]]+)\] "(?P<method>\S+) (?P<path>\S+) \S+" (?P<status>\d{3}) (?P<bytes>\d+) "[^"]*" "[^"]*" rt=(?P<rt>[\d.]+)'
+        timestamp: { parse_from: attributes.ts, layout: '%d/%b/%Y:%H:%M:%S %z' }
+
+processors:
+  memory_limiter: { check_interval: 1s, limit_percentage: 80, spike_limit_percentage: 20 }
+  batch: { send_batch_size: 1024, timeout: 5s }
+  resourcedetection: { detectors: [env, ec2], timeout: 2s }
+  tail_sampling:
+    decision_wait: 10s
+    policies:
+      - { name: errors, type: status_code, status_code: { status_codes: [ERROR] } }
+      - { name: slow, type: latency, latency: { threshold_ms: 1000 } }
+      - { name: sample-rest, type: probabilistic, probabilistic: { sampling_percentage: 5 } }
+
+exporters:
+  file/traces: { path: /var/log/otel/traces/traces.ndjson, rotation: { max_megabytes: 200, max_days: 7 } }
+  file/logs:   { path: /var/log/otel/logs/all.ndjson }
+  awsxray: { region: us-east-1 }
+  prometheusremotewrite/amp:
+    endpoint: https://aps-workspaces.us-east-1.amazonaws.com/workspaces/ws-1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d/api/v1/remote_write
+    auth: { authenticator: sigv4auth }
+  debug: { verbosity: basic }
+
+extensions:
+  health_check: { endpoint: 0.0.0.0:13133 }
+  sigv4auth: { region: us-east-1, service: aps }
+
+service:
+  extensions: [health_check, sigv4auth]
+  pipelines:
+    traces:  { receivers: [otlp], processors: [memory_limiter, tail_sampling, batch], exporters: [file/traces, awsxray] }
+    metrics: { receivers: [otlp, hostmetrics], processors: [memory_limiter, resourcedetection, batch], exporters: [prometheusremotewrite/amp] }
+    logs:    { receivers: [otlp, filelog/nginx], processors: [memory_limiter, batch], exporters: [file/logs] }

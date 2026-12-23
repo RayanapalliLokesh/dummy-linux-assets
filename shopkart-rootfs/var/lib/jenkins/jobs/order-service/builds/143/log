@@ -1,0 +1,13 @@
+Started by user lokesh
+[Pipeline] stage (Image)
+INFO[0001] Retrieving image manifest maven:3.9.9-eclipse-temurin-21
+INFO[0003] Building stage 'maven:3.9.9-eclipse-temurin-21' [idx: '0', base-idx: '-1']
+INFO[0040] RUN mvn -B -q package -DskipTests
+error building image: error building stage: failed to execute command: waiting for process to exit: exit status 137
+[Pipeline] }
+[Pipeline] // container
+Also:   io.fabric8.kubernetes.client.KubernetesClientException: container kaniko terminated: OOMKilled (exit code 137), limit 1Gi
+ERROR: script returned exit code 1
+[Pipeline] stage (Deploy)
+Stage "Deploy" skipped due to earlier failure(s)
+Finished: FAILURE

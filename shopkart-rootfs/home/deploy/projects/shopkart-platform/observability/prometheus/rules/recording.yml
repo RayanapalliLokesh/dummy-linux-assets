@@ -1,0 +1,10 @@
+groups:
+  - name: shopkart-red
+    interval: 1m
+    rules:
+      - record: service:http_requests:rate5m
+        expr: sum by (service) (rate(http_server_requests_total[5m]))
+      - record: service:http_errors:rate5m
+        expr: sum by (service) (rate(http_server_requests_total{status_class="5xx"}[5m]))
+      - record: service:http_error_ratio:rate5m
+        expr: service:http_errors:rate5m / service:http_requests:rate5m

@@ -1,0 +1,22 @@
+# ansible-playbook --syntax-check fails, and even after that it is not idempotent. Find 7 problems.
+- hosts: web
+  tasks:
+  - name: install nginx
+    apt: name=nginx state=latest
+    become: yes
+   - name: copy config
+    copy:
+      src: nginx.conf
+      dest: /etc/nginx/nginx.conf
+    notify: restart nginx
+  - name: start nginx
+    shell: systemctl start nginx
+  - name: add line
+    shell: echo "10.0.4.21 shopkart-redis" >> /etc/hosts
+  - name: create user
+    user:
+      name: deploy
+      password: "Deploy@123"
+  handlers:
+  - name: restart-nginx
+    service: name=nginx state=restarted

@@ -1,0 +1,8 @@
+version: 2
+updates:
+  - { package-ecosystem: maven, directory: /apps/order-service, schedule: { interval: weekly } }
+  - { package-ecosystem: npm, directory: /apps/catalog-service, schedule: { interval: weekly } }
+  - { package-ecosystem: gomod, directory: /apps/payment-service, schedule: { interval: weekly } }
+  - { package-ecosystem: pip, directory: /apps/recommender, schedule: { interval: weekly } }
+  - { package-ecosystem: docker, directory: /apps/order-service, schedule: { interval: weekly } }
+  - { package-ecosystem: github-actions, directory: /, schedule: { interval: weekly } }

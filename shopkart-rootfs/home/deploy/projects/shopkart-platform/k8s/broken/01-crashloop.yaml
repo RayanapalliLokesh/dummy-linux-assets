@@ -1,0 +1,17 @@
+# Reproduces the cart-service CrashLoopBackOff from /home/deploy/k8s-debug. Find the 3 bugs.
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: cart-service, namespace: shopkart }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: cart-service } }
+  template:
+    metadata: { labels: { app: cart } }
+    spec:
+      containers:
+        - name: cart-service
+          image: 123456789012.dkr.ecr.us-east-1.amazonaws.com/cart-service:2.4.0
+          env:
+            - { name: SPRING_DATA_REDIS_PORT, value: "6379 " }
+          livenessProbe: { httpGet: { path: /actuator/health/liveness, port: 8080 }, initialDelaySeconds: 5, timeoutSeconds: 1 }
+          resources: { limits: { memory: 128Mi } }

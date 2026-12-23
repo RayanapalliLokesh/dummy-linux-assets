@@ -1,0 +1,27 @@
+[Unit]
+Description=ShopKart Order Service
+Documentation=https://wiki.shopkart.example/order-service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=app
+Group=app
+WorkingDirectory=/opt/shopkart
+EnvironmentFile=/etc/shopkart/order-service.env
+ExecStart=/usr/bin/java $JAVA_OPTS -jar /opt/shopkart/current/app.jar --spring.config.additional-location=file:/etc/shopkart/application-prod.properties
+ExecStop=/bin/kill -TERM $MAINPID
+SuccessExitStatus=143
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=45
+LimitNOFILE=65536
+# hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/var/log/shopkart /var/lib/shopkart
+
+[Install]
+WantedBy=multi-user.target

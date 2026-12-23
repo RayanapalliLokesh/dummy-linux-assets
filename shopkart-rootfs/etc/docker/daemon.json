@@ -1,0 +1,7 @@
+{
+  "log-driver": "json-file",
+  "data-root": "/var/lib/docker",
+  "hosts": ["unix:///var/run/docker.sock", "tcp://127.0.0.1:2375"],
+  "live-restore": true,
+  "features": { "buildkit": true }
+}

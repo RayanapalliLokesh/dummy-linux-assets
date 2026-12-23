@@ -1,0 +1,5 @@
+# PLAINTEXT ON PURPOSE (exercise): encrypt it with
+#   ansible-vault encrypt group_vars/prod/vault.yml
+# then: ansible-vault view / edit / rekey; use --ask-vault-pass or vault_password_file
+vault_db_password: "ChangeMe_prod_123"
+vault_payment_api_key: "sk_test_dummy_0000000000"

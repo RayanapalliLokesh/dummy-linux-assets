@@ -1,0 +1,29 @@
+# One Argo CD Application per microservice, rendered from the shared Helm chart
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata: { name: shopkart-services, namespace: argocd }
+spec:
+  goTemplate: true
+  generators:
+    - list:
+        elements:
+          - { name: catalog-service, port: "3000", tag: "4.2.0" }
+          - { name: payment-service, port: "8080", tag: "1.8.3" }
+          - { name: recommender,     port: "5000", tag: "1.2.0" }
+  template:
+    metadata: { name: "{{.name}}-prod" }
+    spec:
+      project: shopkart
+      source:
+        repoURL: https://github.com/shopkart/shopkart-platform.git
+        targetRevision: main
+        path: helm/shopkart-service
+        helm:
+          releaseName: "{{.name}}"
+          valueFiles: [values.yaml, values-prod.yaml]
+          parameters:
+            - { name: image.repository, value: "123456789012.dkr.ecr.us-east-1.amazonaws.com/{{.name}}" }
+            - { name: image.tag, value: "{{.tag}}" }
+            - { name: containerPort, value: "{{.port}}" }
+      destination: { server: https://kubernetes.default.svc, namespace: shopkart }
+      syncPolicy: { automated: { prune: true, selfHeal: true } }

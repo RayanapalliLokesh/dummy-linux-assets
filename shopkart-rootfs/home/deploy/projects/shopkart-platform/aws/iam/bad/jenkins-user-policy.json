@@ -1,0 +1,8 @@
+{
+  "_comment": "Attached to IAM user legacy-jenkins14 (the key that leaked). List everything wrong and write a least-privilege replacement.",
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Effect": "Allow", "Action": ["ec2:*", "s3:*", "iam:*", "ecr:*", "eks:*"], "Resource": "*" },
+    { "Effect": "Allow", "Action": "cloudtrail:StopLogging", "Resource": "*" }
+  ]
+}

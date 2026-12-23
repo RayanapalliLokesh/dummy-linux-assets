@@ -1,0 +1,21 @@
+# `docker compose -f docker/broken/docker-compose.broken.yml up` fails or misbehaves. Find 7 issues.
+services:
+  web:
+    image: nginx:1.27
+    ports:
+      - 80:80
+    depends_on: [api]
+    network: frontend
+  api:
+    build: ../../apps/catalog-service
+    environment:
+      - PORT: 3000
+    ports: ["3000"]
+    networks: [backend]
+  db:
+    image: postgres:16
+    volumes:
+      - dbdata:/var/lib/postgres/data
+    networks: [backend]
+networks:
+  backend:

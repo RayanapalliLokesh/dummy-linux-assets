@@ -1,0 +1,28 @@
+- name: AWS CLI v2 (Ubuntu 24.04 has no awscli apt package)
+  ansible.builtin.unarchive:
+    src: https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip
+    dest: /tmp
+    remote_src: true
+    creates: /usr/local/bin/aws
+- name: Install AWS CLI v2
+  ansible.builtin.command: /tmp/aws/install
+  args: { creates: /usr/local/bin/aws }
+- name: Download release
+  ansible.builtin.command: >
+    aws s3 cp s3://{{ artifact_bucket }}/order-service/order-service-{{ order_service_version }}.jar
+    /opt/shopkart/releases/{{ order_service_version }}/app.jar
+  args: { creates: "/opt/shopkart/releases/{{ order_service_version }}/app.jar" }
+- name: Env file
+  ansible.builtin.template: { src: order-service.env.j2, dest: /etc/shopkart/order-service.env, mode: "0640", owner: root, group: app }
+  notify: restart order-service
+- name: Point current -> release
+  ansible.builtin.file: { src: "/opt/shopkart/releases/{{ order_service_version }}", dest: /opt/shopkart/current, state: link }
+  notify: restart order-service
+- name: Flush handlers then wait for health
+  ansible.builtin.meta: flush_handlers
+- name: Wait until healthy
+  ansible.builtin.uri: { url: "http://127.0.0.1:8080/actuator/health/readiness", status_code: 200 }
+  register: h
+  retries: 30
+  delay: 3
+  until: h.status == 200
