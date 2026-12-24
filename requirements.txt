@@ -1,0 +1,13 @@
+# All Python dependencies for the complete project.
+# Install with: pip install -r requirements.txt
+
+# --- generators/ and observability/tools/replay_traces.py ---
+# Python 3 standard library only, nothing to install.
+
+# --- recommender app (shopkart-platform/apps/recommender) ---
+# Keep these versions in sync with that app's own requirements.txt.
+flask==3.1.0
+gunicorn==23.0.0
+
+# --- recommender tests ---
+pytest==8.3.4
